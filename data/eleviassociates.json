@@ -1,7 +1,7 @@
 {
   "company": "eleviassociates",
-  "fetched_at": "2026-11-30T12:39:45.217479",
-  "job_count": 46,
+  "fetched_at": "2026-12-03T01:19:19.459199",
+  "job_count": 47,
   "jobs": [
     {
       "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8205820003",
@@ -43,7 +43,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/7808131003",
+      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8222536003",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -54,7 +54,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 5796918003,
+      "internal_job_id": 6063162003,
       "location": {
         "name": "Annapolis Junction, MD"
       },
@@ -68,16 +68,55 @@
         {
           "id": 4254153003,
           "name": "Department",
-          "value": "Database Administration and Engineering",
+          "value": "Cloud Computing",
           "value_type": "single_select"
         }
       ],
-      "id": 7808131003,
-      "updated_at": "2026-10-13T13:13:06-04:00",
-      "requisition_id": "TB 0210",
-      "title": "Database Engineer Sr",
+      "id": 8222536003,
+      "updated_at": "2026-12-02T13:19:02-05:00",
+      "requisition_id": "BB 665",
+      "title": "Cloud Software Engineer Sr",
       "company_name": "ELEVI Associates",
-      "first_published": "2026-09-04T12:43:41-04:00",
+      "first_published": "2026-12-02T13:19:02-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8222547003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 6063170003,
+      "location": {
+        "name": "Fort Meade, MD"
+      },
+      "metadata": [
+        {
+          "id": 4025254003,
+          "name": "Employment Type",
+          "value": "Full-time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4254153003,
+          "name": "Department",
+          "value": "Cloud Computing",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8222547003,
+      "updated_at": "2026-12-02T13:24:49-05:00",
+      "requisition_id": "BB 635",
+      "title": "Cloud Software Engineer Sr",
+      "company_name": "ELEVI Associates",
+      "first_published": "2026-12-02T13:24:49-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -316,45 +355,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8206159003",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 6057540003,
-      "location": {
-        "name": "Chantilly, VA"
-      },
-      "metadata": [
-        {
-          "id": 4025254003,
-          "name": "Employment Type",
-          "value": "Full-time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4254153003,
-          "name": "Department",
-          "value": "Networking Administration and Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8206159003,
-      "updated_at": "2026-11-16T20:24:59-05:00",
-      "requisition_id": "Dell Fed-296677",
-      "title": "Facility Security & IT Specialist - Federal",
-      "company_name": "ELEVI Associates",
-      "first_published": "2026-11-16T18:33:48-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8206153003",
       "data_compliance": [
         {
@@ -390,6 +390,45 @@
       "title": "Facility Security & IT Specialist - Federal",
       "company_name": "ELEVI Associates",
       "first_published": "2026-11-16T18:28:15-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8206159003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 6057540003,
+      "location": {
+        "name": "Chantilly, VA"
+      },
+      "metadata": [
+        {
+          "id": 4025254003,
+          "name": "Employment Type",
+          "value": "Full-time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4254153003,
+          "name": "Department",
+          "value": "Networking Administration and Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8206159003,
+      "updated_at": "2026-11-16T20:24:59-05:00",
+      "requisition_id": "Dell Fed-296677",
+      "title": "Facility Security & IT Specialist - Federal",
+      "company_name": "ELEVI Associates",
+      "first_published": "2026-11-16T18:33:48-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -546,45 +585,6 @@
       "title": "Integration/Automation Engineer - Federal",
       "company_name": "ELEVI Associates",
       "first_published": "2026-11-16T19:57:05-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8015722003",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 5894551003,
-      "location": {
-        "name": "Annapolis Junction, MD"
-      },
-      "metadata": [
-        {
-          "id": 4025254003,
-          "name": "Employment Type",
-          "value": "Full-time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4254153003,
-          "name": "Department",
-          "value": "Software Development & Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8015722003,
-      "updated_at": "2026-10-13T13:26:11-04:00",
-      "requisition_id": "TKO 8380",
-      "title": "Jr Level Software Developer",
-      "company_name": "ELEVI Associates",
-      "first_published": "2026-10-07T10:07:46-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -823,45 +823,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8206047003",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 6057478003,
-      "location": {
-        "name": "Chantilly, VA"
-      },
-      "metadata": [
-        {
-          "id": 4025254003,
-          "name": "Employment Type",
-          "value": "Full-time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4254153003,
-          "name": "Department",
-          "value": "Systems Security Engineer",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8206047003,
-      "updated_at": "2026-11-16T20:55:47-05:00",
-      "requisition_id": "Dell Fed-298656",
-      "title": "Network Automation Engineer - Federal",
-      "company_name": "ELEVI Associates",
-      "first_published": "2026-11-16T17:50:01-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8206018003",
       "data_compliance": [
         {
@@ -901,7 +862,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8207700003",
+      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8206047003",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -912,7 +873,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 6058190003,
+      "internal_job_id": 6057478003,
       "location": {
         "name": "Chantilly, VA"
       },
@@ -926,16 +887,16 @@
         {
           "id": 4254153003,
           "name": "Department",
-          "value": "Networking Administration and Engineering",
+          "value": "Systems Security Engineer",
           "value_type": "single_select"
         }
       ],
-      "id": 8207700003,
-      "updated_at": "2026-11-17T16:28:06-05:00",
-      "requisition_id": "Dell Fed- 296618",
-      "title": "Network Engineer - Federal",
+      "id": 8206047003,
+      "updated_at": "2026-11-16T20:55:47-05:00",
+      "requisition_id": "Dell Fed-298656",
+      "title": "Network Automation Engineer - Federal",
       "company_name": "ELEVI Associates",
-      "first_published": "2026-11-17T16:28:06-05:00",
+      "first_published": "2026-11-16T17:50:01-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -979,6 +940,45 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8207700003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 6058190003,
+      "location": {
+        "name": "Chantilly, VA"
+      },
+      "metadata": [
+        {
+          "id": 4025254003,
+          "name": "Employment Type",
+          "value": "Full-time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4254153003,
+          "name": "Department",
+          "value": "Networking Administration and Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8207700003,
+      "updated_at": "2026-11-17T16:28:06-05:00",
+      "requisition_id": "Dell Fed- 296618",
+      "title": "Network Engineer - Federal",
+      "company_name": "ELEVI Associates",
+      "first_published": "2026-11-17T16:28:06-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8206225003",
       "data_compliance": [
         {
@@ -1014,123 +1014,6 @@
       "title": "Security Engineer - Federal",
       "company_name": "ELEVI Associates",
       "first_published": "2026-11-16T20:05:25-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/7680419003",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 5740432003,
-      "location": {
-        "name": "Hanover, MD"
-      },
-      "metadata": [
-        {
-          "id": 4025254003,
-          "name": "Employment Type",
-          "value": "Full-time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4254153003,
-          "name": "Department",
-          "value": "Software Development & Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 7680419003,
-      "updated_at": "2026-10-13T13:28:42-04:00",
-      "requisition_id": "TKO 8349",
-      "title": "Software Engineer Mid Level",
-      "company_name": "ELEVI Associates",
-      "first_published": "2026-03-26T10:14:53-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/7815631003",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 5800360003,
-      "location": {
-        "name": "Fort Meade, MD"
-      },
-      "metadata": [
-        {
-          "id": 4025254003,
-          "name": "Employment Type",
-          "value": "Full-time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4254153003,
-          "name": "Department",
-          "value": "Software Development & Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 7815631003,
-      "updated_at": "2026-10-13T13:45:42-04:00",
-      "requisition_id": "TKO 8370",
-      "title": "Software Engineer Mid Level",
-      "company_name": "ELEVI Associates",
-      "first_published": "2026-07-24T11:56:08-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/7865837003",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 5823700003,
-      "location": {
-        "name": "Annapolis Junction, MD"
-      },
-      "metadata": [
-        {
-          "id": 4025254003,
-          "name": "Employment Type",
-          "value": "Full-time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4254153003,
-          "name": "Department",
-          "value": "Software Development & Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 7865837003,
-      "updated_at": "2026-10-13T13:47:33-04:00",
-      "requisition_id": "TKO 8373",
-      "title": "Software Engineer Mid Level",
-      "company_name": "ELEVI Associates",
-      "first_published": "2026-08-13T14:47:59-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1174,7 +1057,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8015743003",
+      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/7815631003",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -1185,7 +1068,85 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 5894561003,
+      "internal_job_id": 5800360003,
+      "location": {
+        "name": "Fort Meade, MD"
+      },
+      "metadata": [
+        {
+          "id": 4025254003,
+          "name": "Employment Type",
+          "value": "Full-time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4254153003,
+          "name": "Department",
+          "value": "Software Development & Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 7815631003,
+      "updated_at": "2026-10-13T13:45:42-04:00",
+      "requisition_id": "TKO 8370",
+      "title": "Software Engineer Mid Level",
+      "company_name": "ELEVI Associates",
+      "first_published": "2026-07-24T11:56:08-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/7680419003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 5740432003,
+      "location": {
+        "name": "Hanover, MD"
+      },
+      "metadata": [
+        {
+          "id": 4025254003,
+          "name": "Employment Type",
+          "value": "Full-time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4254153003,
+          "name": "Department",
+          "value": "Software Development & Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 7680419003,
+      "updated_at": "2026-10-13T13:28:42-04:00",
+      "requisition_id": "TKO 8349",
+      "title": "Software Engineer Mid Level",
+      "company_name": "ELEVI Associates",
+      "first_published": "2026-03-26T10:14:53-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8222397003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 6063083003,
       "location": {
         "name": "Annapolis Junction, MD"
       },
@@ -1203,12 +1164,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8015743003,
-      "updated_at": "2026-10-13T13:57:08-04:00",
-      "requisition_id": "TKO 8381",
-      "title": "Sr Software Developer",
+      "id": 8222397003,
+      "updated_at": "2026-12-02T12:01:52-05:00",
+      "requisition_id": "TKO 8380",
+      "title": "Software Engineer Mid Level",
       "company_name": "ELEVI Associates",
-      "first_published": "2026-10-07T10:11:51-04:00",
+      "first_published": "2026-12-02T12:01:52-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1291,7 +1252,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8015765003",
+      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8222414003",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -1302,7 +1263,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 5894575003,
+      "internal_job_id": 6063089003,
       "location": {
         "name": "Annapolis Junction, MD"
       },
@@ -1320,17 +1281,17 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8015765003,
-      "updated_at": "2026-10-13T13:18:07-04:00",
-      "requisition_id": "TB 142",
-      "title": "Sr Software Engineer",
+      "id": 8222414003,
+      "updated_at": "2026-12-02T12:10:35-05:00",
+      "requisition_id": "TKO 8383",
+      "title": "Sr Software Developer",
       "company_name": "ELEVI Associates",
-      "first_published": "2026-10-07T10:32:09-04:00",
+      "first_published": "2026-12-02T12:10:35-05:00",
       "language": "en",
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8008458003",
+      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8222513003",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -1341,7 +1302,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 5891555003,
+      "internal_job_id": 6063147003,
       "location": {
         "name": "Annapolis Junction, MD"
       },
@@ -1359,12 +1320,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8008458003,
-      "updated_at": "2026-10-13T13:20:07-04:00",
-      "requisition_id": "TB 623",
+      "id": 8222513003,
+      "updated_at": "2026-12-02T13:04:07-05:00",
+      "requisition_id": "BB 533",
       "title": "Sr Software Engineer",
       "company_name": "ELEVI Associates",
-      "first_published": "2026-09-29T13:15:32-04:00",
+      "first_published": "2026-12-02T13:04:07-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1486,6 +1447,84 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8222286003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 6063019003,
+      "location": {
+        "name": "Hanover, MD"
+      },
+      "metadata": [
+        {
+          "id": 4025254003,
+          "name": "Employment Type",
+          "value": "Full-time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4254153003,
+          "name": "Department",
+          "value": "Systems Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8222286003,
+      "updated_at": "2026-12-02T10:10:10-05:00",
+      "requisition_id": "TKO 8384",
+      "title": " Systems Engineer Mid Level",
+      "company_name": "ELEVI Associates",
+      "first_published": "2026-12-02T10:10:10-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8222566003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 6063181003,
+      "location": {
+        "name": "Annapolis Junction, MD"
+      },
+      "metadata": [
+        {
+          "id": 4025254003,
+          "name": "Employment Type",
+          "value": "Full-time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4254153003,
+          "name": "Department",
+          "value": "Systems Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8222566003,
+      "updated_at": "2026-12-02T13:40:16-05:00",
+      "requisition_id": "GW 0286",
+      "title": "Systems Engineer Mid Level",
+      "company_name": "ELEVI Associates",
+      "first_published": "2026-12-02T13:40:16-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8205874003",
       "data_compliance": [
         {
@@ -1564,45 +1603,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/7546608003",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 5685839003,
-      "location": {
-        "name": "Annapolis Junction, MD"
-      },
-      "metadata": [
-        {
-          "id": 4025254003,
-          "name": "Employment Type",
-          "value": "Full-time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4254153003,
-          "name": "Department",
-          "value": "Analyst",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 7546608003,
-      "updated_at": "2026-08-10T10:51:31-04:00",
-      "requisition_id": "FF T2 OCG",
-      "title": "Target Digital Network  Analyst Level 2",
-      "company_name": "ELEVI Associates",
-      "first_published": "2025-12-12T15:56:36-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/5362861003",
       "data_compliance": [
         {
@@ -1638,6 +1638,45 @@
       "title": "Target Digital Network  Analyst Level 2",
       "company_name": "ELEVI Associates",
       "first_published": "2022-10-17T14:47:17-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/7546608003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 5685839003,
+      "location": {
+        "name": "Annapolis Junction, MD"
+      },
+      "metadata": [
+        {
+          "id": 4025254003,
+          "name": "Employment Type",
+          "value": "Full-time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4254153003,
+          "name": "Department",
+          "value": "Analyst",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 7546608003,
+      "updated_at": "2026-08-10T10:51:31-04:00",
+      "requisition_id": "FF T2 OCG",
+      "title": "Target Digital Network  Analyst Level 2",
+      "company_name": "ELEVI Associates",
+      "first_published": "2025-12-12T15:56:36-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1720,45 +1759,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8205881003",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 6057390003,
-      "location": {
-        "name": "Chantilly, VA"
-      },
-      "metadata": [
-        {
-          "id": 4025254003,
-          "name": "Employment Type",
-          "value": "Full-time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4254153003,
-          "name": "Department",
-          "value": "Networking Administration and Engineering",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8205881003,
-      "updated_at": "2026-11-16T20:35:48-05:00",
-      "requisition_id": "Dell Fed-298701",
-      "title": "Unified Communications Engineer - Federal ",
-      "company_name": "ELEVI Associates",
-      "first_published": "2026-11-16T16:54:30-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8205996003",
       "data_compliance": [
         {
@@ -1794,6 +1794,45 @@
       "title": "Unified Communications Engineer - Federal ",
       "company_name": "ELEVI Associates",
       "first_published": "2026-11-16T17:38:05-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/eleviassociates/jobs/8205881003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 6057390003,
+      "location": {
+        "name": "Chantilly, VA"
+      },
+      "metadata": [
+        {
+          "id": 4025254003,
+          "name": "Employment Type",
+          "value": "Full-time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4254153003,
+          "name": "Department",
+          "value": "Networking Administration and Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8205881003,
+      "updated_at": "2026-11-16T20:35:48-05:00",
+      "requisition_id": "Dell Fed-298701",
+      "title": "Unified Communications Engineer - Federal ",
+      "company_name": "ELEVI Associates",
+      "first_published": "2026-11-16T16:54:30-05:00",
       "language": "en",
       "application_deadline": null
     }
