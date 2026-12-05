@@ -1,8 +1,76 @@
 {
   "company": "newsela",
-  "fetched_at": "2026-11-29T11:33:27.519278",
-  "job_count": 6,
+  "fetched_at": "2026-12-05T11:39:07.962251",
+  "job_count": 8,
   "jobs": [
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/newsela/jobs/8430641",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_optional",
+      "internal_job_id": 3641600,
+      "location": {
+        "name": "Remote - Philippines"
+      },
+      "metadata": [
+        {
+          "id": 36666,
+          "name": "Job Level",
+          "value": [
+            "Individual Contributor"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 2134583,
+          "name": "Exemption Status",
+          "value": [
+            "Non-Exempt"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 2134589,
+          "name": "Add To Staff  (ATS) / Replacement (RPL)",
+          "value": [
+            "ATS (Add To Staff)"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 57783940,
+          "name": "Base Compensation Recruiting Range",
+          "value": {
+            "unit": "USD",
+            "max_value": "600.0",
+            "min_value": "500.0"
+          },
+          "value_type": "currency_range"
+        },
+        {
+          "id": 15447084,
+          "name": "Bonus Eligible",
+          "value": null,
+          "value_type": "yes_no"
+        }
+      ],
+      "id": 8430641,
+      "updated_at": "2026-12-04T12:46:37-05:00",
+      "requisition_id": "539",
+      "title": "Contractor: Customer Support Representative (Philippines, US hours)",
+      "company_name": "Newsela",
+      "first_published": "2026-12-04T12:43:30-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
     {
       "absolute_url": "https://job-boards.greenhouse.io/newsela/jobs/6356852",
       "data_compliance": [
@@ -64,71 +132,6 @@
       "title": "Expression of Interest: Sales Representative",
       "company_name": "Newsela",
       "first_published": "2024-10-28T14:21:22-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/newsela/jobs/8347772",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3608201,
-      "location": {
-        "name": "Remote - US "
-      },
-      "metadata": [
-        {
-          "id": 36666,
-          "name": "Job Level",
-          "value": [],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 2134583,
-          "name": "Exemption Status",
-          "value": [
-            "Non-Exempt"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 2134589,
-          "name": "Add To Staff  (ATS) / Replacement (RPL)",
-          "value": [
-            "ATS (Add To Staff)"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 57783940,
-          "name": "Base Compensation Recruiting Range",
-          "value": {
-            "unit": "USD",
-            "max_value": "35.0",
-            "min_value": "30.0"
-          },
-          "value_type": "currency_range"
-        },
-        {
-          "id": 15447084,
-          "name": "Bonus Eligible",
-          "value": false,
-          "value_type": "yes_no"
-        }
-      ],
-      "id": 8347772,
-      "updated_at": "2026-11-09T09:44:02-05:00",
-      "requisition_id": "529",
-      "title": "Field Sales Specialist (Per Diem)",
-      "company_name": "Newsela",
-      "first_published": "2026-11-04T10:26:45-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -395,6 +398,138 @@
       "title": "Senior Product Marketing Manager, Core (Remote, US)",
       "company_name": "Newsela",
       "first_published": "2026-10-16T17:11:38-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/newsela/jobs/8447602",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3653538,
+      "location": {
+        "name": "Remote - US"
+      },
+      "metadata": [
+        {
+          "id": 36666,
+          "name": "Job Level",
+          "value": [],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 2134583,
+          "name": "Exemption Status",
+          "value": [
+            "Exempt"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 2134589,
+          "name": "Add To Staff  (ATS) / Replacement (RPL)",
+          "value": [
+            "RPL (Replacement)"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 57783940,
+          "name": "Base Compensation Recruiting Range",
+          "value": {
+            "unit": "USD",
+            "max_value": "98750.0",
+            "min_value": "95000.0"
+          },
+          "value_type": "currency_range"
+        },
+        {
+          "id": 15447084,
+          "name": "Bonus Eligible",
+          "value": false,
+          "value_type": "yes_no"
+        }
+      ],
+      "id": 8447602,
+      "updated_at": "2026-12-04T16:29:55-05:00",
+      "requisition_id": "542",
+      "title": "Solution Architect, Schoolytics by EveryDay Labs",
+      "company_name": "Newsela",
+      "first_published": "2026-12-04T13:57:57-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/newsela/jobs/8404093",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3626569,
+      "location": {
+        "name": "Remote - US"
+      },
+      "metadata": [
+        {
+          "id": 36666,
+          "name": "Job Level",
+          "value": [
+            "Individual Contributor"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 2134583,
+          "name": "Exemption Status",
+          "value": [
+            "Exempt"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 2134589,
+          "name": "Add To Staff  (ATS) / Replacement (RPL)",
+          "value": [
+            "ATS (Add To Staff)"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 57783940,
+          "name": "Base Compensation Recruiting Range",
+          "value": {
+            "unit": "USD",
+            "max_value": "80000.0",
+            "min_value": "80000.0"
+          },
+          "value_type": "currency_range"
+        },
+        {
+          "id": 15447084,
+          "name": "Bonus Eligible",
+          "value": false,
+          "value_type": "yes_no"
+        }
+      ],
+      "id": 8404093,
+      "updated_at": "2026-12-04T11:41:12-05:00",
+      "requisition_id": "537",
+      "title": "Strategic Account Executive, SbE ",
+      "company_name": "Newsela",
+      "first_published": "2026-12-03T10:51:14-05:00",
       "language": "en",
       "application_deadline": null
     }
