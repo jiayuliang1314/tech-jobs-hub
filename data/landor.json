@@ -1,7 +1,7 @@
 {
   "company": "landor",
-  "fetched_at": "2026-12-03T01:33:22.509948",
-  "job_count": 58,
+  "fetched_at": "2026-12-06T11:25:15.764360",
+  "job_count": 60,
   "jobs": [
     {
       "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/7818130",
@@ -27,6 +27,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -34,7 +40,7 @@
         }
       ],
       "id": 7818130,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Artworker",
       "company_name": "Landor",
@@ -66,6 +72,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -73,7 +85,7 @@
         }
       ],
       "id": 5924086,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Assistant (e) Marketing and Communication ( stage)",
       "company_name": "Landor",
@@ -105,42 +117,9 @@
           "value_type": "single_select"
         },
         {
-          "id": 64591694,
-          "name": "EUPT Job post Salary",
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
           "value": null,
-          "value_type": "currency_range"
-        }
-      ],
-      "id": 8411267,
-      "updated_at": "2026-11-27T10:48:51-05:00",
-      "requisition_id": "609",
-      "title": "Brand Performance Director",
-      "company_name": "Landor",
-      "first_published": "2026-11-24T11:13:20-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8244446",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3567186,
-      "location": {
-        "name": "New York"
-      },
-      "metadata": [
-        {
-          "id": 42316,
-          "name": "Employment Type (N/A)",
-          "value": "Full Time",
           "value_type": "single_select"
         },
         {
@@ -150,12 +129,12 @@
           "value_type": "currency_range"
         }
       ],
-      "id": 8244446,
-      "updated_at": "2026-11-05T05:03:00-05:00",
-      "requisition_id": null,
-      "title": "Business Director",
+      "id": 8411267,
+      "updated_at": "2026-12-04T06:45:13-05:00",
+      "requisition_id": "609",
+      "title": "Brand Performance Director",
       "company_name": "Landor",
-      "first_published": "2026-11-02T14:45:54-05:00",
+      "first_published": "2026-11-24T11:13:20-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -183,6 +162,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -190,11 +175,56 @@
         }
       ],
       "id": 8328876,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Business Director",
       "company_name": "Landor",
       "first_published": "2026-10-27T16:21:53-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8244446",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3567186,
+      "location": {
+        "name": "New York"
+      },
+      "metadata": [
+        {
+          "id": 42316,
+          "name": "Employment Type (N/A)",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 64591694,
+          "name": "EUPT Job post Salary",
+          "value": null,
+          "value_type": "currency_range"
+        }
+      ],
+      "id": 8244446,
+      "updated_at": "2026-12-04T06:45:13-05:00",
+      "requisition_id": null,
+      "title": "Business Director",
+      "company_name": "Landor",
+      "first_published": "2026-11-02T14:45:54-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -222,6 +252,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -229,7 +265,7 @@
         }
       ],
       "id": 4874648,
-      "updated_at": "2026-11-19T10:37:13-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": "193",
       "title": "Candidature spontanée",
       "company_name": "Landor",
@@ -261,6 +297,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -268,7 +310,7 @@
         }
       ],
       "id": 6688200,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Chef de projet (stagiaire)",
       "company_name": "Landor",
@@ -300,42 +342,9 @@
           "value_type": "single_select"
         },
         {
-          "id": 64591694,
-          "name": "EUPT Job post Salary",
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
           "value": null,
-          "value_type": "currency_range"
-        }
-      ],
-      "id": 8365284,
-      "updated_at": "2026-11-20T01:54:55-05:00",
-      "requisition_id": null,
-      "title": "Client Coordinator",
-      "company_name": "Landor",
-      "first_published": "2026-11-09T08:52:55-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8025166",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3479025,
-      "location": {
-        "name": "Shanghai"
-      },
-      "metadata": [
-        {
-          "id": 42316,
-          "name": "Employment Type (N/A)",
-          "value": "Full Time",
           "value_type": "single_select"
         },
         {
@@ -345,12 +354,12 @@
           "value_type": "currency_range"
         }
       ],
-      "id": 8025166,
-      "updated_at": "2026-11-05T05:03:00-05:00",
-      "requisition_id": "529",
-      "title": "Client Director",
+      "id": 8365284,
+      "updated_at": "2026-12-04T06:45:13-05:00",
+      "requisition_id": null,
+      "title": "Client Coordinator",
       "company_name": "Landor",
-      "first_published": "2026-06-24T03:03:32-04:00",
+      "first_published": "2026-11-09T08:52:55-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -378,6 +387,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -385,11 +400,146 @@
         }
       ],
       "id": 8020362,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Client Director",
       "company_name": "Landor",
       "first_published": "2026-06-22T22:07:03-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8025166",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3479025,
+      "location": {
+        "name": "Shanghai"
+      },
+      "metadata": [
+        {
+          "id": 42316,
+          "name": "Employment Type (N/A)",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 64591694,
+          "name": "EUPT Job post Salary",
+          "value": null,
+          "value_type": "currency_range"
+        }
+      ],
+      "id": 8025166,
+      "updated_at": "2026-12-04T06:45:13-05:00",
+      "requisition_id": "529",
+      "title": "Client Director",
+      "company_name": "Landor",
+      "first_published": "2026-06-24T03:03:32-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8446279",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3652627,
+      "location": {
+        "name": "Mumbai"
+      },
+      "metadata": [
+        {
+          "id": 42316,
+          "name": "Employment Type (N/A)",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 64591694,
+          "name": "EUPT Job post Salary",
+          "value": null,
+          "value_type": "currency_range"
+        }
+      ],
+      "id": 8446279,
+      "updated_at": "2026-12-04T07:31:04-05:00",
+      "requisition_id": null,
+      "title": "Client Director (Maternity Leave Cover)",
+      "company_name": "Landor",
+      "first_published": "2026-12-04T07:27:18-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8446644",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 3652913,
+      "location": {
+        "name": "Paris"
+      },
+      "metadata": [
+        {
+          "id": 42316,
+          "name": "Employment Type (N/A)",
+          "value": "Permanent",
+          "value_type": "single_select"
+        },
+        {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 64591694,
+          "name": "EUPT Job post Salary",
+          "value": null,
+          "value_type": "currency_range"
+        }
+      ],
+      "id": 8446644,
+      "updated_at": "2026-12-04T12:54:05-05:00",
+      "requisition_id": "617",
+      "title": "Client Manager - Consumer (CBA Paris)",
+      "company_name": "Landor",
+      "first_published": "2026-12-04T10:14:43-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -417,6 +567,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -424,7 +580,7 @@
         }
       ],
       "id": 4522486,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Client Service Intern",
       "company_name": "Landor",
@@ -456,6 +612,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -463,12 +625,57 @@
         }
       ],
       "id": 7850762,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Client Services Praktikum (m/w/d) - Hamburg / München",
       "company_name": "Landor",
       "first_published": "2026-04-24T08:07:38-04:00",
       "language": "de",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8288545",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3584651,
+      "location": {
+        "name": "Delhi"
+      },
+      "metadata": [
+        {
+          "id": 42316,
+          "name": "Employment Type (N/A)",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 64591694,
+          "name": "EUPT Job post Salary",
+          "value": null,
+          "value_type": "currency_range"
+        }
+      ],
+      "id": 8288545,
+      "updated_at": "2026-12-04T07:06:08-05:00",
+      "requisition_id": null,
+      "title": "Creative Director",
+      "company_name": "Landor",
+      "first_published": "2026-10-16T05:16:34-04:00",
+      "language": "en",
       "application_deadline": null
     },
     {
@@ -495,6 +702,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -502,7 +715,7 @@
         }
       ],
       "id": 8359538,
-      "updated_at": "2026-11-17T09:36:28-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Creative Director, Consumer Branding",
       "company_name": "Landor",
@@ -534,6 +747,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -541,11 +760,56 @@
         }
       ],
       "id": 8348895,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Design Director",
       "company_name": "Landor",
       "first_published": "2026-11-03T01:15:09-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8446211",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3652559,
+      "location": {
+        "name": "Mumbai"
+      },
+      "metadata": [
+        {
+          "id": 42316,
+          "name": "Employment Type (N/A)",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 64591694,
+          "name": "EUPT Job post Salary",
+          "value": null,
+          "value_type": "currency_range"
+        }
+      ],
+      "id": 8446211,
+      "updated_at": "2026-12-04T06:48:32-05:00",
+      "requisition_id": null,
+      "title": "Design Director (Beauty Focused Packaging)",
+      "company_name": "Landor",
+      "first_published": "2026-12-04T06:46:51-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -573,6 +837,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -580,7 +850,7 @@
         }
       ],
       "id": 7653232,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Design Director (Branding & Packaging)",
       "company_name": "Landor",
@@ -612,6 +882,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -619,7 +895,7 @@
         }
       ],
       "id": 7849957,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Design Director Corporate Branding",
       "company_name": "Landor",
@@ -651,6 +927,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -658,89 +940,11 @@
         }
       ],
       "id": 8088153,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Design Director (Packaging)",
       "company_name": "Landor",
       "first_published": "2026-07-27T06:48:42-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8121066",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3517422,
-      "location": {
-        "name": "Delhi"
-      },
-      "metadata": [
-        {
-          "id": 42316,
-          "name": "Employment Type (N/A)",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 64591694,
-          "name": "EUPT Job post Salary",
-          "value": null,
-          "value_type": "currency_range"
-        }
-      ],
-      "id": 8121066,
-      "updated_at": "2026-11-05T05:03:00-05:00",
-      "requisition_id": null,
-      "title": "Designer",
-      "company_name": "Landor",
-      "first_published": "2026-08-21T12:30:21-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8166516",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3534166,
-      "location": {
-        "name": "Mumbai"
-      },
-      "metadata": [
-        {
-          "id": 42316,
-          "name": "Employment Type (N/A)",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 64591694,
-          "name": "EUPT Job post Salary",
-          "value": null,
-          "value_type": "currency_range"
-        }
-      ],
-      "id": 8166516,
-      "updated_at": "2026-11-05T05:03:00-05:00",
-      "requisition_id": null,
-      "title": "Designer",
-      "company_name": "Landor",
-      "first_published": "2026-08-31T07:27:05-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -768,6 +972,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -775,7 +985,7 @@
         }
       ],
       "id": 8034882,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Designer (Mid-Weight)",
       "company_name": "Landor",
@@ -807,6 +1017,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -814,7 +1030,7 @@
         }
       ],
       "id": 8190084,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Design Intern",
       "company_name": "Landor",
@@ -846,6 +1062,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -853,7 +1075,7 @@
         }
       ],
       "id": 7899176,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Design Praktikum (m/w/d) - Hamburg / München",
       "company_name": "Landor",
@@ -862,7 +1084,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8358620",
+      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8441845",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -873,9 +1095,9 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3612412,
+      "internal_job_id": 3649635,
       "location": {
-        "name": "Mumbai"
+        "name": "Munich"
       },
       "metadata": [
         {
@@ -885,18 +1107,24 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
           "value_type": "currency_range"
         }
       ],
-      "id": 8358620,
-      "updated_at": "2026-11-20T02:00:30-05:00",
+      "id": 8441845,
+      "updated_at": "2026-12-04T12:09:00-05:00",
       "requisition_id": null,
-      "title": "Executive Assistant",
+      "title": "Director, Product & Tech (m/w/d) ",
       "company_name": "Landor",
-      "first_published": "2026-11-06T07:41:00-05:00",
+      "first_published": "2026-12-03T08:25:09-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -924,6 +1152,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -931,7 +1165,7 @@
         }
       ],
       "id": 8317986,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Executive Assistant & Office Manager (m/w/d) - zunächst befristet auf 1 Jahr ",
       "company_name": "Landor",
@@ -963,6 +1197,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -970,11 +1210,56 @@
         }
       ],
       "id": 8348631,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": "596",
       "title": "Growth Director",
       "company_name": "Landor",
       "first_published": "2026-11-02T21:02:04-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8358620",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3612412,
+      "location": {
+        "name": "Mumbai"
+      },
+      "metadata": [
+        {
+          "id": 42316,
+          "name": "Employment Type (N/A)",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 64591694,
+          "name": "EUPT Job post Salary",
+          "value": null,
+          "value_type": "currency_range"
+        }
+      ],
+      "id": 8358620,
+      "updated_at": "2026-12-04T07:27:41-05:00",
+      "requisition_id": null,
+      "title": "Junior Executive Assistant",
+      "company_name": "Landor",
+      "first_published": "2026-11-06T07:41:00-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1002,6 +1287,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1009,7 +1300,7 @@
         }
       ],
       "id": 8300759,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": "591",
       "title": "Midweight Designer - Corporate / Enterprise Clients",
       "company_name": "Landor",
@@ -1041,6 +1332,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1048,7 +1345,7 @@
         }
       ],
       "id": 8261220,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": "586",
       "title": "Midweight Designer (CPG / Packaging)",
       "company_name": "Landor",
@@ -1080,6 +1377,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1087,7 +1390,7 @@
         }
       ],
       "id": 8264320,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": "587",
       "title": "Midweight Motion Designer",
       "company_name": "Landor",
@@ -1119,41 +1422,8 @@
           "value_type": "single_select"
         },
         {
-          "id": 64591694,
-          "name": "EUPT Job post Salary",
-          "value": null,
-          "value_type": "currency_range"
-        }
-      ],
-      "id": 8303272,
-      "updated_at": "2026-11-05T05:03:00-05:00",
-      "requisition_id": null,
-      "title": "MW Designer (Experience and Spatial)",
-      "company_name": "Landor",
-      "first_published": "2026-11-05T04:51:40-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/7633947",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3366549,
-      "location": {
-        "name": "Delhi"
-      },
-      "metadata": [
-        {
-          "id": 42316,
-          "name": "Employment Type (N/A)",
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
           "value": null,
           "value_type": "single_select"
         },
@@ -1164,12 +1434,57 @@
           "value_type": "currency_range"
         }
       ],
-      "id": 7633947,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "id": 8303272,
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
-      "title": "Quality Control Executive (Packaging Specialist) ",
+      "title": "MW Designer (Experience and Spatial)",
       "company_name": "Landor",
-      "first_published": "2026-02-19T04:19:45-05:00",
+      "first_published": "2026-11-05T04:51:40-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8446925",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3653044,
+      "location": {
+        "name": "Cincinnati"
+      },
+      "metadata": [
+        {
+          "id": 42316,
+          "name": "Employment Type (N/A)",
+          "value": "Permanent",
+          "value_type": "single_select"
+        },
+        {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 64591694,
+          "name": "EUPT Job post Salary",
+          "value": null,
+          "value_type": "currency_range"
+        }
+      ],
+      "id": 8446925,
+      "updated_at": "2026-12-04T10:41:17-05:00",
+      "requisition_id": "618",
+      "title": "Resource Manager",
+      "company_name": "Landor",
+      "first_published": "2026-12-04T10:41:17-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1197,6 +1512,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1204,7 +1525,7 @@
         }
       ],
       "id": 8180419,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": "569",
       "title": "Resource Manager",
       "company_name": "Landor",
@@ -1236,6 +1557,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1243,7 +1570,7 @@
         }
       ],
       "id": 8398145,
-      "updated_at": "2026-11-17T23:04:50-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "(Senior) Client Manager",
       "company_name": "Landor",
@@ -1275,6 +1602,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1282,7 +1615,7 @@
         }
       ],
       "id": 8185559,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": "570",
       "title": "Senior Client Manager",
       "company_name": "Landor",
@@ -1314,6 +1647,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1321,7 +1660,7 @@
         }
       ],
       "id": 8399036,
-      "updated_at": "2026-11-19T06:29:53-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": "605",
       "title": "Senior Client Manager - FTC  (Corporate Clients)",
       "company_name": "Landor",
@@ -1353,6 +1692,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1360,7 +1705,7 @@
         }
       ],
       "id": 7171537,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": "429",
       "title": "Senior Creative Designer (Senior Interior Designer)",
       "company_name": "Landor",
@@ -1392,6 +1737,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1399,11 +1750,56 @@
         }
       ],
       "id": 6358237,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Senior Designer",
       "company_name": "Landor",
       "first_published": "2024-10-29T01:57:42-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8348910",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3608639,
+      "location": {
+        "name": "Singapore"
+      },
+      "metadata": [
+        {
+          "id": 42316,
+          "name": "Employment Type (N/A)",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 64591694,
+          "name": "EUPT Job post Salary",
+          "value": null,
+          "value_type": "currency_range"
+        }
+      ],
+      "id": 8348910,
+      "updated_at": "2026-12-04T06:45:13-05:00",
+      "requisition_id": null,
+      "title": "Senior Designer",
+      "company_name": "Landor",
+      "first_published": "2026-11-03T01:21:03-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1431,6 +1827,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1438,7 +1840,7 @@
         }
       ],
       "id": 8222858,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": "580",
       "title": "Senior Designer",
       "company_name": "Landor",
@@ -1470,42 +1872,9 @@
           "value_type": "single_select"
         },
         {
-          "id": 64591694,
-          "name": "EUPT Job post Salary",
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
           "value": null,
-          "value_type": "currency_range"
-        }
-      ],
-      "id": 8275795,
-      "updated_at": "2026-11-05T05:03:00-05:00",
-      "requisition_id": null,
-      "title": "Senior Designer",
-      "company_name": "Landor",
-      "first_published": "2026-10-13T22:04:17-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8348910",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3608639,
-      "location": {
-        "name": "Singapore"
-      },
-      "metadata": [
-        {
-          "id": 42316,
-          "name": "Employment Type (N/A)",
-          "value": "Full Time",
           "value_type": "single_select"
         },
         {
@@ -1515,12 +1884,12 @@
           "value_type": "currency_range"
         }
       ],
-      "id": 8348910,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "id": 8275795,
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Senior Designer",
       "company_name": "Landor",
-      "first_published": "2026-11-03T01:21:03-05:00",
+      "first_published": "2026-10-13T22:04:17-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1548,6 +1917,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1555,7 +1930,7 @@
         }
       ],
       "id": 7949901,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Senior Designer (Branding & Packaging)",
       "company_name": "Landor",
@@ -1587,6 +1962,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1594,7 +1975,7 @@
         }
       ],
       "id": 8303534,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": "592",
       "title": "Senior Designer (CBA)",
       "company_name": "Landor",
@@ -1626,6 +2007,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1633,7 +2020,7 @@
         }
       ],
       "id": 8173275,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Senior Designer (Consumer Packaging)",
       "company_name": "Landor",
@@ -1665,6 +2052,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1672,7 +2065,7 @@
         }
       ],
       "id": 8273694,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Senior Designer | Corporate Branding",
       "company_name": "Landor",
@@ -1704,41 +2097,8 @@
           "value_type": "single_select"
         },
         {
-          "id": 64591694,
-          "name": "EUPT Job post Salary",
-          "value": null,
-          "value_type": "currency_range"
-        }
-      ],
-      "id": 8009409,
-      "updated_at": "2026-11-05T05:03:00-05:00",
-      "requisition_id": null,
-      "title": "Senior Designer - Corporate Branding",
-      "company_name": "Landor",
-      "first_published": "2026-06-17T02:47:02-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8129545",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3520302,
-      "location": {
-        "name": "Mumbai"
-      },
-      "metadata": [
-        {
-          "id": 42316,
-          "name": "Employment Type (N/A)",
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
           "value": null,
           "value_type": "single_select"
         },
@@ -1749,12 +2109,12 @@
           "value_type": "currency_range"
         }
       ],
-      "id": 8129545,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "id": 8009409,
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
-      "title": "Senior Designer (Type Specialist)",
+      "title": "Senior Designer - Corporate Branding",
       "company_name": "Landor",
-      "first_published": "2026-08-14T01:16:01-04:00",
+      "first_published": "2026-06-17T02:47:02-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1782,6 +2142,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": "M2/P4 - 38000 - 72000 EUR",
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": {
@@ -1793,7 +2159,7 @@
         }
       ],
       "id": 8420952,
-      "updated_at": "2026-12-01T05:53:49-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": "615",
       "title": "Senior Manager - Brand Performance | Brand-Business Case Modelling & Valuation",
       "company_name": "Landor",
@@ -1825,6 +2191,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": "M1/P3 - 31000 - 56000 EUR",
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": {
@@ -1836,7 +2208,7 @@
         }
       ],
       "id": 8420940,
-      "updated_at": "2026-12-01T06:10:48-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": "614",
       "title": "Senior Manager - Brand Performance | Brand Insights & Analytics",
       "company_name": "Landor",
@@ -1868,6 +2240,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1875,7 +2253,7 @@
         }
       ],
       "id": 8354827,
-      "updated_at": "2026-11-17T00:49:15-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Springboard Internship - Architecture",
       "company_name": "Landor",
@@ -1907,42 +2285,9 @@
           "value_type": "single_select"
         },
         {
-          "id": 64591694,
-          "name": "EUPT Job post Salary",
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
           "value": null,
-          "value_type": "currency_range"
-        }
-      ],
-      "id": 8354831,
-      "updated_at": "2026-11-17T00:51:04-05:00",
-      "requisition_id": null,
-      "title": "Springboard Internship - Client Services",
-      "company_name": "Landor",
-      "first_published": "2026-11-17T00:51:04-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8349400",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3608877,
-      "location": {
-        "name": "Mumbai"
-      },
-      "metadata": [
-        {
-          "id": 42316,
-          "name": "Employment Type (N/A)",
-          "value": "Intern",
           "value_type": "single_select"
         },
         {
@@ -1952,12 +2297,12 @@
           "value_type": "currency_range"
         }
       ],
-      "id": 8349400,
-      "updated_at": "2026-11-18T23:48:25-05:00",
+      "id": 8354831,
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
-      "title": "Springboard Internship - Creative 2D",
+      "title": "Springboard Internship - Client Services",
       "company_name": "Landor",
-      "first_published": "2026-11-04T04:11:24-05:00",
+      "first_published": "2026-11-17T00:51:04-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1985,6 +2330,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -1992,11 +2343,56 @@
         }
       ],
       "id": 8398450,
-      "updated_at": "2026-11-18T23:51:37-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Springboard Internship - Creative 2D",
       "company_name": "Landor",
       "first_published": "2026-11-18T23:48:59-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8349400",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3608877,
+      "location": {
+        "name": "Mumbai"
+      },
+      "metadata": [
+        {
+          "id": 42316,
+          "name": "Employment Type (N/A)",
+          "value": "Intern",
+          "value_type": "single_select"
+        },
+        {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 64591694,
+          "name": "EUPT Job post Salary",
+          "value": null,
+          "value_type": "currency_range"
+        }
+      ],
+      "id": 8349400,
+      "updated_at": "2026-12-04T06:45:13-05:00",
+      "requisition_id": null,
+      "title": "Springboard Internship - Creative 2D",
+      "company_name": "Landor",
+      "first_published": "2026-11-04T04:11:24-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2024,6 +2420,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -2031,7 +2433,7 @@
         }
       ],
       "id": 8349420,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Springboard Internship - Strategy",
       "company_name": "Landor",
@@ -2063,6 +2465,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -2070,7 +2478,7 @@
         }
       ],
       "id": 7439807,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Stage planning stratégique",
       "company_name": "Landor",
@@ -2079,7 +2487,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8230006",
+      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8140080",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -2090,15 +2498,21 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3561464,
+      "internal_job_id": 3522888,
       "location": {
-        "name": "Paris"
+        "name": "New York"
       },
       "metadata": [
         {
           "id": 42316,
           "name": "Employment Type (N/A)",
-          "value": "Permanent",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
           "value_type": "single_select"
         },
         {
@@ -2108,12 +2522,12 @@
           "value_type": "currency_range"
         }
       ],
-      "id": 8230006,
-      "updated_at": "2026-11-05T05:03:00-05:00",
-      "requisition_id": null,
+      "id": 8140080,
+      "updated_at": "2026-12-04T06:45:13-05:00",
+      "requisition_id": "557",
       "title": "Strategy Director",
       "company_name": "Landor",
-      "first_published": "2026-09-24T06:20:40-04:00",
+      "first_published": "2026-08-25T11:42:35-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2141,6 +2555,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -2148,7 +2568,7 @@
         }
       ],
       "id": 8146016,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": "558",
       "title": "Strategy Director",
       "company_name": "Landor",
@@ -2157,7 +2577,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8140080",
+      "absolute_url": "https://job-boards.greenhouse.io/landor/jobs/8230006",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -2168,15 +2588,21 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3522888,
+      "internal_job_id": 3561464,
       "location": {
-        "name": "New York"
+        "name": "Paris"
       },
       "metadata": [
         {
           "id": 42316,
           "name": "Employment Type (N/A)",
-          "value": "Full Time",
+          "value": "Permanent",
+          "value_type": "single_select"
+        },
+        {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
           "value_type": "single_select"
         },
         {
@@ -2186,12 +2612,12 @@
           "value_type": "currency_range"
         }
       ],
-      "id": 8140080,
-      "updated_at": "2026-11-05T05:03:00-05:00",
-      "requisition_id": "557",
+      "id": 8230006,
+      "updated_at": "2026-12-04T06:45:13-05:00",
+      "requisition_id": null,
       "title": "Strategy Director",
       "company_name": "Landor",
-      "first_published": "2026-08-25T11:42:35-04:00",
+      "first_published": "2026-09-24T06:20:40-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2219,6 +2645,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -2226,7 +2658,7 @@
         }
       ],
       "id": 8416766,
-      "updated_at": "2026-11-27T13:13:42-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": "613",
       "title": "Strategy Director (Consumer / Packaging)",
       "company_name": "Landor",
@@ -2258,6 +2690,12 @@
           "value_type": "single_select"
         },
         {
+          "id": 64590072,
+          "name": "EUPT Level/Salary Range",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
           "id": 64591694,
           "name": "EUPT Job post Salary",
           "value": null,
@@ -2265,7 +2703,7 @@
         }
       ],
       "id": 7667671,
-      "updated_at": "2026-11-05T05:03:00-05:00",
+      "updated_at": "2026-12-04T06:45:13-05:00",
       "requisition_id": null,
       "title": "Strategy Intern",
       "company_name": "Landor",
