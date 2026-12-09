@@ -1,7 +1,7 @@
 {
   "company": "flexport",
-  "fetched_at": "2026-12-06T11:10:59.292024",
-  "job_count": 214,
+  "fetched_at": "2026-12-09T15:44:44.421672",
+  "job_count": 221,
   "jobs": [
     {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8009198",
@@ -86,6 +86,47 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7564342",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3346166,
+      "location": {
+        "name": "Switzerland Remote"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "531 EMEA Demand",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "Backfill"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 7564342,
+      "updated_at": "2026-12-07T10:19:31-05:00",
+      "requisition_id": "P-10987",
+      "title": "Account Executive, Enterprise",
+      "company_name": "Flexport",
+      "first_published": "2026-03-11T11:57:53-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8413656",
       "data_compliance": [
         {
@@ -118,53 +159,12 @@
         }
       ],
       "id": 8413656,
-      "updated_at": "2026-12-03T05:45:46-05:00",
+      "updated_at": "2026-12-07T10:19:36-05:00",
       "requisition_id": "P-11559",
       "title": "Account Executive, Enterprise",
       "company_name": "Flexport",
       "first_published": "2026-11-27T05:01:03-05:00",
       "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7372929",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3287375,
-      "location": {
-        "name": "Amsterdam, Netherlands"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "531 EMEA Demand",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "Backfill"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 7372929,
-      "updated_at": "2026-11-04T11:38:51-05:00",
-      "requisition_id": "P-11576",
-      "title": "Account Executive, Enterprise",
-      "company_name": "Flexport",
-      "first_published": "2025-11-11T05:38:27-05:00",
-      "language": "nl",
       "application_deadline": null
     },
     {
@@ -209,7 +209,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7564342",
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/6893746",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -220,9 +220,9 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3346166,
+      "internal_job_id": 3149850,
       "location": {
-        "name": "Switzerland Remote"
+        "name": "Milan, Italy"
       },
       "metadata": [
         {
@@ -240,13 +240,54 @@
           "value_type": "multi_select"
         }
       ],
-      "id": 7564342,
-      "updated_at": "2026-11-18T11:50:05-05:00",
-      "requisition_id": "P-10987",
+      "id": 6893746,
+      "updated_at": "2026-12-07T10:19:27-05:00",
+      "requisition_id": "P-11553",
       "title": "Account Executive, Enterprise",
       "company_name": "Flexport",
-      "first_published": "2026-03-11T11:57:53-04:00",
+      "first_published": "2025-05-19T04:33:28-04:00",
       "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7372929",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3287375,
+      "location": {
+        "name": "Amsterdam, Netherlands"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "531 EMEA Demand",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "Backfill"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 7372929,
+      "updated_at": "2026-12-07T10:19:30-05:00",
+      "requisition_id": "P-11576",
+      "title": "Account Executive, Enterprise",
+      "company_name": "Flexport",
+      "first_published": "2025-11-11T05:38:27-05:00",
+      "language": "nl",
       "application_deadline": null
     },
     {
@@ -282,52 +323,11 @@
         }
       ],
       "id": 7564336,
-      "updated_at": "2026-11-16T04:17:32-05:00",
+      "updated_at": "2026-12-07T10:19:31-05:00",
       "requisition_id": "P-11560",
       "title": "Account Executive, Enterprise",
       "company_name": "Flexport",
       "first_published": "2026-03-05T10:43:35-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/6893746",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3149850,
-      "location": {
-        "name": "Milan, Italy"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "531 EMEA Demand",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "Backfill"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 6893746,
-      "updated_at": "2026-11-12T03:39:17-05:00",
-      "requisition_id": "P-11553",
-      "title": "Account Executive, Enterprise",
-      "company_name": "Flexport",
-      "first_published": "2025-05-19T04:33:28-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -364,7 +364,7 @@
         }
       ],
       "id": 8383190,
-      "updated_at": "2026-11-18T11:56:35-05:00",
+      "updated_at": "2026-12-07T10:19:35-05:00",
       "requisition_id": "P-12539",
       "title": "Account Executive, Enterprise ",
       "company_name": "Flexport",
@@ -405,7 +405,7 @@
         }
       ],
       "id": 8347716,
-      "updated_at": "2026-11-04T11:38:51-05:00",
+      "updated_at": "2026-12-08T22:20:33-05:00",
       "requisition_id": "P-12400",
       "title": "Account Executive, Flexport Capital",
       "company_name": "Flexport",
@@ -446,9 +446,9 @@
         }
       ],
       "id": 8384430,
-      "updated_at": "2026-11-12T17:40:14-05:00",
+      "updated_at": "2026-12-07T12:13:02-05:00",
       "requisition_id": "689",
-      "title": "Account Executive I (Farmer)",
+      "title": "Account Executive I",
       "company_name": "Flexport",
       "first_published": "2026-11-12T17:25:59-05:00",
       "language": "en",
@@ -487,9 +487,9 @@
         }
       ],
       "id": 8438702,
-      "updated_at": "2026-12-02T16:31:46-05:00",
+      "updated_at": "2026-12-07T12:40:05-05:00",
       "requisition_id": "P-12363",
-      "title": "Account Executive II (Farmer)",
+      "title": "Account Executive II",
       "company_name": "Flexport",
       "first_published": "2026-12-02T16:31:46-05:00",
       "language": "en",
@@ -528,11 +528,52 @@
         }
       ],
       "id": 8399555,
-      "updated_at": "2026-12-01T11:05:33-05:00",
+      "updated_at": "2026-12-08T23:11:57-05:00",
       "requisition_id": "P-12509",
-      "title": "Account Executive II (Farmer) ",
+      "title": "Account Executive II",
       "company_name": "Flexport",
       "first_published": "2026-12-01T11:05:33-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8059896",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3493100,
+      "location": {
+        "name": "New York City, New York, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "529 NAM Management & Other",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8059896,
+      "updated_at": "2026-12-08T23:40:25-05:00",
+      "requisition_id": "P-11657",
+      "title": "Account Executive III",
+      "company_name": "Flexport",
+      "first_published": "2026-07-15T14:43:51-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -569,9 +610,9 @@
         }
       ],
       "id": 8275333,
-      "updated_at": "2026-12-02T16:31:44-05:00",
+      "updated_at": "2026-12-07T18:22:12-05:00",
       "requisition_id": "P-12363",
-      "title": "Account Executive III (Farmer)",
+      "title": "Account Executive III",
       "company_name": "Flexport",
       "first_published": "2026-12-02T16:31:44-05:00",
       "language": "en",
@@ -610,7 +651,7 @@
         }
       ],
       "id": 8406328,
-      "updated_at": "2026-11-30T10:57:05-05:00",
+      "updated_at": "2026-12-07T10:19:36-05:00",
       "requisition_id": "P-12614",
       "title": "Account Executive, SMB",
       "company_name": "Flexport",
@@ -660,88 +701,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8224875",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3559579,
-      "location": {
-        "name": "Sao Paulo"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "139 Partner Network",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8224875,
-      "updated_at": "2026-11-11T10:54:18-05:00",
-      "requisition_id": "662",
-      "title": "Account Manager",
-      "company_name": "Flexport",
-      "first_published": "2026-09-25T18:58:14-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7559949",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3344891,
-      "location": {
-        "name": "Amsterdam, Netherlands"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "531 EMEA Demand",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "Backfill"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 7559949,
-      "updated_at": "2026-11-04T11:38:51-05:00",
-      "requisition_id": "P-11569",
-      "title": "Account Manager",
-      "company_name": "Flexport",
-      "first_published": "2026-03-05T08:53:41-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8017046",
       "data_compliance": [
         {
@@ -761,7 +720,7 @@
         {
           "id": 3462015,
           "name": "Workday Cost Center",
-          "value": "531 EMEA Demand",
+          "value": "734 EMEA Account Management",
           "value_type": "single_select"
         },
         {
@@ -774,52 +733,11 @@
         }
       ],
       "id": 8017046,
-      "updated_at": "2026-12-04T10:54:09-05:00",
+      "updated_at": "2026-12-08T09:48:51-05:00",
       "requisition_id": "P-11568",
       "title": "Account Manager",
       "company_name": "Flexport",
       "first_published": "2026-08-17T08:08:20-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8413832",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3630982,
-      "location": {
-        "name": "Antwerpen, Belgium"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "533 EMEA Marketing",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8413832,
-      "updated_at": "2026-12-03T05:46:41-05:00",
-      "requisition_id": "P-11563",
-      "title": "Account Manager",
-      "company_name": "Flexport",
-      "first_published": "2026-12-02T10:52:51-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -861,6 +779,129 @@
       "title": "Account Manager",
       "company_name": "Flexport",
       "first_published": "2026-09-28T02:00:45-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7559949",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3344891,
+      "location": {
+        "name": "Amsterdam, Netherlands"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "531 EMEA Demand",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "Backfill"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 7559949,
+      "updated_at": "2026-12-07T10:19:31-05:00",
+      "requisition_id": "P-11569",
+      "title": "Account Manager",
+      "company_name": "Flexport",
+      "first_published": "2026-03-05T08:53:41-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8413832",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3630982,
+      "location": {
+        "name": "Antwerpen, Belgium"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "533 EMEA Marketing",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8413832,
+      "updated_at": "2026-12-07T10:19:36-05:00",
+      "requisition_id": "P-11563",
+      "title": "Account Manager",
+      "company_name": "Flexport",
+      "first_published": "2026-12-02T10:52:51-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8224875",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3559579,
+      "location": {
+        "name": "Sao Paulo"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "139 Partner Network",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8224875,
+      "updated_at": "2026-11-11T10:54:18-05:00",
+      "requisition_id": "662",
+      "title": "Account Manager",
+      "company_name": "Flexport",
+      "first_published": "2026-09-25T18:58:14-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1070,47 +1111,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8203454",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3550443,
-      "location": {
-        "name": "Shanghai, China"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "639 APAC Gateway Air Ops",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "Backfill"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8203454,
-      "updated_at": "2026-11-20T03:17:09-05:00",
-      "requisition_id": "P-12094",
-      "title": "Air Operations Associate",
-      "company_name": "Flexport",
-      "first_published": "2026-09-15T23:38:02-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8382386",
       "data_compliance": [
         {
@@ -1148,6 +1148,47 @@
       "title": "Air Operations Associate",
       "company_name": "Flexport",
       "first_published": "2026-11-12T22:01:53-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8203454",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3550443,
+      "location": {
+        "name": "Shanghai, China"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "639 APAC Gateway Air Ops",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "Backfill"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8203454,
+      "updated_at": "2026-11-20T03:17:09-05:00",
+      "requisition_id": "P-12094",
+      "title": "Air Operations Associate",
+      "company_name": "Flexport",
+      "first_published": "2026-09-15T23:38:02-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1307,7 +1348,7 @@
         }
       ],
       "id": 8245833,
-      "updated_at": "2026-11-18T11:52:50-05:00",
+      "updated_at": "2026-12-07T10:19:35-05:00",
       "requisition_id": "P-12233",
       "title": "Air Pricing Associate",
       "company_name": "Flexport",
@@ -1398,47 +1439,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8240206",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3383970,
-      "location": {
-        "name": "Phillipsburg Warehouse"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "432 Omni - Warehouse Operations",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8240206,
-      "updated_at": "2026-11-17T14:20:11-05:00",
-      "requisition_id": "P-11089",
-      "title": "Area Manager",
-      "company_name": "Flexport",
-      "first_published": "2026-09-29T13:31:34-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8029374",
       "data_compliance": [
         {
@@ -1476,6 +1476,47 @@
       "title": "Area Manager",
       "company_name": "Flexport",
       "first_published": "2026-06-26T17:23:11-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8240206",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3383970,
+      "location": {
+        "name": "Phillipsburg Warehouse"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "432 Omni - Warehouse Operations",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8240206,
+      "updated_at": "2026-11-17T14:20:11-05:00",
+      "requisition_id": "P-11089",
+      "title": "Area Manager",
+      "company_name": "Flexport",
+      "first_published": "2026-09-29T13:31:34-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1595,52 +1636,11 @@
         }
       ],
       "id": 8214366,
-      "updated_at": "2026-11-23T22:56:11-05:00",
+      "updated_at": "2026-12-08T23:14:52-05:00",
       "requisition_id": "P-12140",
       "title": "Associate Program Manager",
       "company_name": "Flexport",
       "first_published": "2026-10-10T12:13:10-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8265074",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3576151,
-      "location": {
-        "name": "Shenzhen, China"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "273 FinOps",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8265074,
-      "updated_at": "2026-11-18T11:53:21-05:00",
-      "requisition_id": "P-12286",
-      "title": "Auditor, Accounts Payable & Freight Audit",
-      "company_name": "Flexport",
-      "first_published": "2026-11-16T03:13:57-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1686,6 +1686,47 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8265074",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3576151,
+      "location": {
+        "name": "Shenzhen, China"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "273 FinOps",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8265074,
+      "updated_at": "2026-11-18T11:53:21-05:00",
+      "requisition_id": "P-12286",
+      "title": "Auditor, Accounts Payable & Freight Audit",
+      "company_name": "Flexport",
+      "first_published": "2026-11-16T03:13:57-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7166036",
       "data_compliance": [
         {
@@ -1718,7 +1759,7 @@
         }
       ],
       "id": 7166036,
-      "updated_at": "2026-11-05T18:01:38-05:00",
+      "updated_at": "2026-12-08T23:58:09-05:00",
       "requisition_id": null,
       "title": "Business Operations Manager, Office of the CEO",
       "company_name": "Flexport",
@@ -1759,7 +1800,7 @@
         }
       ],
       "id": 7480196,
-      "updated_at": "2026-11-18T11:49:58-05:00",
+      "updated_at": "2026-12-07T10:19:31-05:00",
       "requisition_id": "P-10913",
       "title": "Corporate Paralegal, EMEA",
       "company_name": "Flexport",
@@ -1841,11 +1882,52 @@
         }
       ],
       "id": 8263427,
-      "updated_at": "2026-12-01T19:13:04-05:00",
+      "updated_at": "2026-12-08T22:48:57-05:00",
       "requisition_id": "P-11876",
       "title": "Customs Associate",
       "company_name": "Flexport",
       "first_published": "2026-10-08T13:22:14-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8466373",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3575457,
+      "location": {
+        "name": "Chicago, Illinois, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "12 Customs",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8466373,
+      "updated_at": "2026-12-08T22:48:57-05:00",
+      "requisition_id": "P-11876",
+      "title": "Customs Associate",
+      "company_name": "Flexport",
+      "first_published": "2026-12-08T22:48:03-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1882,7 +1964,7 @@
         }
       ],
       "id": 8336787,
-      "updated_at": "2026-11-04T11:38:51-05:00",
+      "updated_at": "2026-12-07T10:19:35-05:00",
       "requisition_id": "P-12391",
       "title": "Customs Associate",
       "company_name": "Flexport",
@@ -1932,47 +2014,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8399578",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3625021,
-      "location": {
-        "name": "Atlanta, Georgia, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "257 Customs BD",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8399578,
-      "updated_at": "2026-12-03T16:52:03-05:00",
-      "requisition_id": "P-12520",
-      "title": "Customs Brokerage Solutions Manager",
-      "company_name": "Flexport",
-      "first_published": "2026-12-03T14:43:48-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8435667",
       "data_compliance": [
         {
@@ -2014,6 +2055,47 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8399578",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3625021,
+      "location": {
+        "name": "Atlanta, Georgia, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "257 Customs BD",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8399578,
+      "updated_at": "2026-12-03T16:52:03-05:00",
+      "requisition_id": "P-12520",
+      "title": "Customs Brokerage Solutions Manager",
+      "company_name": "Flexport",
+      "first_published": "2026-12-03T14:43:48-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8286860",
       "data_compliance": [
         {
@@ -2046,52 +2128,11 @@
         }
       ],
       "id": 8286860,
-      "updated_at": "2026-11-04T11:38:51-05:00",
+      "updated_at": "2026-12-08T23:20:11-05:00",
       "requisition_id": "P-10663",
       "title": "Customs Specialist",
       "company_name": "Flexport",
       "first_published": "2026-10-15T14:11:29-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7713237",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3291514,
-      "location": {
-        "name": "New York City, New York, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "12 Customs",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 7713237,
-      "updated_at": "2026-11-04T11:38:51-05:00",
-      "requisition_id": "P-10663",
-      "title": "Customs Specialist",
-      "company_name": "Flexport",
-      "first_published": "2026-03-12T15:31:32-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2133,6 +2174,47 @@
       "title": "Customs Specialist",
       "company_name": "Flexport",
       "first_published": "2025-11-07T18:22:19-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7713237",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3291514,
+      "location": {
+        "name": "New York City, New York, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "12 Customs",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 7713237,
+      "updated_at": "2026-12-08T22:15:33-05:00",
+      "requisition_id": "P-10663",
+      "title": "Customs Specialist",
+      "company_name": "Flexport",
+      "first_published": "2026-03-12T15:31:32-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2258,6 +2340,47 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8433187",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3643397,
+      "location": {
+        "name": "Shanghai, China"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "128 Engineering Customs-ENG",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8433187,
+      "updated_at": "2026-12-07T02:28:31-05:00",
+      "requisition_id": "P-12731",
+      "title": "Data Analyst I",
+      "company_name": "Flexport",
+      "first_published": "2026-12-07T02:28:31-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8345211",
       "data_compliance": [
         {
@@ -2331,7 +2454,7 @@
         }
       ],
       "id": 8207500,
-      "updated_at": "2026-11-18T11:27:10-05:00",
+      "updated_at": "2026-12-07T10:19:34-05:00",
       "requisition_id": "P-11953",
       "title": "Douane Declarant",
       "company_name": "Flexport",
@@ -2340,7 +2463,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7472386",
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8457913",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -2351,7 +2474,48 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3317947,
+      "internal_job_id": 3662533,
+      "location": {
+        "name": "Chicago, Illinois, United States; Denver, Colorado, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "18 Legal",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8457913,
+      "updated_at": "2026-12-08T23:24:13-05:00",
+      "requisition_id": null,
+      "title": "Employment Counsel",
+      "company_name": "Flexport",
+      "first_published": "2026-12-08T19:05:54-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8457945",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3662533,
       "location": {
         "name": "San Francisco, California, United States"
       },
@@ -2359,7 +2523,7 @@
         {
           "id": 3462015,
           "name": "Workday Cost Center",
-          "value": "528 NAM Demand Account Executive",
+          "value": "18 Legal",
           "value_type": "single_select"
         },
         {
@@ -2371,17 +2535,17 @@
           "value_type": "multi_select"
         }
       ],
-      "id": 7472386,
-      "updated_at": "2026-11-04T11:38:51-05:00",
-      "requisition_id": "P-10901",
-      "title": "Enterprise Account Executive",
+      "id": 8457945,
+      "updated_at": "2026-12-08T23:26:10-05:00",
+      "requisition_id": null,
+      "title": "Employment Counsel",
       "company_name": "Flexport",
-      "first_published": "2026-01-06T12:10:07-05:00",
+      "first_published": "2026-12-08T19:07:20-05:00",
       "language": "en",
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7954920",
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8457943",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -2392,15 +2556,15 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3453786,
+      "internal_job_id": 3662533,
       "location": {
-        "name": "Salt Lake City, Utah, United States"
+        "name": "Bellevue, Washington, United States; New York City, New York, United States"
       },
       "metadata": [
         {
           "id": 3462015,
           "name": "Workday Cost Center",
-          "value": "528 NAM Demand Account Executive",
+          "value": "18 Legal",
           "value_type": "single_select"
         },
         {
@@ -2412,12 +2576,94 @@
           "value_type": "multi_select"
         }
       ],
-      "id": 7954920,
-      "updated_at": "2026-11-25T13:34:39-05:00",
-      "requisition_id": "P-11233",
-      "title": "Enterprise Account Executive",
+      "id": 8457943,
+      "updated_at": "2026-12-08T23:25:33-05:00",
+      "requisition_id": null,
+      "title": "Employment Counsel",
       "company_name": "Flexport",
-      "first_published": "2026-06-08T13:41:22-04:00",
+      "first_published": "2026-12-08T19:07:02-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8457928",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3662533,
+      "location": {
+        "name": "Los Angeles, California, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "18 Legal",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8457928,
+      "updated_at": "2026-12-08T23:24:51-05:00",
+      "requisition_id": null,
+      "title": "Employment Counsel",
+      "company_name": "Flexport",
+      "first_published": "2026-12-08T19:06:17-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8457851",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3662533,
+      "location": {
+        "name": "Atlanta, Georgia, United States; Dallas, Texas, United States; Miami, Florida, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "18 Legal",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8457851,
+      "updated_at": "2026-12-08T19:05:33-05:00",
+      "requisition_id": null,
+      "title": "Employment Counsel",
+      "company_name": "Flexport",
+      "first_published": "2026-12-08T19:05:33-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2463,6 +2709,129 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8136587",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3521916,
+      "location": {
+        "name": "Chicago, Illinois, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "529 NAM Management & Other",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8136587,
+      "updated_at": "2026-12-09T10:05:07-05:00",
+      "requisition_id": "P-11913",
+      "title": "Enterprise Account Executive",
+      "company_name": "Flexport",
+      "first_published": "2026-09-24T16:29:31-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7954920",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3453786,
+      "location": {
+        "name": "Salt Lake City, Utah, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "528 NAM Demand Account Executive",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 7954920,
+      "updated_at": "2026-11-25T13:34:39-05:00",
+      "requisition_id": "P-11233",
+      "title": "Enterprise Account Executive",
+      "company_name": "Flexport",
+      "first_published": "2026-06-08T13:41:22-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7472386",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3317947,
+      "location": {
+        "name": "San Francisco, California, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "528 NAM Demand Account Executive",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 7472386,
+      "updated_at": "2026-12-09T00:00:26-05:00",
+      "requisition_id": "P-10901",
+      "title": "Enterprise Account Executive",
+      "company_name": "Flexport",
+      "first_published": "2026-01-06T12:10:07-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8044066",
       "data_compliance": [
         {
@@ -2504,129 +2873,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8059896",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3493100,
-      "location": {
-        "name": "New York City, New York, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "529 NAM Management & Other",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8059896,
-      "updated_at": "2026-11-18T11:51:22-05:00",
-      "requisition_id": "P-11657",
-      "title": "Enterprise Account Executive",
-      "company_name": "Flexport",
-      "first_published": "2026-07-15T14:43:51-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8136587",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3521916,
-      "location": {
-        "name": "Chicago, Illinois, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "529 NAM Management & Other",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8136587,
-      "updated_at": "2026-11-18T11:51:39-05:00",
-      "requisition_id": "P-11913",
-      "title": "Enterprise Account Executive",
-      "company_name": "Flexport",
-      "first_published": "2026-09-24T16:29:31-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7977805",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3462443,
-      "location": {
-        "name": "Atlanta, Georgia, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "528 NAM Demand Account Executive",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "Backfill"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 7977805,
-      "updated_at": "2026-11-04T11:38:51-05:00",
-      "requisition_id": "P-11308",
-      "title": "Enterprise Account Executive ",
-      "company_name": "Flexport",
-      "first_published": "2026-06-09T15:04:17-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7905168",
       "data_compliance": [
         {
@@ -2659,7 +2905,7 @@
         }
       ],
       "id": 7905168,
-      "updated_at": "2026-11-04T11:38:51-05:00",
+      "updated_at": "2026-12-07T11:43:20-05:00",
       "requisition_id": "P-11200",
       "title": "Enterprise Account Executive ",
       "company_name": "Flexport",
@@ -2741,11 +2987,52 @@
         }
       ],
       "id": 7896356,
-      "updated_at": "2026-11-18T11:50:18-05:00",
+      "updated_at": "2026-12-07T11:50:52-05:00",
       "requisition_id": "P-11197",
       "title": "Enterprise Account Executive ",
       "company_name": "Flexport",
       "first_published": "2026-06-23T15:47:46-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7977805",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3462443,
+      "location": {
+        "name": "Atlanta, Georgia, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "528 NAM Demand Account Executive",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "Backfill"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 7977805,
+      "updated_at": "2026-11-04T11:38:51-05:00",
+      "requisition_id": "P-11308",
+      "title": "Enterprise Account Executive ",
+      "company_name": "Flexport",
+      "first_published": "2026-06-09T15:04:17-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2782,7 +3069,7 @@
         }
       ],
       "id": 8024004,
-      "updated_at": "2026-11-04T11:38:51-05:00",
+      "updated_at": "2026-12-08T23:38:38-05:00",
       "requisition_id": "P-11394",
       "title": "Enterprise Account Executive  ",
       "company_name": "Flexport",
@@ -2823,7 +3110,7 @@
         }
       ],
       "id": 8403584,
-      "updated_at": "2026-12-02T17:42:31-05:00",
+      "updated_at": "2026-12-09T00:02:34-05:00",
       "requisition_id": "P-12577",
       "title": "Events Specialist",
       "company_name": "Flexport",
@@ -2864,7 +3151,7 @@
         }
       ],
       "id": 8147315,
-      "updated_at": "2026-11-30T10:35:54-05:00",
+      "updated_at": "2026-12-07T10:19:34-05:00",
       "requisition_id": "P-11556",
       "title": "Founding Account Executive",
       "company_name": "Flexport",
@@ -2873,7 +3160,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8207775",
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7450540",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -2884,15 +3171,15 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3552406,
+      "internal_job_id": 3308783,
       "location": {
-        "name": "Antwerpen, Belgium"
+        "name": "San Francisco, California, United States"
       },
       "metadata": [
         {
           "id": 3462015,
           "name": "Workday Cost Center",
-          "value": "633 EMEA Ocean Ops",
+          "value": "629 NAM Ocean Ops",
           "value_type": "single_select"
         },
         {
@@ -2904,17 +3191,17 @@
           "value_type": "multi_select"
         }
       ],
-      "id": 8207775,
-      "updated_at": "2026-11-23T11:15:29-05:00",
-      "requisition_id": "P-12063",
+      "id": 7450540,
+      "updated_at": "2026-12-09T00:16:21-05:00",
+      "requisition_id": "012026",
       "title": "Global Operations Associate",
       "company_name": "Flexport",
-      "first_published": "2026-09-16T10:06:22-04:00",
+      "first_published": "2025-12-10T18:34:16-05:00",
       "language": "en",
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8378837",
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8460962",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -2925,9 +3212,50 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3552485,
+      "internal_job_id": 3308783,
       "location": {
-        "name": "Amsterdam, Netherlands"
+        "name": "Toronto, Ontario, Canada"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "629 NAM Ocean Ops",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "Backfill"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8460962,
+      "updated_at": "2026-12-07T20:04:02-05:00",
+      "requisition_id": "012026",
+      "title": "Global Operations Associate",
+      "company_name": "Flexport",
+      "first_published": "2026-12-07T20:04:02-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7311915",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3269326,
+      "location": {
+        "name": "Warsaw, Poland"
       },
       "metadata": [
         {
@@ -2945,12 +3273,12 @@
           "value_type": "multi_select"
         }
       ],
-      "id": 8378837,
-      "updated_at": "2026-11-18T11:52:31-05:00",
-      "requisition_id": "P-12115",
+      "id": 7311915,
+      "updated_at": "2026-12-07T10:19:29-05:00",
+      "requisition_id": "P-10195",
       "title": "Global Operations Associate",
       "company_name": "Flexport",
-      "first_published": "2026-11-11T09:39:10-05:00",
+      "first_published": "2026-02-02T11:23:19-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2987,7 +3315,7 @@
         }
       ],
       "id": 7438763,
-      "updated_at": "2026-11-30T13:47:43-05:00",
+      "updated_at": "2026-12-09T00:11:01-05:00",
       "requisition_id": "012026",
       "title": "Global Operations Associate",
       "company_name": "Flexport",
@@ -3069,52 +3397,11 @@
         }
       ],
       "id": 7450532,
-      "updated_at": "2026-12-02T17:44:20-05:00",
+      "updated_at": "2026-12-09T00:15:19-05:00",
       "requisition_id": "012026",
       "title": "Global Operations Associate",
       "company_name": "Flexport",
       "first_published": "2025-12-10T18:34:12-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7450540",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3308783,
-      "location": {
-        "name": "San Francisco, California, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "629 NAM Ocean Ops",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "Backfill"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 7450540,
-      "updated_at": "2026-11-30T13:47:43-05:00",
-      "requisition_id": "012026",
-      "title": "Global Operations Associate",
-      "company_name": "Flexport",
-      "first_published": "2025-12-10T18:34:16-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3151,7 +3438,7 @@
         }
       ],
       "id": 7450543,
-      "updated_at": "2026-11-30T13:53:27-05:00",
+      "updated_at": "2026-12-09T00:17:29-05:00",
       "requisition_id": "012026",
       "title": "Global Operations Associate",
       "company_name": "Flexport",
@@ -3160,7 +3447,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7311915",
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8378837",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -3171,9 +3458,9 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3269326,
+      "internal_job_id": 3552485,
       "location": {
-        "name": "Warsaw, Poland"
+        "name": "Amsterdam, Netherlands"
       },
       "metadata": [
         {
@@ -3191,12 +3478,53 @@
           "value_type": "multi_select"
         }
       ],
-      "id": 7311915,
-      "updated_at": "2026-11-18T11:49:46-05:00",
-      "requisition_id": "P-10195",
+      "id": 8378837,
+      "updated_at": "2026-12-07T10:19:34-05:00",
+      "requisition_id": "P-12115",
       "title": "Global Operations Associate",
       "company_name": "Flexport",
-      "first_published": "2026-02-02T11:23:19-05:00",
+      "first_published": "2026-11-11T09:39:10-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8207775",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3552406,
+      "location": {
+        "name": "Antwerpen, Belgium"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "633 EMEA Ocean Ops",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "Backfill"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8207775,
+      "updated_at": "2026-12-07T10:19:34-05:00",
+      "requisition_id": "P-12063",
+      "title": "Global Operations Associate",
+      "company_name": "Flexport",
+      "first_published": "2026-09-16T10:06:22-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3233,52 +3561,11 @@
         }
       ],
       "id": 8207646,
-      "updated_at": "2026-11-18T10:58:28-05:00",
+      "updated_at": "2026-12-07T10:19:34-05:00",
       "requisition_id": "P-12062",
       "title": "Global Operations Associate - German speaker",
       "company_name": "Flexport",
       "first_published": "2026-09-16T09:25:02-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8355885",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3611470,
-      "location": {
-        "name": "Milan, Italy"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "633 EMEA Ocean Ops",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8355885,
-      "updated_at": "2026-11-24T11:47:35-05:00",
-      "requisition_id": "P-12406",
-      "title": "Global Operations Associate, Ocean",
-      "company_name": "Flexport",
-      "first_published": "2026-11-05T11:19:12-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3315,7 +3602,7 @@
         }
       ],
       "id": 8195554,
-      "updated_at": "2026-12-03T08:18:08-05:00",
+      "updated_at": "2026-12-07T10:19:34-05:00",
       "requisition_id": "P-12059",
       "title": "Global Operations Associate - Ocean Freight",
       "company_name": "Flexport",
@@ -3324,7 +3611,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8414677",
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8106441",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -3337,7 +3624,7 @@
       ],
       "internal_job_id": 3511786,
       "location": {
-        "name": "San Francisco, California, United States"
+        "name": "Los Angeles, California, United States"
       },
       "metadata": [
         {
@@ -3353,12 +3640,12 @@
           "value_type": "multi_select"
         }
       ],
-      "id": 8414677,
+      "id": 8106441,
       "updated_at": "2026-11-30T17:14:40-05:00",
       "requisition_id": "P-11859",
       "title": "Global Operations Specialist",
       "company_name": "Flexport",
-      "first_published": "2026-11-24T13:13:26-05:00",
+      "first_published": "2026-11-17T16:55:57-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3398,6 +3685,45 @@
       "title": "Global Operations Specialist",
       "company_name": "Flexport",
       "first_published": "2026-11-24T12:50:39-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8414677",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3511786,
+      "location": {
+        "name": "San Francisco, California, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "630 NAM Gateway Air Ops",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": null,
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8414677,
+      "updated_at": "2026-11-30T17:14:40-05:00",
+      "requisition_id": "P-11859",
+      "title": "Global Operations Specialist",
+      "company_name": "Flexport",
+      "first_published": "2026-11-24T13:13:26-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3473,50 +3799,11 @@
         }
       ],
       "id": 8208042,
-      "updated_at": "2026-11-18T11:52:31-05:00",
+      "updated_at": "2026-12-07T10:19:34-05:00",
       "requisition_id": "P-12115",
       "title": "Global Operations Specialist",
       "company_name": "Flexport",
       "first_published": "2026-09-24T07:14:45-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8106441",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3511786,
-      "location": {
-        "name": "Los Angeles, California, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "630 NAM Gateway Air Ops",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": null,
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8106441,
-      "updated_at": "2026-11-30T17:14:40-05:00",
-      "requisition_id": "P-11859",
-      "title": "Global Operations Specialist",
-      "company_name": "Flexport",
-      "first_published": "2026-11-17T16:55:57-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3553,7 +3840,7 @@
         }
       ],
       "id": 8084124,
-      "updated_at": "2026-11-04T11:38:51-05:00",
+      "updated_at": "2026-12-09T10:10:57-05:00",
       "requisition_id": "P-10143",
       "title": "Inbound Sales Development Representative",
       "company_name": "Flexport",
@@ -3594,7 +3881,7 @@
         }
       ],
       "id": 5850324,
-      "updated_at": "2026-11-04T11:38:51-05:00",
+      "updated_at": "2026-12-09T10:11:46-05:00",
       "requisition_id": "P-10143",
       "title": "Inbound Sales Development Representative - New Grad",
       "company_name": "Flexport",
@@ -3635,7 +3922,7 @@
         }
       ],
       "id": 8260171,
-      "updated_at": "2026-12-01T16:50:56-05:00",
+      "updated_at": "2026-12-09T10:17:45-05:00",
       "requisition_id": "P-12259",
       "title": "Integration Support Engineer",
       "company_name": "Flexport",
@@ -3890,129 +4177,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8222058",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3558400,
-      "location": {
-        "name": "Bellevue, Washington, United States; San Francisco, California, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "144 Ocean TLM",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8222058,
-      "updated_at": "2026-11-04T11:38:51-05:00",
-      "requisition_id": "P-12122",
-      "title": "Manager, Ocean Freight",
-      "company_name": "Flexport",
-      "first_published": "2026-09-22T19:07:24-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8335626",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3558400,
-      "location": {
-        "name": "Los Angeles, California, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "144 Ocean TLM",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8335626,
-      "updated_at": "2026-11-04T11:38:51-05:00",
-      "requisition_id": "P-12122",
-      "title": "Manager, Ocean Freight",
-      "company_name": "Flexport",
-      "first_published": "2026-10-29T19:06:57-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8222037",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3558400,
-      "location": {
-        "name": "Denver, Colorado, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "144 Ocean TLM",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8222037,
-      "updated_at": "2026-11-04T11:38:51-05:00",
-      "requisition_id": "P-12122",
-      "title": "Manager, Ocean Freight",
-      "company_name": "Flexport",
-      "first_published": "2026-09-22T19:07:22-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8381262",
       "data_compliance": [
         {
@@ -4050,6 +4214,88 @@
       "title": "Manager, Ocean Freight",
       "company_name": "Flexport",
       "first_published": "2026-11-13T17:23:05-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8335626",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3558400,
+      "location": {
+        "name": "Los Angeles, California, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "144 Ocean TLM",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8335626,
+      "updated_at": "2026-12-09T10:23:32-05:00",
+      "requisition_id": "P-12122",
+      "title": "Manager, Ocean Freight",
+      "company_name": "Flexport",
+      "first_published": "2026-10-29T19:06:57-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8222058",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3558400,
+      "location": {
+        "name": "Bellevue, Washington, United States; San Francisco, California, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "144 Ocean TLM",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8222058,
+      "updated_at": "2026-12-09T10:22:51-05:00",
+      "requisition_id": "P-12122",
+      "title": "Manager, Ocean Freight",
+      "company_name": "Flexport",
+      "first_published": "2026-09-22T19:07:24-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4127,7 +4373,7 @@
         }
       ],
       "id": 8265884,
-      "updated_at": "2026-12-03T12:39:46-05:00",
+      "updated_at": "2026-12-08T23:44:40-05:00",
       "requisition_id": "P-12240",
       "title": "Manager, Ocean Procurement",
       "company_name": "Flexport",
@@ -4168,7 +4414,7 @@
         }
       ],
       "id": 8247659,
-      "updated_at": "2026-12-03T12:40:16-05:00",
+      "updated_at": "2026-12-08T23:43:59-05:00",
       "requisition_id": "P-12240",
       "title": "Manager, Ocean Procurement",
       "company_name": "Flexport",
@@ -4209,52 +4455,11 @@
         }
       ],
       "id": 8040751,
-      "updated_at": "2026-11-11T04:53:52-05:00",
+      "updated_at": "2026-12-09T03:03:38-05:00",
       "requisition_id": "685",
       "title": "Ocean and Air Operations Associate",
       "company_name": "Flexport",
       "first_published": "2026-07-01T02:56:02-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7774352",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3404122,
-      "location": {
-        "name": "Phnom Penh, Cambodia"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "638 APAC Gateway Ocean Ops",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 7774352,
-      "updated_at": "2026-12-03T20:36:35-05:00",
-      "requisition_id": "604",
-      "title": "Ocean Operations Associate",
-      "company_name": "Flexport",
-      "first_published": "2026-04-01T23:05:48-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4296,47 +4501,6 @@
       "title": "Ocean Operations Associate",
       "company_name": "Flexport",
       "first_published": "2025-09-24T21:16:59-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8415957",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3631960,
-      "location": {
-        "name": "Qingdao, China"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "637 APAC Regional Ocean Ops",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8415957,
-      "updated_at": "2026-11-24T22:11:20-05:00",
-      "requisition_id": "P-12633",
-      "title": "Ocean Operations Associate",
-      "company_name": "Flexport",
-      "first_published": "2026-11-24T22:11:20-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4419,6 +4583,88 @@
       "title": "Ocean Operations Associate",
       "company_name": "Flexport",
       "first_published": "2026-11-19T01:19:05-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8415957",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3631960,
+      "location": {
+        "name": "Qingdao, China"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "637 APAC Regional Ocean Ops",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8415957,
+      "updated_at": "2026-11-24T22:11:20-05:00",
+      "requisition_id": "P-12633",
+      "title": "Ocean Operations Associate",
+      "company_name": "Flexport",
+      "first_published": "2026-11-24T22:11:20-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7774352",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3404122,
+      "location": {
+        "name": "Phnom Penh, Cambodia"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "638 APAC Gateway Ocean Ops",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 7774352,
+      "updated_at": "2026-12-03T20:36:35-05:00",
+      "requisition_id": "604",
+      "title": "Ocean Operations Associate",
+      "company_name": "Flexport",
+      "first_published": "2026-04-01T23:05:48-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4629,47 +4875,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8021749",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3477657,
-      "location": {
-        "name": "Guadalajara, Mexico"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "139 Partner Network",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8021749,
-      "updated_at": "2026-11-04T11:38:51-05:00",
-      "requisition_id": "P-11471",
-      "title": "Operations Associate",
-      "company_name": "Flexport",
-      "first_published": "2026-07-21T13:41:37-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8225605",
       "data_compliance": [
         {
@@ -4707,6 +4912,47 @@
       "title": "Operations Associate",
       "company_name": "Flexport",
       "first_published": "2026-09-25T13:17:49-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8021749",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3477657,
+      "location": {
+        "name": "Guadalajara, Mexico"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "139 Partner Network",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8021749,
+      "updated_at": "2026-11-04T11:38:51-05:00",
+      "requisition_id": "P-11471",
+      "title": "Operations Associate",
+      "company_name": "Flexport",
+      "first_published": "2026-07-21T13:41:37-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4750,47 +4996,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8396840",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3624026,
-      "location": {
-        "name": "Phillipsburg Warehouse"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "432 Omni - Warehouse Operations",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8396840,
-      "updated_at": "2026-11-17T22:32:17-05:00",
-      "requisition_id": null,
-      "title": "Operations Manager",
-      "company_name": "Flexport",
-      "first_published": "2026-11-17T22:32:17-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8073106",
       "data_compliance": [
         {
@@ -4823,11 +5028,52 @@
         }
       ],
       "id": 8073106,
-      "updated_at": "2026-11-04T11:38:51-05:00",
+      "updated_at": "2026-12-09T10:27:47-05:00",
       "requisition_id": null,
       "title": "Operations Manager",
       "company_name": "Flexport",
       "first_published": "2026-07-21T18:16:42-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8396840",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3624026,
+      "location": {
+        "name": "Phillipsburg Warehouse"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "432 Omni - Warehouse Operations",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8396840,
+      "updated_at": "2026-12-09T10:29:56-05:00",
+      "requisition_id": null,
+      "title": "Operations Manager",
+      "company_name": "Flexport",
+      "first_published": "2026-11-17T22:32:17-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4985,7 +5231,7 @@
         }
       ],
       "id": 8399604,
-      "updated_at": "2026-11-25T05:43:16-05:00",
+      "updated_at": "2026-12-07T10:19:35-05:00",
       "requisition_id": "P-12540",
       "title": "Partner Procurement Manager",
       "company_name": "Flexport",
@@ -5007,7 +5253,7 @@
       ],
       "internal_job_id": 3577917,
       "location": {
-        "name": "Hong Kong"
+        "name": "Shanghai, China"
       },
       "metadata": [
         {
@@ -5026,7 +5272,7 @@
         }
       ],
       "id": 8269181,
-      "updated_at": "2026-11-26T04:23:48-05:00",
+      "updated_at": "2026-12-08T22:13:12-05:00",
       "requisition_id": "P-12241",
       "title": "Payroll Manager, APAC",
       "company_name": "Flexport",
@@ -5108,7 +5354,7 @@
         }
       ],
       "id": 8433185,
-      "updated_at": "2026-12-04T16:12:13-05:00",
+      "updated_at": "2026-12-09T10:39:01-05:00",
       "requisition_id": "P-12732",
       "title": "Product Manager, Client Experience",
       "company_name": "Flexport",
@@ -5149,134 +5395,11 @@
         }
       ],
       "id": 8432559,
-      "updated_at": "2026-12-01T19:41:45-05:00",
+      "updated_at": "2026-12-09T10:41:10-05:00",
       "requisition_id": "P-12729",
       "title": "Recruiter",
       "company_name": "Flexport",
       "first_published": "2026-12-01T19:41:45-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8336339",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3603385,
-      "location": {
-        "name": "Amsterdam, Netherlands"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "110 Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "Backfill"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8336339,
-      "updated_at": "2026-11-18T11:56:30-05:00",
-      "requisition_id": "P-12556",
-      "title": "Recruiter, EMEA",
-      "company_name": "Flexport",
-      "first_published": "2026-10-30T05:38:58-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8172300",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3533502,
-      "location": {
-        "name": "Chicago, Illinois, United States; Los Angeles, California, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "110 Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8172300,
-      "updated_at": "2026-11-09T17:23:18-05:00",
-      "requisition_id": "648",
-      "title": "Rotational Development Program",
-      "company_name": "Flexport",
-      "first_published": "2026-09-04T18:49:30-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8224715",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3533502,
-      "location": {
-        "name": "Los Angeles, California, United States; New York City, New York, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "110 Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8224715,
-      "updated_at": "2026-11-09T17:37:34-05:00",
-      "requisition_id": "648",
-      "title": "Rotational Development Program",
-      "company_name": "Flexport",
-      "first_published": "2026-09-22T18:29:50-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5322,7 +5445,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8211206",
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8224715",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -5333,15 +5456,15 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3553680,
+      "internal_job_id": 3533502,
       "location": {
-        "name": "Barcelona, Spain"
+        "name": "Los Angeles, California, United States; New York City, New York, United States"
       },
       "metadata": [
         {
           "id": 3462015,
           "name": "Workday Cost Center",
-          "value": "533 EMEA Marketing",
+          "value": "110 Recruiting",
           "value_type": "single_select"
         },
         {
@@ -5353,12 +5476,53 @@
           "value_type": "multi_select"
         }
       ],
-      "id": 8211206,
-      "updated_at": "2026-11-12T03:37:35-05:00",
-      "requisition_id": "P-11534",
-      "title": "Sales Development Representative",
+      "id": 8224715,
+      "updated_at": "2026-11-09T17:37:34-05:00",
+      "requisition_id": "648",
+      "title": "Rotational Development Program",
       "company_name": "Flexport",
-      "first_published": "2026-09-17T11:59:54-04:00",
+      "first_published": "2026-09-22T18:29:50-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8172300",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3533502,
+      "location": {
+        "name": "Chicago, Illinois, United States; Los Angeles, California, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "110 Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8172300,
+      "updated_at": "2026-11-09T17:23:18-05:00",
+      "requisition_id": "648",
+      "title": "Rotational Development Program",
+      "company_name": "Flexport",
+      "first_published": "2026-09-04T18:49:30-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5395,7 +5559,7 @@
         }
       ],
       "id": 8084123,
-      "updated_at": "2026-11-04T11:38:51-05:00",
+      "updated_at": "2026-12-09T10:12:33-05:00",
       "requisition_id": "P-10143",
       "title": "Sales Development Representative",
       "company_name": "Flexport",
@@ -5436,11 +5600,52 @@
         }
       ],
       "id": 7242880,
-      "updated_at": "2026-11-12T03:22:56-05:00",
+      "updated_at": "2026-12-07T10:19:28-05:00",
       "requisition_id": "P-11525",
       "title": "Sales Development Representative",
       "company_name": "Flexport",
       "first_published": "2025-09-10T11:49:29-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8211206",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3553680,
+      "location": {
+        "name": "Barcelona, Spain"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "533 EMEA Marketing",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8211206,
+      "updated_at": "2026-12-09T04:46:09-05:00",
+      "requisition_id": "P-11526",
+      "title": "Sales Development Representative",
+      "company_name": "Flexport",
+      "first_published": "2026-09-17T11:59:54-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5477,7 +5682,7 @@
         }
       ],
       "id": 8050576,
-      "updated_at": "2026-11-12T03:36:59-05:00",
+      "updated_at": "2026-12-07T10:19:31-05:00",
       "requisition_id": "P-11116",
       "title": "Sales Development Representative (Danish speaking)",
       "company_name": "Flexport",
@@ -5518,52 +5723,11 @@
         }
       ],
       "id": 7735336,
-      "updated_at": "2026-11-19T10:45:16-05:00",
+      "updated_at": "2026-12-07T10:19:31-05:00",
       "requisition_id": "P-11541",
       "title": "Sales Development Representative (Dutch speaking)",
       "company_name": "Flexport",
       "first_published": "2026-04-07T04:24:42-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7735332",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3393835,
-      "location": {
-        "name": "Amsterdam, Netherlands"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "533 EMEA Marketing",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 7735332,
-      "updated_at": "2026-11-23T08:07:52-05:00",
-      "requisition_id": "P-11121",
-      "title": "Sales Development Representative (Flemish speaking)",
-      "company_name": "Flexport",
-      "first_published": "2026-05-18T05:16:05-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5600,11 +5764,52 @@
         }
       ],
       "id": 8080155,
-      "updated_at": "2026-11-23T08:07:52-05:00",
+      "updated_at": "2026-12-07T10:19:31-05:00",
       "requisition_id": "P-11121",
       "title": "Sales Development Representative (Flemish speaking)",
       "company_name": "Flexport",
       "first_published": "2026-07-27T04:20:15-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7735332",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3393835,
+      "location": {
+        "name": "Amsterdam, Netherlands"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "533 EMEA Marketing",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 7735332,
+      "updated_at": "2026-12-07T10:19:31-05:00",
+      "requisition_id": "P-11121",
+      "title": "Sales Development Representative (Flemish speaking)",
+      "company_name": "Flexport",
+      "first_published": "2026-05-18T05:16:05-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5641,93 +5846,11 @@
         }
       ],
       "id": 8084127,
-      "updated_at": "2026-11-04T11:38:51-05:00",
+      "updated_at": "2026-12-09T10:13:21-05:00",
       "requisition_id": "P-10143",
       "title": "Sales Development Representative - New Grad",
       "company_name": "Flexport",
       "first_published": "2026-07-24T15:24:31-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8386969",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3619772,
-      "location": {
-        "name": "Chicago, Illinois, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "529 NAM Management & Other",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8386969,
-      "updated_at": "2026-11-13T19:20:32-05:00",
-      "requisition_id": "694",
-      "title": "Sales Manager",
-      "company_name": "Flexport",
-      "first_published": "2026-11-13T19:20:32-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8203251",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3550357,
-      "location": {
-        "name": "Qingdao, China"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "537 APAC Demand",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8203251,
-      "updated_at": "2026-11-04T20:44:14-05:00",
-      "requisition_id": "P-12095",
-      "title": "Sales Manager",
-      "company_name": "Flexport",
-      "first_published": "2026-09-14T22:35:54-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5769,47 +5892,6 @@
       "title": "Sales Manager",
       "company_name": "Flexport",
       "first_published": "2026-09-02T04:26:46-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8229684",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3561321,
-      "location": {
-        "name": "Ho Chi Minh City, Vietnam"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "537 APAC Demand",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8229684,
-      "updated_at": "2026-11-04T11:38:51-05:00",
-      "requisition_id": "665",
-      "title": "Sales Manager",
-      "company_name": "Flexport",
-      "first_published": "2026-09-24T00:35:39-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5893,6 +5975,129 @@
       "title": "Sales Manager",
       "company_name": "Flexport",
       "first_published": "2026-09-07T00:20:49-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8386969",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3619772,
+      "location": {
+        "name": "Chicago, Illinois, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "529 NAM Management & Other",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8386969,
+      "updated_at": "2026-11-13T19:20:32-05:00",
+      "requisition_id": "694",
+      "title": "Sales Manager",
+      "company_name": "Flexport",
+      "first_published": "2026-11-13T19:20:32-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8229684",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3561321,
+      "location": {
+        "name": "Ho Chi Minh City, Vietnam"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "537 APAC Demand",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8229684,
+      "updated_at": "2026-11-04T11:38:51-05:00",
+      "requisition_id": "665",
+      "title": "Sales Manager",
+      "company_name": "Flexport",
+      "first_published": "2026-09-24T00:35:39-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8203251",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3550357,
+      "location": {
+        "name": "Qingdao, China"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "537 APAC Demand",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8203251,
+      "updated_at": "2026-11-04T20:44:14-05:00",
+      "requisition_id": "P-12095",
+      "title": "Sales Manager",
+      "company_name": "Flexport",
+      "first_published": "2026-09-14T22:35:54-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -6216,7 +6421,7 @@
         }
       ],
       "id": 7734785,
-      "updated_at": "2026-11-04T11:38:51-05:00",
+      "updated_at": "2026-12-07T10:19:31-05:00",
       "requisition_id": "P-11569",
       "title": "Senior Account Manager",
       "company_name": "Flexport",
@@ -6257,7 +6462,7 @@
         }
       ],
       "id": 8213809,
-      "updated_at": "2026-11-04T11:38:51-05:00",
+      "updated_at": "2026-12-08T23:47:48-05:00",
       "requisition_id": "11",
       "title": "Senior Account Manager, Fulfillment ",
       "company_name": "Flexport",
@@ -6462,7 +6667,7 @@
         }
       ],
       "id": 8337877,
-      "updated_at": "2026-11-12T12:03:17-05:00",
+      "updated_at": "2026-12-08T22:27:39-05:00",
       "requisition_id": "680",
       "title": "Senior Brand Designer",
       "company_name": "Flexport",
@@ -6503,7 +6708,7 @@
         }
       ],
       "id": 8406039,
-      "updated_at": "2026-12-04T03:58:43-05:00",
+      "updated_at": "2026-12-07T10:19:34-05:00",
       "requisition_id": "P-11953",
       "title": "Senior Customs Associate",
       "company_name": "Flexport",
@@ -6544,7 +6749,7 @@
         }
       ],
       "id": 8025116,
-      "updated_at": "2026-11-19T16:25:42-05:00",
+      "updated_at": "2026-12-09T00:04:50-05:00",
       "requisition_id": "P-11575",
       "title": "Senior Financial Analyst, North America Sales & Operations Finance",
       "company_name": "Flexport",
@@ -6585,7 +6790,7 @@
         }
       ],
       "id": 8043416,
-      "updated_at": "2026-11-18T11:51:15-05:00",
+      "updated_at": "2026-12-07T10:19:33-05:00",
       "requisition_id": "P-11605",
       "title": "Senior Global Operations Associate",
       "company_name": "Flexport",
@@ -6626,7 +6831,7 @@
         }
       ],
       "id": 8433408,
-      "updated_at": "2026-12-01T09:30:22-05:00",
+      "updated_at": "2026-12-07T10:19:34-05:00",
       "requisition_id": "P-12115",
       "title": "Senior Global Operations Associate",
       "company_name": "Flexport",
@@ -6667,7 +6872,7 @@
         }
       ],
       "id": 8300314,
-      "updated_at": "2026-11-18T11:51:15-05:00",
+      "updated_at": "2026-12-07T10:19:33-05:00",
       "requisition_id": "P-11605",
       "title": "Senior Global Operations Associate - Air freight",
       "company_name": "Flexport",
@@ -6708,52 +6913,11 @@
         }
       ],
       "id": 8386745,
-      "updated_at": "2026-11-30T12:34:53-05:00",
+      "updated_at": "2026-12-08T22:28:38-05:00",
       "requisition_id": "693",
       "title": "Senior Growth Marketing Manager",
       "company_name": "Flexport",
       "first_published": "2026-11-13T17:43:41-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8337254",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3603781,
-      "location": {
-        "name": "Bellevue, Washington, United States; San Francisco, California, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "14 IT",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "Backfill"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8337254,
-      "updated_at": "2026-12-01T18:44:12-05:00",
-      "requisition_id": "P-12242",
-      "title": "Senior IT Systems Engineer ",
-      "company_name": "Flexport",
-      "first_published": "2026-10-30T15:23:54-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -6799,6 +6963,88 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8337254",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3603781,
+      "location": {
+        "name": "Bellevue, Washington, United States; San Francisco, California, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "14 IT",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "Backfill"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8337254,
+      "updated_at": "2026-12-08T22:37:33-05:00",
+      "requisition_id": "P-12242",
+      "title": "Senior IT Systems Engineer ",
+      "company_name": "Flexport",
+      "first_published": "2026-10-30T15:23:54-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8463240",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3666307,
+      "location": {
+        "name": "Amsterdam, Netherlands"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "634 EMEA Air Ops",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8463240,
+      "updated_at": "2026-12-08T10:18:19-05:00",
+      "requisition_id": "TBD-1",
+      "title": "Senior Manager, EMEA Air Operations",
+      "company_name": "Flexport",
+      "first_published": "2026-12-08T10:17:02-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8146839",
       "data_compliance": [
         {
@@ -6840,47 +7086,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8331539",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3469641,
-      "location": {
-        "name": "Chicago Warehouse; Phillipsburg Warehouse"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "146 Compliance",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8331539,
-      "updated_at": "2026-11-18T13:14:31-05:00",
-      "requisition_id": "P-11372",
-      "title": "Senior Manager, Supply Chain Protection & Loss Intelligence",
-      "company_name": "Flexport",
-      "first_published": "2026-10-28T14:01:06-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8001973",
       "data_compliance": [
         {
@@ -6913,11 +7118,52 @@
         }
       ],
       "id": 8001973,
-      "updated_at": "2026-11-18T13:14:31-05:00",
+      "updated_at": "2026-12-08T14:19:38-05:00",
       "requisition_id": "P-11372",
       "title": "Senior Manager, Supply Chain Protection & Loss Intelligence",
       "company_name": "Flexport",
       "first_published": "2026-07-14T01:13:51-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8331539",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3469641,
+      "location": {
+        "name": "Chicago Warehouse; Phillipsburg Warehouse"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "146 Compliance",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8331539,
+      "updated_at": "2026-12-08T14:19:38-05:00",
+      "requisition_id": "P-11372",
+      "title": "Senior Manager, Supply Chain Protection & Loss Intelligence",
+      "company_name": "Flexport",
+      "first_published": "2026-10-28T14:01:06-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -6954,7 +7200,7 @@
         }
       ],
       "id": 8282867,
-      "updated_at": "2026-12-03T17:33:59-05:00",
+      "updated_at": "2026-12-08T22:39:35-05:00",
       "requisition_id": "P-12239",
       "title": "Senior Manager, Treasury",
       "company_name": "Flexport",
@@ -7078,7 +7324,7 @@
         }
       ],
       "id": 8070801,
-      "updated_at": "2026-11-04T11:38:51-05:00",
+      "updated_at": "2026-12-08T22:41:36-05:00",
       "requisition_id": "P-11062",
       "title": "Senior Operations Manager",
       "company_name": "Flexport",
@@ -7119,7 +7365,7 @@
         }
       ],
       "id": 8442323,
-      "updated_at": "2026-12-04T10:13:50-05:00",
+      "updated_at": "2026-12-09T10:09:49-05:00",
       "requisition_id": "P-12755",
       "title": "Senior Product Manager",
       "company_name": "Flexport",
@@ -7201,7 +7447,7 @@
         }
       ],
       "id": 8337555,
-      "updated_at": "2026-12-01T18:51:05-05:00",
+      "updated_at": "2026-12-08T22:43:35-05:00",
       "requisition_id": "P-11907",
       "title": "Senior Product Manager, Fulfillment",
       "company_name": "Flexport",
@@ -7242,52 +7488,11 @@
         }
       ],
       "id": 8348058,
-      "updated_at": "2026-12-01T18:56:26-05:00",
+      "updated_at": "2026-12-08T22:45:17-05:00",
       "requisition_id": "P-12688",
       "title": "Senior Product Manager, Ops Tech",
       "company_name": "Flexport",
       "first_published": "2026-11-03T18:35:32-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8394631",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3601634,
-      "location": {
-        "name": "New York City, New York, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "385 Air TLM",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "Backfill"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8394631,
-      "updated_at": "2026-11-16T19:55:20-05:00",
-      "requisition_id": "676",
-      "title": "Senior Regional Manager, Air Freight",
-      "company_name": "Flexport",
-      "first_published": "2026-11-16T19:55:20-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7324,11 +7529,52 @@
         }
       ],
       "id": 8332366,
-      "updated_at": "2026-11-16T19:55:14-05:00",
+      "updated_at": "2026-12-08T22:47:17-05:00",
       "requisition_id": "676",
       "title": "Senior Regional Manager, Air Freight",
       "company_name": "Flexport",
       "first_published": "2026-10-28T17:01:56-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8394631",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3601634,
+      "location": {
+        "name": "New York City, New York, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "385 Air TLM",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "Backfill"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8394631,
+      "updated_at": "2026-12-08T22:48:04-05:00",
+      "requisition_id": "676",
+      "title": "Senior Regional Manager, Air Freight",
+      "company_name": "Flexport",
+      "first_published": "2026-11-16T19:55:20-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7365,11 +7611,52 @@
         }
       ],
       "id": 8258547,
-      "updated_at": "2026-11-04T11:38:51-05:00",
+      "updated_at": "2026-12-07T10:19:35-05:00",
       "requisition_id": "P-12135",
       "title": "Senior Security Engineer, Detection & Response",
       "company_name": "Flexport",
       "first_published": "2026-10-09T13:15:01-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8160833",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3531974,
+      "location": {
+        "name": "San Francisco, California, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "147 Engineering Platform Infra-ENG",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8160833,
+      "updated_at": "2026-12-08T22:50:08-05:00",
+      "requisition_id": "P-11941",
+      "title": "Senior Security Engineer, Detection & Response ",
+      "company_name": "Flexport",
+      "first_published": "2026-08-27T13:20:30-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7411,47 +7698,6 @@
       "title": "Senior Security Engineer, Detection & Response ",
       "company_name": "Flexport",
       "first_published": "2026-08-28T14:19:17-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8160833",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3531974,
-      "location": {
-        "name": "San Francisco, California, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "147 Engineering Platform Infra-ENG",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8160833,
-      "updated_at": "2026-12-03T20:25:41-05:00",
-      "requisition_id": "P-11941",
-      "title": "Senior Security Engineer, Detection & Response ",
-      "company_name": "Flexport",
-      "first_published": "2026-08-27T13:20:30-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7529,7 +7775,7 @@
         }
       ],
       "id": 7975365,
-      "updated_at": "2026-12-03T20:27:21-05:00",
+      "updated_at": "2026-12-08T22:52:37-05:00",
       "requisition_id": "P-11152",
       "title": "Senior Software Engineer, Autonomous Freight Systems",
       "company_name": "Flexport",
@@ -7570,7 +7816,7 @@
         }
       ],
       "id": 8200724,
-      "updated_at": "2026-11-20T08:53:35-05:00",
+      "updated_at": "2026-12-07T10:19:34-05:00",
       "requisition_id": "P-12011",
       "title": "Senior Software Engineer, Customs",
       "company_name": "Flexport",
@@ -7611,11 +7857,52 @@
         }
       ],
       "id": 7921068,
-      "updated_at": "2026-11-18T11:50:20-05:00",
+      "updated_at": "2026-12-07T10:19:32-05:00",
       "requisition_id": "P-11219",
       "title": "Senior Software Engineer, DevEx",
       "company_name": "Flexport",
       "first_published": "2026-05-26T07:11:41-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8399698",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3625082,
+      "location": {
+        "name": "Amsterdam, Netherlands"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "126 Engineering Platform-ENG",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8399698,
+      "updated_at": "2026-12-09T08:59:48-05:00",
+      "requisition_id": "P-12608",
+      "title": "Senior Software Engineer, Identity",
+      "company_name": "Flexport",
+      "first_published": "2026-12-09T08:59:48-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7652,7 +7939,7 @@
         }
       ],
       "id": 8446431,
-      "updated_at": "2026-12-04T09:59:39-05:00",
+      "updated_at": "2026-12-07T10:19:36-05:00",
       "requisition_id": "P-12733",
       "title": "Senior Technical Recruiter",
       "company_name": "Flexport",
@@ -7734,52 +8021,11 @@
         }
       ],
       "id": 8044163,
-      "updated_at": "2026-11-18T11:51:17-05:00",
+      "updated_at": "2026-12-08T22:54:45-05:00",
       "requisition_id": "P-11622",
       "title": "Social Media & Content Manager",
       "company_name": "Flexport",
       "first_published": "2026-07-09T19:07:13-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8054645",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3486548,
-      "location": {
-        "name": "Chicago, Illinois, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "530 NAM Marketing",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "Backfill"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8054645,
-      "updated_at": "2026-11-18T11:51:17-05:00",
-      "requisition_id": "P-11622",
-      "title": "Social Media & Content Manager",
-      "company_name": "Flexport",
-      "first_published": "2026-07-09T19:07:15-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7816,11 +8062,52 @@
         }
       ],
       "id": 8054644,
-      "updated_at": "2026-11-18T11:51:17-05:00",
+      "updated_at": "2026-12-08T22:55:30-05:00",
       "requisition_id": "P-11622",
       "title": "Social Media & Content Manager",
       "company_name": "Flexport",
       "first_published": "2026-07-09T19:07:14-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8054645",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3486548,
+      "location": {
+        "name": "Chicago, Illinois, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "530 NAM Marketing",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "Backfill"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8054645,
+      "updated_at": "2026-12-08T22:56:09-05:00",
+      "requisition_id": "P-11622",
+      "title": "Social Media & Content Manager",
+      "company_name": "Flexport",
+      "first_published": "2026-07-09T19:07:15-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7980,7 +8267,7 @@
         }
       ],
       "id": 8326088,
-      "updated_at": "2026-11-06T18:49:35-05:00",
+      "updated_at": "2026-12-08T22:58:31-05:00",
       "requisition_id": "675",
       "title": "Software Engineer II, Autonomous Freight Technology",
       "company_name": "Flexport",
@@ -8021,7 +8308,7 @@
         }
       ],
       "id": 8393237,
-      "updated_at": "2026-11-24T03:24:35-05:00",
+      "updated_at": "2026-12-07T10:19:35-05:00",
       "requisition_id": "P-12612",
       "title": "Software Engineer II: Autonomous Supply Chains",
       "company_name": "Flexport",
@@ -8062,7 +8349,7 @@
         }
       ],
       "id": 8448613,
-      "updated_at": "2026-12-04T18:31:21-05:00",
+      "updated_at": "2026-12-08T22:59:14-05:00",
       "requisition_id": "675",
       "title": "Software Engineer II, Warehouse Management Systems",
       "company_name": "Flexport",
@@ -8103,7 +8390,7 @@
         }
       ],
       "id": 8378967,
-      "updated_at": "2026-11-18T10:58:30-05:00",
+      "updated_at": "2026-12-07T10:19:34-05:00",
       "requisition_id": "P-12062",
       "title": "Speditionskaufmann Luftfracht Export (m/w/d)",
       "company_name": "Flexport",
@@ -8144,7 +8431,7 @@
         }
       ],
       "id": 8233801,
-      "updated_at": "2026-12-03T03:48:16-05:00",
+      "updated_at": "2026-12-07T10:19:35-05:00",
       "requisition_id": "P-12212",
       "title": "Sr. Manager, Financial Control, EMEA",
       "company_name": "Flexport",
@@ -8185,52 +8472,11 @@
         }
       ],
       "id": 7311883,
-      "updated_at": "2026-12-01T09:18:27-05:00",
+      "updated_at": "2026-12-07T10:19:29-05:00",
       "requisition_id": "P-10157",
       "title": "Staff Applied AI Engineer, Autonomous Supply Chains",
       "company_name": "Flexport",
       "first_published": "2026-04-20T03:30:10-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8374701",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3616468,
-      "location": {
-        "name": "San Francisco, California, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "147 Engineering Platform Infra-ENG",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8374701,
-      "updated_at": "2026-12-03T18:20:15-05:00",
-      "requisition_id": "P-11942",
-      "title": "Staff Security Engineer, Product Security",
-      "company_name": "Flexport",
-      "first_published": "2026-11-10T19:16:27-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -8276,6 +8522,47 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8374701",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3616468,
+      "location": {
+        "name": "San Francisco, California, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "147 Engineering Platform Infra-ENG",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8374701,
+      "updated_at": "2026-12-03T18:20:15-05:00",
+      "requisition_id": "P-11942",
+      "title": "Staff Security Engineer, Product Security",
+      "company_name": "Flexport",
+      "first_published": "2026-11-10T19:16:27-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/7819181",
       "data_compliance": [
         {
@@ -8308,7 +8595,7 @@
         }
       ],
       "id": 7819181,
-      "updated_at": "2026-12-03T20:27:48-05:00",
+      "updated_at": "2026-12-08T23:01:09-05:00",
       "requisition_id": "P-11153",
       "title": "Staff Software Engineer, Autonomous Freight Systems",
       "company_name": "Flexport",
@@ -8349,52 +8636,11 @@
         }
       ],
       "id": 8256566,
-      "updated_at": "2026-11-18T11:53:00-05:00",
+      "updated_at": "2026-12-07T10:19:35-05:00",
       "requisition_id": "P-12245",
       "title": "Staff Software Engineer, DevEx",
       "company_name": "Flexport",
       "first_published": "2026-10-07T08:52:54-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8449043",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3631795,
-      "location": {
-        "name": "Los Angeles, California, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "630 NAM Gateway Air Ops",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8449043,
-      "updated_at": "2026-12-04T21:11:28-05:00",
-      "requisition_id": "P-12716",
-      "title": "Supervisor, North America Gateway Operations",
-      "company_name": "Flexport",
-      "first_published": "2026-12-04T21:11:28-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -8481,6 +8727,47 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8449043",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3631795,
+      "location": {
+        "name": "Los Angeles, California, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "630 NAM Gateway Air Ops",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8449043,
+      "updated_at": "2026-12-04T21:11:28-05:00",
+      "requisition_id": "P-12716",
+      "title": "Supervisor, North America Gateway Operations",
+      "company_name": "Flexport",
+      "first_published": "2026-12-04T21:11:28-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8143326",
       "data_compliance": [
         {
@@ -8522,47 +8809,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8438077",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3642851,
-      "location": {
-        "name": "San Francisco, California, United States"
-      },
-      "metadata": [
-        {
-          "id": 3462015,
-          "name": "Workday Cost Center",
-          "value": "110 Recruiting",
-          "value_type": "single_select"
-        },
-        {
-          "id": 27836963,
-          "name": "Position Reason (Workday)",
-          "value": [
-            "New"
-          ],
-          "value_type": "multi_select"
-        }
-      ],
-      "id": 8438077,
-      "updated_at": "2026-12-02T10:14:56-05:00",
-      "requisition_id": "P-12730",
-      "title": "Technical Recruiter",
-      "company_name": "Flexport",
-      "first_published": "2026-12-02T10:14:56-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8432561",
       "data_compliance": [
         {
@@ -8595,11 +8841,52 @@
         }
       ],
       "id": 8432561,
-      "updated_at": "2026-12-02T10:14:04-05:00",
+      "updated_at": "2026-12-08T23:03:03-05:00",
       "requisition_id": "P-12730",
       "title": "Technical Recruiter",
       "company_name": "Flexport",
       "first_published": "2026-12-01T19:59:55-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/flexport/jobs/8438077",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3642851,
+      "location": {
+        "name": "San Francisco, California, United States"
+      },
+      "metadata": [
+        {
+          "id": 3462015,
+          "name": "Workday Cost Center",
+          "value": "110 Recruiting",
+          "value_type": "single_select"
+        },
+        {
+          "id": 27836963,
+          "name": "Position Reason (Workday)",
+          "value": [
+            "New"
+          ],
+          "value_type": "multi_select"
+        }
+      ],
+      "id": 8438077,
+      "updated_at": "2026-12-08T23:03:52-05:00",
+      "requisition_id": "P-12730",
+      "title": "Technical Recruiter",
+      "company_name": "Flexport",
+      "first_published": "2026-12-02T10:14:56-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -8636,7 +8923,7 @@
         }
       ],
       "id": 8385662,
-      "updated_at": "2026-11-13T10:13:12-05:00",
+      "updated_at": "2026-12-08T23:52:32-05:00",
       "requisition_id": "690",
       "title": "Trade Advisory Associate",
       "company_name": "Flexport",
@@ -8718,7 +9005,7 @@
         }
       ],
       "id": 8385664,
-      "updated_at": "2026-11-13T10:14:25-05:00",
+      "updated_at": "2026-12-08T23:53:25-05:00",
       "requisition_id": "690",
       "title": "Trade Advisory Associate",
       "company_name": "Flexport",
