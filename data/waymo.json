@@ -1,8 +1,104 @@
 {
   "company": "waymo",
-  "fetched_at": "2026-12-08T14:11:16.495954",
-  "job_count": 330,
+  "fetched_at": "2026-12-11T19:14:25.189819",
+  "job_count": 333,
   "jobs": [
+    {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "internal_job_id": 3667766,
+      "location": {
+        "name": "Mountain View, California, United States"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": "Software Engineering",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": [
+            "Intern"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": "https://docs.google.com/document/d/1BG9iBpm-vrzWQ5hgw-TOpu8FZwlyzYAS25kdhssYPoY/edit?tab=t.0#heading=h.8yr8r219iig",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8465430,
+      "updated_at": "2026-12-09T14:38:30-05:00",
+      "requisition_id": "5749",
+      "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+      "company_name": "Waymo",
+      "first_published": "2026-12-09T14:38:30-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "internal_job_id": 3666856,
+      "location": {
+        "name": "Mountain View, California"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": "Software Engineering",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": [
+            "Intern"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": "https://docs.google.com/document/d/12UIe6VStsoP7i2lkwk5xT5HXo29Bd0enEn28ZlyHNTo/edit?tab=t.0",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8464008,
+      "updated_at": "2026-12-11T10:11:26-05:00",
+      "requisition_id": "5747",
+      "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+      "company_name": "Waymo",
+      "first_published": "2026-12-08T15:02:42-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
     {
       "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8257205",
       "data_compliance": [
@@ -1012,7 +1108,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8231711",
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8471060",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -1024,7 +1120,7 @@
         }
       ],
       "education": "education_required",
-      "internal_job_id": 3562153,
+      "internal_job_id": 3672029,
       "location": {
         "name": "Mountain View, CA, USA "
       },
@@ -1046,16 +1142,16 @@
         {
           "id": 31285124,
           "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/document/d/15Fcr30049p1F5xZbmJ46kaBEzQ5Xp-hKzYpEOwtwx-k/edit?resourcekey=0-_P6jrGUzMB47EpYw0W3i6A&tab=t.0",
+          "value": "https://docs.google.com/document/d/1E7sl5ZrXI17IWr3Co60e9XYFE1N756LS7tofP3fVaAY/edit?tab=t.0",
           "value_type": "long_text"
         }
       ],
-      "id": 8231711,
-      "updated_at": "2026-12-07T14:48:06-05:00",
-      "requisition_id": "5462",
-      "title": "2027 Summer Intern, MS/PhD, Systems Engineer, Autonomous Vehicle Networks & Diagnostics",
+      "id": 8471060,
+      "updated_at": "2026-12-10T17:06:38-05:00",
+      "requisition_id": "5753",
+      "title": "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation",
       "company_name": "Waymo",
-      "first_published": "2026-09-25T16:33:28-04:00",
+      "first_published": "2026-12-10T17:06:38-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1099,7 +1195,7 @@
         }
       ],
       "id": 8458009,
-      "updated_at": "2026-12-07T14:48:09-05:00",
+      "updated_at": "2026-12-11T10:12:22-05:00",
       "requisition_id": "5743",
       "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
       "company_name": "Waymo",
@@ -1530,59 +1626,11 @@
         }
       ],
       "id": 8283558,
-      "updated_at": "2026-12-07T14:48:07-05:00",
+      "updated_at": "2026-12-10T16:58:19-05:00",
       "requisition_id": "5569",
-      "title": "2027 Summer Intern, PhD, Machine Learning - Simulation & Closed-Loop Training",
+      "title": "2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training",
       "company_name": "Waymo",
       "first_published": "2026-10-19T16:24:47-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8234876",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_required",
-      "internal_job_id": 3563309,
-      "location": {
-        "name": "San Francisco, California"
-      },
-      "metadata": [
-        {
-          "id": 140578,
-          "name": "Job Group",
-          "value": "Software Engineering",
-          "value_type": "single_select"
-        },
-        {
-          "id": 2193086,
-          "name": "Job Level",
-          "value": [
-            "Intern"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 31285124,
-          "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/document/d/16ItXNbQf4cBquMwgCUfa8V8cdifqAg_W76Cuo-wctVo/edit?resourcekey=0-XQT8jVx0BbvtEtN4WC_qeQ&tab=t.0",
-          "value_type": "long_text"
-        }
-      ],
-      "id": 8234876,
-      "updated_at": "2026-12-07T14:48:06-05:00",
-      "requisition_id": "5477",
-      "title": "2027 Summer Intern, PhD, Planner Machine Learning",
-      "company_name": "Waymo",
-      "first_published": "2026-09-29T12:36:53-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1792,7 +1840,7 @@
       "education": "education_required",
       "internal_job_id": 3572962,
       "location": {
-        "name": "Mountain View, CA, USA: San Francisco, CA, USA"
+        "name": "Mountain View, CA, USA; San Francisco, CA, USA"
       },
       "metadata": [
         {
@@ -1817,7 +1865,7 @@
         }
       ],
       "id": 8257006,
-      "updated_at": "2026-12-07T14:48:06-05:00",
+      "updated_at": "2026-12-08T10:51:37-05:00",
       "requisition_id": "5537",
       "title": "2027 Summer Intern, PhD, Research, Post Training",
       "company_name": "Waymo",
@@ -2491,53 +2539,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8044465",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3486654,
-      "location": {
-        "name": "Mountain View , CA, USA "
-      },
-      "metadata": [
-        {
-          "id": 140578,
-          "name": "Job Group",
-          "value": "Finance, Business Systems, and Global Places & Services",
-          "value_type": "single_select"
-        },
-        {
-          "id": 2193086,
-          "name": "Job Level",
-          "value": [
-            "6"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 31285124,
-          "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/spreadsheets/d/15C1DhCIZuV15OYVgwm60p8TG0Ptxa_DsmC9UA3IBc8k/edit?resourcekey=0-wLGLnevWg4sZj2y7nG2vKQ",
-          "value_type": "long_text"
-        }
-      ],
-      "id": 8044465,
-      "updated_at": "2026-12-07T14:48:04-05:00",
-      "requisition_id": "5234",
-      "title": "Business System Lead - People Team and Real Estate",
-      "company_name": "Waymo",
-      "first_published": "2026-10-07T16:41:38-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8238692",
       "data_compliance": [
         {
@@ -2645,7 +2646,7 @@
       ],
       "internal_job_id": 3611444,
       "location": {
-        "name": "London, United Kingdom, UK"
+        "name": "London, United Kingdom"
       },
       "metadata": [
         {
@@ -2670,7 +2671,7 @@
         }
       ],
       "id": 8355814,
-      "updated_at": "2026-12-07T14:48:08-05:00",
+      "updated_at": "2026-12-08T10:52:07-05:00",
       "requisition_id": "5665",
       "title": "Construction Project Executive, Europe",
       "company_name": "Waymo",
@@ -2820,53 +2821,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8148347",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3526080,
-      "location": {
-        "name": "Mountain View, CA, USA"
-      },
-      "metadata": [
-        {
-          "id": 140578,
-          "name": "Job Group",
-          "value": "Finance, Business Systems, and Global Places & Services",
-          "value_type": "single_select"
-        },
-        {
-          "id": 2193086,
-          "name": "Job Level",
-          "value": [
-            "6"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 31285124,
-          "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/spreadsheets/d/1CgYl5nC0RW4yuOnKPp_1slsYmAfMevvnNVTlqLj84-Y/edit",
-          "value_type": "long_text"
-        }
-      ],
-      "id": 8148347,
-      "updated_at": "2026-12-07T14:48:05-05:00",
-      "requisition_id": "5317",
-      "title": "Corporate FP&A Manager",
-      "company_name": "Waymo",
-      "first_published": "2026-08-25T19:41:32-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8373704",
       "data_compliance": [
         {
@@ -2910,6 +2864,53 @@
       "title": "Corporate FP&A Manager",
       "company_name": "Waymo",
       "first_published": "2026-11-30T10:52:56-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8148347",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3526080,
+      "location": {
+        "name": "Mountain View, CA, USA"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": "Finance, Business Systems, and Global Places & Services",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": [
+            "6"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": "https://docs.google.com/spreadsheets/d/1CgYl5nC0RW4yuOnKPp_1slsYmAfMevvnNVTlqLj84-Y/edit",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8148347,
+      "updated_at": "2026-12-07T14:48:05-05:00",
+      "requisition_id": "5317",
+      "title": "Corporate FP&A Manager",
+      "company_name": "Waymo",
+      "first_published": "2026-08-25T19:41:32-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3004,54 +3005,6 @@
       "title": "Data Scientist",
       "company_name": "Waymo",
       "first_published": "2025-12-17T16:52:25-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8128596",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3519983,
-      "location": {
-        "name": "Mountain View, CA, USA "
-      },
-      "metadata": [
-        {
-          "id": 140578,
-          "name": "Job Group",
-          "value": "Hardware Engineering",
-          "value_type": "single_select"
-        },
-        {
-          "id": 2193086,
-          "name": "Job Level",
-          "value": [
-            "4",
-            "5"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 31285124,
-          "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/document/d/1eCQ0yPRH6rHxn8LsnaNMiZUS3ERyJTMYQuqzmdkwn2Y/edit?resourcekey=0-adPLux5xTAOiLW7QOCKU0g&tab=t.0",
-          "value_type": "long_text"
-        }
-      ],
-      "id": 8128596,
-      "updated_at": "2026-12-07T14:48:04-05:00",
-      "requisition_id": "5294",
-      "title": "Diagnostics Engineer",
-      "company_name": "Waymo",
-      "first_published": "2026-08-28T12:10:07-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3658,9 +3611,9 @@
         }
       ],
       "id": 8047200,
-      "updated_at": "2026-12-07T14:48:04-05:00",
+      "updated_at": "2026-12-10T03:18:28-05:00",
       "requisition_id": "5238",
-      "title": "External Operations Audit- Remediation Program Manager",
+      "title": "External Field Operations Audit- Remediation Program Manager",
       "company_name": "Waymo",
       "first_published": "2026-08-20T15:06:09-04:00",
       "language": "en",
@@ -4231,7 +4184,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8078276",
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8448681",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -4242,15 +4195,15 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3499902,
+      "internal_job_id": 3654035,
       "location": {
-        "name": "Mountain View, CA, US"
+        "name": "Mountain View, CA"
       },
       "metadata": [
         {
           "id": 140578,
           "name": "Job Group",
-          "value": "Hardware Engineering",
+          "value": "Finance, Business Systems, and Global Places & Services",
           "value_type": "single_select"
         },
         {
@@ -4264,16 +4217,16 @@
         {
           "id": 31285124,
           "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/document/d/1rluJS0zwKuCmTTQ-Os__MfguWC5zHt-IPJl1Lxx9YKE/edit?tab=t.0",
+          "value": "https://docs.google.com/spreadsheets/d/1B-9kvFschA6qX_MpJgSYlOPIqLUA7kIOLay2o90mi8E/edit?resourcekey=0-KkG9Ug_aEj5dNmHseeZg8Q",
           "value_type": "long_text"
         }
       ],
-      "id": 8078276,
-      "updated_at": "2026-12-07T14:48:04-05:00",
-      "requisition_id": "5162",
-      "title": "Full Vehicle Platform Architect",
+      "id": 8448681,
+      "updated_at": "2026-12-10T19:51:59-05:00",
+      "requisition_id": "5742",
+      "title": "FP&A Manager - Corporate Functions",
       "company_name": "Waymo",
-      "first_published": "2026-07-24T13:09:30-04:00",
+      "first_published": "2026-12-08T18:27:51-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4368,53 +4321,6 @@
       "title": "Global Experiential Marketing Manager",
       "company_name": "Waymo",
       "first_published": "2026-09-22T11:11:33-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=7838889",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3418427,
-      "location": {
-        "name": "Mountain View, CA, USA; San Francisco, CA, USA"
-      },
-      "metadata": [
-        {
-          "id": 140578,
-          "name": "Job Group",
-          "value": "Marketing and Communications",
-          "value_type": "single_select"
-        },
-        {
-          "id": 2193086,
-          "name": "Job Level",
-          "value": [
-            "7"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 31285124,
-          "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/spreadsheets/d/1OAIpbVCunmR1-yM6CERcK-APiC4NMgEEcdQZToTtAdQ/edit?resourcekey=0-OxA5zqQUeogf3OvHXUuucg",
-          "value_type": "long_text"
-        }
-      ],
-      "id": 7838889,
-      "updated_at": "2026-12-07T14:48:03-05:00",
-      "requisition_id": "4779",
-      "title": "Global Product Marketing Lead",
-      "company_name": "Waymo",
-      "first_published": "2026-05-08T19:04:43-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4749,6 +4655,53 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=7838889",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3418427,
+      "location": {
+        "name": "Mountain View, CA, USA; San Francisco, CA, USA"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": "Marketing and Communications",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": [
+            "7"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": "https://docs.google.com/spreadsheets/d/1OAIpbVCunmR1-yM6CERcK-APiC4NMgEEcdQZToTtAdQ/edit?resourcekey=0-OxA5zqQUeogf3OvHXUuucg",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 7838889,
+      "updated_at": "2026-12-09T13:17:01-05:00",
+      "requisition_id": "4779",
+      "title": "Head of Product Marketing",
+      "company_name": "Waymo",
+      "first_published": "2026-05-08T19:04:43-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8157766",
       "data_compliance": [
         {
@@ -4980,53 +4933,6 @@
       "title": "Intel Regional lead, APAC",
       "company_name": "Waymo",
       "first_published": "2026-11-17T14:33:29-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8125600",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3518943,
-      "location": {
-        "name": "London, England, United Kingdom"
-      },
-      "metadata": [
-        {
-          "id": 140578,
-          "name": "Job Group",
-          "value": "Operations",
-          "value_type": "single_select"
-        },
-        {
-          "id": 2193086,
-          "name": "Job Level",
-          "value": [
-            "6"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 31285124,
-          "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/spreadsheets/d/18yPbaP1mAEZ66aiAw94ghoj03QeOwy2dqech7scX7uM/edit?resourcekey=0-e1NXXQ6Vasm9OVaac71LQg",
-          "value_type": "long_text"
-        }
-      ],
-      "id": 8125600,
-      "updated_at": "2026-12-07T16:12:12-05:00",
-      "requisition_id": "5292",
-      "title": "International Readiness Ride-Hail, Program Manager ",
-      "company_name": "Waymo",
-      "first_published": "2026-10-28T12:52:42-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5457,54 +5363,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8435392",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3536343,
-      "location": {
-        "name": "Mountain View, California, United States, San Francisco, California, United States"
-      },
-      "metadata": [
-        {
-          "id": 140578,
-          "name": "Job Group",
-          "value": "Software Engineering",
-          "value_type": "single_select"
-        },
-        {
-          "id": 2193086,
-          "name": "Job Level",
-          "value": [
-            "4",
-            "5"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 31285124,
-          "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/document/d/1ZlwMTP74CCUsjxNLv9CaLNLrVvCzNy2Q6ayHfGTY2d4/edit?resourcekey=0-CZvpvOAmqbI8LRNTsMddzA&tab=t.0",
-          "value_type": "long_text"
-        }
-      ],
-      "id": 8435392,
-      "updated_at": "2026-12-07T14:48:05-05:00",
-      "requisition_id": "5357",
-      "title": "Machine Learning Engineer, DRV, Scenes",
-      "company_name": "Waymo",
-      "first_published": "2026-12-01T17:09:06-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8212440",
       "data_compliance": [
         {
@@ -5565,7 +5423,7 @@
       ],
       "internal_job_id": 3436620,
       "location": {
-        "name": "MountainView, CA, United States  "
+        "name": "Mountain View, CA, United States  "
       },
       "metadata": [
         {
@@ -5591,7 +5449,7 @@
         }
       ],
       "id": 7905643,
-      "updated_at": "2026-12-07T14:48:03-05:00",
+      "updated_at": "2026-12-08T10:50:32-05:00",
       "requisition_id": "5012",
       "title": "Machine Learning Engineer, Marketplace Pricing",
       "company_name": "Waymo",
@@ -5644,6 +5502,54 @@
       "title": "Machine Learning Engineer, Prediction & Planning",
       "company_name": "Waymo",
       "first_published": "2025-04-28T18:13:11-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8435392",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3536343,
+      "location": {
+        "name": "Mountain View, California, United States, San Francisco, California, United States"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": "Software Engineering",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": [
+            "4",
+            "5"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": "https://docs.google.com/document/d/1ZlwMTP74CCUsjxNLv9CaLNLrVvCzNy2Q6ayHfGTY2d4/edit?resourcekey=0-CZvpvOAmqbI8LRNTsMddzA&tab=t.0",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8435392,
+      "updated_at": "2026-12-08T19:45:52-05:00",
+      "requisition_id": "5357",
+      "title": "Machine Learning Engineer, Scenes, Traffic Controls",
+      "company_name": "Waymo",
+      "first_published": "2026-12-01T17:09:06-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -6025,53 +5931,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8231377",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3561983,
-      "location": {
-        "name": "Austin, TX, USA"
-      },
-      "metadata": [
-        {
-          "id": 140578,
-          "name": "Job Group",
-          "value": "Finance, Business Systems, and Global Places & Services",
-          "value_type": "single_select"
-        },
-        {
-          "id": 2193086,
-          "name": "Job Level",
-          "value": [
-            "5"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 31285124,
-          "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/spreadsheets/d/1tGflerVofB_qy0IOjaMll2189T3aHkfBQB8AMMAaZ5A/edit?resourcekey=0-XsqjmfX1up6JQn8XCen0Cg",
-          "value_type": "long_text"
-        }
-      ],
-      "id": 8231377,
-      "updated_at": "2026-12-07T14:48:06-05:00",
-      "requisition_id": "5461",
-      "title": "Network Operations Manager",
-      "company_name": "Waymo",
-      "first_published": "2026-09-24T17:58:39-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8044544",
       "data_compliance": [
         {
@@ -6115,6 +5974,53 @@
       "title": "Network Operations Manager",
       "company_name": "Waymo",
       "first_published": "2026-07-14T10:51:32-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8231377",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3561983,
+      "location": {
+        "name": "Austin, TX, USA"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": "Finance, Business Systems, and Global Places & Services",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": [
+            "5"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": "https://docs.google.com/spreadsheets/d/1tGflerVofB_qy0IOjaMll2189T3aHkfBQB8AMMAaZ5A/edit?resourcekey=0-XsqjmfX1up6JQn8XCen0Cg",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8231377,
+      "updated_at": "2026-12-07T14:48:06-05:00",
+      "requisition_id": "5461",
+      "title": "Network Operations Manager",
+      "company_name": "Waymo",
+      "first_published": "2026-09-24T17:58:39-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -6450,53 +6356,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8191127",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3544622,
-      "location": {
-        "name": "London, England, United Kingdom"
-      },
-      "metadata": [
-        {
-          "id": 140578,
-          "name": "Job Group",
-          "value": "People",
-          "value_type": "single_select"
-        },
-        {
-          "id": 2193086,
-          "name": "Job Level",
-          "value": [
-            "6"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 31285124,
-          "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/spreadsheets/d/1VmzdA_OI94WUyB164T9vDliZDCjNpNVdpXVOynmpgLQ/edit",
-          "value_type": "long_text"
-        }
-      ],
-      "id": 8191127,
-      "updated_at": "2026-12-07T14:48:05-05:00",
-      "requisition_id": "5380",
-      "title": "People Site Partner, London",
-      "company_name": "Waymo",
-      "first_published": "2026-09-25T10:41:29-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8247216",
       "data_compliance": [
         {
@@ -6728,6 +6587,53 @@
       "title": "Principal Software Engineer, Post Training",
       "company_name": "Waymo",
       "first_published": "2026-08-24T19:25:01-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8379913",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3617378,
+      "location": {
+        "name": "Mountain View, CA, USA"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": "Finance, Business Systems, and Global Places & Services",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": [
+            "6"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": "https://docs.google.com/spreadsheets/d/1cjw2jUJVsogAq0mo9cO5Hzf1gjed8vV1XoIJPj63oyY/edit?resourcekey=0-JYo0qMDsXiGlMtmruurtMQ",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8379913,
+      "updated_at": "2026-12-11T10:16:00-05:00",
+      "requisition_id": "5690",
+      "title": "Process Excellence & Governance Manager ",
+      "company_name": "Waymo",
+      "first_published": "2026-12-10T14:56:02-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7200,6 +7106,53 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8205611",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3551363,
+      "location": {
+        "name": "Tempe, AZ, USA"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": "Operations",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": [
+            "4"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": "https://docs.google.com/spreadsheets/d/1SRiJv5Xgp2y-EZMn8KCpCTDpIwLY_-Dq35lcXxxa7QY/edit",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8205611,
+      "updated_at": "2026-12-10T15:16:49-05:00",
+      "requisition_id": "5414",
+      "title": "Proving Ground Technician Manager",
+      "company_name": "Waymo",
+      "first_published": "2026-09-22T13:51:35-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8354618",
       "data_compliance": [
         {
@@ -7260,7 +7213,7 @@
       ],
       "internal_job_id": 3609138,
       "location": {
-        "name": "New York City, NY, USA; Washington, D.C."
+        "name": "New York City, NY, USA; Washington, DC, USA"
       },
       "metadata": [
         {
@@ -7285,7 +7238,7 @@
         }
       ],
       "id": 8350109,
-      "updated_at": "2026-12-07T14:48:08-05:00",
+      "updated_at": "2026-12-08T10:52:48-05:00",
       "requisition_id": "5648",
       "title": "Rapid Deploy Specialist, AMER East",
       "company_name": "Waymo",
@@ -7401,7 +7354,7 @@
       ],
       "internal_job_id": 3610654,
       "location": {
-        "name": "Mountain View, California, USA: Playa Vista, California, USA "
+        "name": "Mountain View, California, USA; Playa Vista, California, USA "
       },
       "metadata": [
         {
@@ -7426,7 +7379,7 @@
         }
       ],
       "id": 8353959,
-      "updated_at": "2026-12-07T14:48:08-05:00",
+      "updated_at": "2026-12-08T10:51:13-05:00",
       "requisition_id": "5668",
       "title": "Real Estate Manager, North America, West ",
       "company_name": "Waymo",
@@ -7615,11 +7568,59 @@
         }
       ],
       "id": 8165872,
-      "updated_at": "2026-12-07T14:48:02-05:00",
+      "updated_at": "2026-12-09T12:27:02-05:00",
       "requisition_id": "4391",
       "title": "Research Scientist, RL for Autonomous Planning & World Modeling  ",
       "company_name": "Waymo",
       "first_published": "2026-08-29T22:06:16-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8469964",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3671262,
+      "location": {
+        "name": "Mountain View, CA, USA; San Francisco, CA, USA"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": "AI Foundations",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": [
+            "4",
+            "5"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": "https://docs.google.com/document/d/1ZiwbXcxfkiHU7VVWnPpaxPtodqdRJIXMQ4DGDotPAMw/edit?tab=t.0",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8469964,
+      "updated_at": "2026-12-10T15:41:22-05:00",
+      "requisition_id": "5750",
+      "title": "Research Scientist, World Action Model",
+      "company_name": "Waymo",
+      "first_published": "2026-12-10T15:41:22-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7850,7 +7851,7 @@
         }
       ],
       "id": 8357292,
-      "updated_at": "2026-12-07T14:48:08-05:00",
+      "updated_at": "2026-12-11T12:22:34-05:00",
       "requisition_id": "5520",
       "title": "Security Operations Center Watch Lead",
       "company_name": "Waymo",
@@ -7953,6 +7954,53 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8042296",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3485850,
+      "location": {
+        "name": "San Francisco, CA, USA; Mountain View, CA, USA"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": "Insurance",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": [
+            "5"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": "https://docs.google.com/spreadsheets/d/186_9Gd6y19rzB6SeFgfxO1MAXF1cSU61XZDsP3CiwhA/edit",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8042296,
+      "updated_at": "2026-12-08T14:07:13-05:00",
+      "requisition_id": "5218",
+      "title": "Senior Actuary",
+      "company_name": "Waymo",
+      "first_published": "2026-12-08T14:07:13-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8373925",
       "data_compliance": [
         {
@@ -8043,54 +8091,6 @@
       "title": "Senior Android Engineer, In-Car Experience",
       "company_name": "Waymo",
       "first_published": "2025-12-26T16:54:59-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=7382506",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3290851,
-      "location": {
-        "name": "San Francisco, CA, USA; Mountain View, CA, USA"
-      },
-      "metadata": [
-        {
-          "id": 140578,
-          "name": "Job Group",
-          "value": "Software Engineering",
-          "value_type": "single_select"
-        },
-        {
-          "id": 2193086,
-          "name": "Job Level",
-          "value": [
-            "4",
-            "5"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 31285124,
-          "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/document/d/1zlX4GfH41-j7UzUgsbmvIHnD-LhZpuK1af0iaK1X7tM/edit?resourcekey=0-PDx2zAlvJFBhR-5L2gCHrQ&tab=t.0",
-          "value_type": "long_text"
-        }
-      ],
-      "id": 7382506,
-      "updated_at": "2026-12-07T14:48:02-05:00",
-      "requisition_id": "3969",
-      "title": "Senior Android Platform Engineer",
-      "company_name": "Waymo",
-      "first_published": "2025-11-07T16:29:52-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -8417,9 +8417,9 @@
         }
       ],
       "id": 8353664,
-      "updated_at": "2026-12-07T14:48:04-05:00",
+      "updated_at": "2026-12-10T12:58:40-05:00",
       "requisition_id": "5294",
-      "title": "Senior Diagnostics Engineer",
+      "title": "Senior Diagnostics and Field Engineer",
       "company_name": "Waymo",
       "first_published": "2026-11-04T14:03:18-05:00",
       "language": "en",
@@ -8605,7 +8605,7 @@
         }
       ],
       "id": 8380137,
-      "updated_at": "2026-12-07T14:48:09-05:00",
+      "updated_at": "2026-12-10T16:59:37-05:00",
       "requisition_id": "5691",
       "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
       "company_name": "Waymo",
@@ -8675,7 +8675,7 @@
       ],
       "internal_job_id": 3449507,
       "location": {
-        "name": "San Francisco, CA; Mountain  View, CA, USA"
+        "name": "San Francisco, CA; Mountain View, CA, USA"
       },
       "metadata": [
         {
@@ -8700,7 +8700,7 @@
         }
       ],
       "id": 7939542,
-      "updated_at": "2026-12-07T14:48:03-05:00",
+      "updated_at": "2026-12-08T10:48:01-05:00",
       "requisition_id": "4921",
       "title": "Senior Machine Learning Engineer, Fleet Monitoring & Response",
       "company_name": "Waymo",
@@ -9409,7 +9409,7 @@
         }
       ],
       "id": 8407414,
-      "updated_at": "2026-12-07T14:48:09-05:00",
+      "updated_at": "2026-12-08T12:30:49-05:00",
       "requisition_id": "5724",
       "title": "Senior Research Scientist, Foundation Models Recipes",
       "company_name": "Waymo",
@@ -9785,7 +9785,7 @@
         }
       ],
       "id": 8380173,
-      "updated_at": "2026-12-07T14:48:08-05:00",
+      "updated_at": "2026-12-11T13:51:18-05:00",
       "requisition_id": "5692",
       "title": "Senior Signal Integrity and Power Integrity Engineer",
       "company_name": "Waymo",
@@ -11207,53 +11207,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=7495240",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3324922,
-      "location": {
-        "name": "Mountain View, CA, USA; San Francisco, CA, USA"
-      },
-      "metadata": [
-        {
-          "id": 140578,
-          "name": "Job Group",
-          "value": "Software Engineering",
-          "value_type": "single_select"
-        },
-        {
-          "id": 2193086,
-          "name": "Job Level",
-          "value": [
-            "7"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 31285124,
-          "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/document/d/1tGgrDeGcdVGnMO_3CF5FGulupPbXLaT--_jgwoAEWkg/edit?resourcekey=0-elsdOwZiivse0MDSFJDUZQ&tab=t.0",
-          "value_type": "long_text"
-        }
-      ],
-      "id": 7495240,
-      "updated_at": "2026-12-07T14:48:02-05:00",
-      "requisition_id": "4441",
-      "title": "Senior Staff Technical Lead Manager, Perception Optimization",
-      "company_name": "Waymo",
-      "first_published": "2025-12-26T17:44:44-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8311552",
       "data_compliance": [
         {
@@ -11597,7 +11550,7 @@
       ],
       "internal_job_id": 3513229,
       "location": {
-        "name": "Mountain View, Ca USA;Novi, Mi, USA"
+        "name": "Mountain View, CA USA; Novi, MI, USA"
       },
       "metadata": [
         {
@@ -11622,7 +11575,7 @@
         }
       ],
       "id": 8110214,
-      "updated_at": "2026-12-07T14:48:04-05:00",
+      "updated_at": "2026-12-08T16:11:28-05:00",
       "requisition_id": "5197",
       "title": "Senior Vehicle Interior Engineer",
       "company_name": "Waymo",
@@ -11772,6 +11725,96 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8472128",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3672952,
+      "location": {
+        "name": "PERM - N/A"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": null,
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": null,
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8472128,
+      "updated_at": "2026-12-09T22:31:40-05:00",
+      "requisition_id": "5757",
+      "title": "Software Engineer",
+      "company_name": "Waymo",
+      "first_published": "2026-12-09T22:31:40-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8472099",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3672920,
+      "location": {
+        "name": "PERM - N/A"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": null,
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": null,
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8472099,
+      "updated_at": "2026-12-09T22:18:28-05:00",
+      "requisition_id": "5756",
+      "title": "Software Engineer",
+      "company_name": "Waymo",
+      "first_published": "2026-12-09T22:18:28-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8407626",
       "data_compliance": [
         {
@@ -11813,6 +11856,51 @@
       "title": "Software Engineer",
       "company_name": "Waymo",
       "first_published": "2026-11-20T19:38:31-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8471762",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3672569,
+      "location": {
+        "name": "PERM - N/A"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": null,
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": null,
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8471762,
+      "updated_at": "2026-12-09T21:59:51-05:00",
+      "requisition_id": "5754",
+      "title": "Software Engineer",
+      "company_name": "Waymo",
+      "first_published": "2026-12-09T21:59:51-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -11862,7 +11950,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=7698498",
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8472166",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -11873,38 +11961,36 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3384075,
+      "internal_job_id": 3672995,
       "location": {
-        "name": "Taipei, Taiwan; Hsinchu, Taiwan"
+        "name": "PERM - N/A"
       },
       "metadata": [
         {
           "id": 140578,
           "name": "Job Group",
-          "value": "Software Engineering",
+          "value": null,
           "value_type": "single_select"
         },
         {
           "id": 2193086,
           "name": "Job Level",
-          "value": [
-            "4"
-          ],
+          "value": null,
           "value_type": "multi_select"
         },
         {
           "id": 31285124,
           "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/document/d/1mjRmRJLL4RmFJzCJ2axdZ5GjLNoLl8BlupFBbrVQXWM/edit?resourcekey=0-qLsYH9aO0cLkcjceb8KWIg&tab=t.0",
+          "value": null,
           "value_type": "long_text"
         }
       ],
-      "id": 7698498,
-      "updated_at": "2026-12-07T14:48:03-05:00",
-      "requisition_id": "4658",
-      "title": "Software Engineer, Machine Learning Tooling",
+      "id": 8472166,
+      "updated_at": "2026-12-09T22:38:55-05:00",
+      "requisition_id": "5758",
+      "title": "Software Engineer 4",
       "company_name": "Waymo",
-      "first_published": "2026-03-16T14:30:27-04:00",
+      "first_published": "2026-12-09T22:38:55-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -11952,53 +12038,6 @@
       "title": "Software Engineer, Marketplace Logistic",
       "company_name": "Waymo",
       "first_published": "2026-08-18T14:21:35-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=7458393",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3314751,
-      "location": {
-        "name": "London, UK"
-      },
-      "metadata": [
-        {
-          "id": 140578,
-          "name": "Job Group",
-          "value": "Engineering Operations",
-          "value_type": "single_select"
-        },
-        {
-          "id": 2193086,
-          "name": "Job Level",
-          "value": [
-            "5"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 31285124,
-          "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/document/d/1fgjsKbYuAKq2gRS0SqRaRYN8_FWHd0d7uq-RYNOa8Pc/edit?tab=t.0#heading=h.sn8s33ehil44",
-          "value_type": "long_text"
-        }
-      ],
-      "id": 7458393,
-      "updated_at": "2026-12-07T14:48:02-05:00",
-      "requisition_id": "4364",
-      "title": "Software Quality Operations Specialist",
-      "company_name": "Waymo",
-      "first_published": "2026-02-09T15:10:46-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -12051,53 +12090,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8244713",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3567291,
-      "location": {
-        "name": "Austin, TX, USA"
-      },
-      "metadata": [
-        {
-          "id": 140578,
-          "name": "Job Group",
-          "value": "Policy",
-          "value_type": "single_select"
-        },
-        {
-          "id": 2193086,
-          "name": "Job Level",
-          "value": [
-            "5"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 31285124,
-          "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/spreadsheets/d/1ofR-g0cI81qTpvneuMPu3pKZoXissv82zsAwT5zRQL0/edit",
-          "value_type": "long_text"
-        }
-      ],
-      "id": 8244713,
-      "updated_at": "2026-12-07T14:48:06-05:00",
-      "requisition_id": "5498",
-      "title": "Southwest Policy Manager",
-      "company_name": "Waymo",
-      "first_published": "2026-10-27T19:47:17-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8140624",
       "data_compliance": [
         {
@@ -12111,7 +12103,7 @@
       ],
       "internal_job_id": 3523126,
       "location": {
-        "name": "Mountain View, CA, USA; San Francisco, CA, USA; Tempe, AZ, USA"
+        "name": "Mountain View, CA, USA; San Francisco, CA, USA; Tempe, AZ, USA; New York, NY, USA; Washington DC, USA"
       },
       "metadata": [
         {
@@ -12136,7 +12128,7 @@
         }
       ],
       "id": 8140624,
-      "updated_at": "2026-12-07T14:48:05-05:00",
+      "updated_at": "2026-12-10T13:56:09-05:00",
       "requisition_id": "5305",
       "title": "Specialist, Incident Readiness ",
       "company_name": "Waymo",
@@ -12419,7 +12411,7 @@
         }
       ],
       "id": 7593522,
-      "updated_at": "2026-12-07T14:48:03-05:00",
+      "updated_at": "2026-12-08T10:54:19-05:00",
       "requisition_id": "4575",
       "title": "Staff Machine Learning Engineer, Data Flywheel",
       "company_name": "Waymo",
@@ -12549,7 +12541,7 @@
           "id": 2193086,
           "name": "Job Level",
           "value": [
-            "6"
+            "5"
           ],
           "value_type": "multi_select"
         },
@@ -12561,8 +12553,8 @@
         }
       ],
       "id": 7429791,
-      "updated_at": "2026-12-07T14:48:02-05:00",
-      "requisition_id": "5352",
+      "updated_at": "2026-12-09T18:17:00-05:00",
+      "requisition_id": "4068",
       "title": "Staff Machine Learning Engineer, Mapping",
       "company_name": "Waymo",
       "first_published": "2025-12-09T16:22:20-05:00",
@@ -12796,7 +12788,7 @@
         }
       ],
       "id": 7595124,
-      "updated_at": "2026-12-07T14:48:03-05:00",
+      "updated_at": "2026-12-09T12:27:54-05:00",
       "requisition_id": "4577",
       "title": "Staff Machine Learning Engineer – VLM/LLM",
       "company_name": "Waymo",
@@ -12895,6 +12887,53 @@
       "title": "Staff ML Engineer, Generative Model Performance & Efficiency",
       "company_name": "Waymo",
       "first_published": "2026-06-29T18:08:47-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8458879",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3663300,
+      "location": {
+        "name": "Mountain View, CA, US; San Francisco, CA, US"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": "Product",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": [
+            "6"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": "https://docs.google.com/document/d/13qE9MdHD5cuBX83MtlAp4wfYPFHzD0NsEPAxs2LbrZk/edit?resourcekey=0-_XNkf63TKtS8Qwmw_04RDg&tab=t.0",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8458879,
+      "updated_at": "2026-12-09T17:10:35-05:00",
+      "requisition_id": "5745",
+      "title": "Staff Product Data Scientist, Expansion",
+      "company_name": "Waymo",
+      "first_published": "2026-12-09T12:26:52-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -13032,7 +13071,7 @@
         }
       ],
       "id": 8075587,
-      "updated_at": "2026-12-07T14:48:04-05:00",
+      "updated_at": "2026-12-08T12:30:21-05:00",
       "requisition_id": "5156",
       "title": "Staff Research Scientist, Foundation Models Recipes",
       "company_name": "Waymo",
@@ -13079,9 +13118,9 @@
         }
       ],
       "id": 8110366,
-      "updated_at": "2026-12-07T14:48:04-05:00",
+      "updated_at": "2026-12-08T14:09:42-05:00",
       "requisition_id": "5282",
-      "title": "Staff Software Engineer, Behavior Test Engineering",
+      "title": "Staff Software Engineer, Behavior Verification",
       "company_name": "Waymo",
       "first_published": "2026-08-06T12:53:25-04:00",
       "language": "en",
@@ -13267,7 +13306,7 @@
         }
       ],
       "id": 7912801,
-      "updated_at": "2026-12-07T14:48:03-05:00",
+      "updated_at": "2026-12-10T11:23:17-05:00",
       "requisition_id": "5024",
       "title": "Staff Software Engineer, Driver Validation ",
       "company_name": "Waymo",
@@ -13443,7 +13482,6 @@
           "id": 2193086,
           "name": "Job Level",
           "value": [
-            "5",
             "6"
           ],
           "value_type": "multi_select"
@@ -13456,7 +13494,7 @@
         }
       ],
       "id": 7222566,
-      "updated_at": "2026-12-07T14:48:01-05:00",
+      "updated_at": "2026-12-08T19:30:59-05:00",
       "requisition_id": "3699",
       "title": "Staff Software Engineer, Simulator Platform",
       "company_name": "Waymo",
@@ -13748,6 +13786,53 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8470516",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3671560,
+      "location": {
+        "name": "Mountain View, CA, US; San Francisco, CA, US"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": "Systems Engineering",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": [
+            "6"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": "https://docs.google.com/document/d/1k0vwo3B7sgto3hfwTDhZ3VQJPmJjkCGxCczePtLwNR8/edit?resourcekey=0-ZRMgk-Y6y184xicsd4ow8Q&tab=t.0",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8470516,
+      "updated_at": "2026-12-09T21:23:10-05:00",
+      "requisition_id": "5751",
+      "title": "Staff Systems Engineer, Fleet Resiliency",
+      "company_name": "Waymo",
+      "first_published": "2026-12-09T21:23:10-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=7450706",
       "data_compliance": [
         {
@@ -13938,53 +14023,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=7540809",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3338428,
-      "location": {
-        "name": "Mountain View, CA, USA; San Francisco, CA, USA"
-      },
-      "metadata": [
-        {
-          "id": 140578,
-          "name": "Job Group",
-          "value": "Software Engineering",
-          "value_type": "single_select"
-        },
-        {
-          "id": 2193086,
-          "name": "Job Level",
-          "value": [
-            "6"
-          ],
-          "value_type": "multi_select"
-        },
-        {
-          "id": 31285124,
-          "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/document/d/1-GBw45Pibsj3nadKPX36n9cwBXumpA2KT0ycWVO0JeQ/edit?tab=t.0",
-          "value_type": "long_text"
-        }
-      ],
-      "id": 7540809,
-      "updated_at": "2026-12-07T14:48:02-05:00",
-      "requisition_id": "4509",
-      "title": "Staff Tech Lead Software Engineer, Vehicle Realism Platform",
-      "company_name": "Waymo",
-      "first_published": "2026-01-16T18:10:46-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8209835",
       "data_compliance": [
         {
@@ -14028,6 +14066,53 @@
       "title": "Staff Tech Lead Software Engineer, Vehicle Realism Platform",
       "company_name": "Waymo",
       "first_published": "2026-09-18T19:25:06-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=7540809",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3338428,
+      "location": {
+        "name": "Mountain View, CA, USA; San Francisco, CA, USA"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": "Software Engineering",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": [
+            "6"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": "https://docs.google.com/document/d/1-GBw45Pibsj3nadKPX36n9cwBXumpA2KT0ycWVO0JeQ/edit?tab=t.0",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 7540809,
+      "updated_at": "2026-12-07T14:48:02-05:00",
+      "requisition_id": "4509",
+      "title": "Staff Tech Lead Software Engineer, Vehicle Realism Platform",
+      "company_name": "Waymo",
+      "first_published": "2026-01-16T18:10:46-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -14117,7 +14202,7 @@
         }
       ],
       "id": 7839759,
-      "updated_at": "2026-12-07T14:48:02-05:00",
+      "updated_at": "2026-12-09T22:59:14-05:00",
       "requisition_id": "4425",
       "title": "Staff Technical Lead Manager, Scenes",
       "company_name": "Waymo",
@@ -14280,7 +14365,7 @@
       ],
       "internal_job_id": 3322887,
       "location": {
-        "name": "Mountain View, Ca, USA;Novi, Mi, USA"
+        "name": "Mountain View, CA, USA"
       },
       "metadata": [
         {
@@ -14306,7 +14391,7 @@
         }
       ],
       "id": 8427947,
-      "updated_at": "2026-12-07T14:48:02-05:00",
+      "updated_at": "2026-12-08T21:49:43-05:00",
       "requisition_id": "4435",
       "title": "Staff Vehicle Controls Engineer, Steering",
       "company_name": "Waymo",
@@ -14689,7 +14774,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=7527054",
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8472088",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -14700,38 +14785,36 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3334142,
+      "internal_job_id": 3672910,
       "location": {
-        "name": "Warsaw, Masovian Voivodeship"
+        "name": "PERM - N/A"
       },
       "metadata": [
         {
           "id": 140578,
           "name": "Job Group",
-          "value": "Software Engineering",
+          "value": null,
           "value_type": "single_select"
         },
         {
           "id": 2193086,
           "name": "Job Level",
-          "value": [
-            "6"
-          ],
+          "value": null,
           "value_type": "multi_select"
         },
         {
           "id": 31285124,
           "name": "WWH Req Intake Form",
-          "value": "https://docs.google.com/document/d/1IBUWnq0NeRCa0OaA5DydUYif8lrwvj9WM3AgwKRSn6Q/edit?usp=sharing",
+          "value": null,
           "value_type": "long_text"
         }
       ],
-      "id": 7527054,
-      "updated_at": "2026-12-07T14:48:02-05:00",
-      "requisition_id": "4483",
-      "title": "Tech Lead Manager, Backend",
+      "id": 8472088,
+      "updated_at": "2026-12-09T22:43:10-05:00",
+      "requisition_id": "5755",
+      "title": "Systems Test Engineer",
       "company_name": "Waymo",
-      "first_published": "2026-01-16T23:44:03-05:00",
+      "first_published": "2026-12-09T22:03:59-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -15010,7 +15093,7 @@
         }
       ],
       "id": 7460470,
-      "updated_at": "2026-12-07T14:48:02-05:00",
+      "updated_at": "2026-12-09T23:01:48-05:00",
       "requisition_id": "4376",
       "title": "Technical Lead Manager, Machine Learning, Maneuvering Tech",
       "company_name": "Waymo",
@@ -15157,6 +15240,53 @@
       "title": "Technical Program Manager, Systems Engineering",
       "company_name": "Waymo",
       "first_published": "2026-03-20T13:59:18-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://careers.withwaymo.com/jobs?gh_jid=8348307",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3608396,
+      "location": {
+        "name": "Washington,  DC, USA, New York, New York, USA"
+      },
+      "metadata": [
+        {
+          "id": 140578,
+          "name": "Job Group",
+          "value": "Finance, Business Systems, and Global Places & Services",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2193086,
+          "name": "Job Level",
+          "value": [
+            "5"
+          ],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 31285124,
+          "name": "WWH Req Intake Form",
+          "value": "https://docs.google.com/spreadsheets/d/1onlUPWKD_Edb48CfZlCsz59bV7r05CMOFPtjYMnwP-4/edit",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8348307,
+      "updated_at": "2026-12-10T14:36:21-05:00",
+      "requisition_id": "5642",
+      "title": "Utilities Program Manager, AMER",
+      "company_name": "Waymo",
+      "first_published": "2026-11-09T16:56:07-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -15481,7 +15611,7 @@
         }
       ],
       "id": 8351324,
-      "updated_at": "2026-12-07T14:48:08-05:00",
+      "updated_at": "2026-12-08T13:16:58-05:00",
       "requisition_id": "5654",
       "title": "Zoning Manager, US",
       "company_name": "Waymo",
