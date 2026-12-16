@@ -1,66 +1,8 @@
 {
   "company": "theeyedoctors",
-  "fetched_at": "2026-12-13T17:04:19.800349",
-  "job_count": 15,
+  "fetched_at": "2026-12-16T14:03:03.092609",
+  "job_count": 14,
   "jobs": [
-    {
-      "absolute_url": "https://www.theeyedoctors.net/careers/?gh_jid=8950496002",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_optional",
-      "internal_job_id": 6587173002,
-      "location": {
-        "name": "Emporia, KS"
-      },
-      "metadata": [
-        {
-          "id": 4122753002,
-          "name": "Title",
-          "value": "Assistant Manager",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4122752002,
-          "name": "Brand",
-          "value": "The EyeDoctors",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4233969002,
-          "name": "State",
-          "value": "Kansas",
-          "value_type": "single_select"
-        },
-        {
-          "id": 10823239002,
-          "name": "Bucket Title",
-          "value": "Office Manager/Assistant Manager (OPT)",
-          "value_type": "single_select"
-        },
-        {
-          "id": 23413657002,
-          "name": "Recruiter Email",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8950496002,
-      "updated_at": "2026-12-04T14:45:40-05:00",
-      "requisition_id": "23001",
-      "title": "Assistant Office Manager",
-      "company_name": "The Eye Doctors",
-      "first_published": "2026-11-18T14:45:49-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
     {
       "absolute_url": "https://www.theeyedoctors.net/careers/?gh_jid=8956351002",
       "data_compliance": [
@@ -111,7 +53,7 @@
         }
       ],
       "id": 8956351002,
-      "updated_at": "2026-12-04T14:45:40-05:00",
+      "updated_at": "2026-12-14T19:16:48-05:00",
       "requisition_id": "23023",
       "title": "Assistant Office Manager",
       "company_name": "The Eye Doctors",
@@ -120,7 +62,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://www.theeyedoctors.net/careers/?gh_jid=8722306002",
+      "absolute_url": "https://www.theeyedoctors.net/careers/?gh_jid=8950496002",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -132,15 +74,15 @@
         }
       ],
       "education": "education_optional",
-      "internal_job_id": 5811615002,
+      "internal_job_id": 6587173002,
       "location": {
-        "name": "West Emporia, KS"
+        "name": "Emporia, KS"
       },
       "metadata": [
         {
           "id": 4122753002,
           "name": "Title",
-          "value": "Optometrist",
+          "value": "Assistant Manager",
           "value_type": "single_select"
         },
         {
@@ -158,7 +100,7 @@
         {
           "id": 10823239002,
           "name": "Bucket Title",
-          "value": "Optometrist",
+          "value": "Office Manager/Assistant Manager (OPT)",
           "value_type": "single_select"
         },
         {
@@ -168,12 +110,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8722306002,
-      "updated_at": "2026-12-04T14:45:40-05:00",
-      "requisition_id": "14765",
-      "title": "Comprehensive Optometrist",
+      "id": 8950496002,
+      "updated_at": "2026-12-14T19:16:48-05:00",
+      "requisition_id": "23001",
+      "title": "Assistant Office Manager",
       "company_name": "The Eye Doctors",
-      "first_published": "2026-08-17T15:29:31-04:00",
+      "first_published": "2026-11-18T14:45:49-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -227,11 +169,69 @@
         }
       ],
       "id": 8721346002,
-      "updated_at": "2026-12-04T14:45:40-05:00",
+      "updated_at": "2026-12-14T19:16:48-05:00",
       "requisition_id": "14922",
       "title": "Comprehensive Optometrist",
       "company_name": "The Eye Doctors",
       "first_published": "2026-08-17T12:45:35-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://www.theeyedoctors.net/careers/?gh_jid=8722306002",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_optional",
+      "internal_job_id": 5811615002,
+      "location": {
+        "name": "West Emporia, KS"
+      },
+      "metadata": [
+        {
+          "id": 4122753002,
+          "name": "Title",
+          "value": "Optometrist",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4122752002,
+          "name": "Brand",
+          "value": "The EyeDoctors",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4233969002,
+          "name": "State",
+          "value": "Kansas",
+          "value_type": "single_select"
+        },
+        {
+          "id": 10823239002,
+          "name": "Bucket Title",
+          "value": "Optometrist",
+          "value_type": "single_select"
+        },
+        {
+          "id": 23413657002,
+          "name": "Recruiter Email",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8722306002,
+      "updated_at": "2026-12-14T19:16:48-05:00",
+      "requisition_id": "14765",
+      "title": "Comprehensive Optometrist",
+      "company_name": "The Eye Doctors",
+      "first_published": "2026-08-17T15:29:31-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -285,7 +285,7 @@
         }
       ],
       "id": 8956428002,
-      "updated_at": "2026-12-04T14:45:40-05:00",
+      "updated_at": "2026-12-14T19:16:48-05:00",
       "requisition_id": "23025",
       "title": "Eyecare Assistant - Willing to Train!",
       "company_name": "The Eye Doctors",
@@ -294,7 +294,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://www.theeyedoctors.net/careers/?gh_jid=8967515002",
+      "absolute_url": "https://www.theeyedoctors.net/careers/?gh_jid=8985521002",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -306,15 +306,15 @@
         }
       ],
       "education": "education_optional",
-      "internal_job_id": 6594403002,
+      "internal_job_id": 6450427002,
       "location": {
-        "name": "Manhattan, KS"
+        "name": "Olathe, KS"
       },
       "metadata": [
         {
           "id": 4122753002,
           "name": "Title",
-          "value": "Front Office Specialist",
+          "value": "Optical Technician",
           "value_type": "single_select"
         },
         {
@@ -332,7 +332,7 @@
         {
           "id": 10823239002,
           "name": "Bucket Title",
-          "value": "Front Desk (OPT)",
+          "value": "Optical Technician (OPT)",
           "value_type": "single_select"
         },
         {
@@ -342,128 +342,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8967515002,
-      "updated_at": "2026-12-04T14:45:40-05:00",
-      "requisition_id": "23087",
-      "title": "Front Office Specialist - Training Provided!",
+      "id": 8985521002,
+      "updated_at": "2026-12-14T19:16:48-05:00",
+      "requisition_id": "21991",
+      "title": "Eyewear Sales Associate, Training provided! ",
       "company_name": "The Eye Doctors",
-      "first_published": "2026-12-01T15:09:38-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://www.theeyedoctors.net/careers/?gh_jid=8944820002",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_optional",
-      "internal_job_id": 6584608002,
-      "location": {
-        "name": "Topeka, KS"
-      },
-      "metadata": [
-        {
-          "id": 4122753002,
-          "name": "Title",
-          "value": "Front Office Specialist",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4122752002,
-          "name": "Brand",
-          "value": "The EyeDoctors",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4233969002,
-          "name": "State",
-          "value": "Kansas",
-          "value_type": "single_select"
-        },
-        {
-          "id": 10823239002,
-          "name": "Bucket Title",
-          "value": "Front Desk (OPT)",
-          "value_type": "single_select"
-        },
-        {
-          "id": 23413657002,
-          "name": "Recruiter Email",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8944820002,
-      "updated_at": "2026-12-04T14:45:40-05:00",
-      "requisition_id": "22967",
-      "title": "Front Office Specialist - Training Provided!",
-      "company_name": "The Eye Doctors",
-      "first_published": "2026-11-16T11:56:06-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://www.theeyedoctors.net/careers/?gh_jid=8885205002",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_optional",
-      "internal_job_id": 6449395002,
-      "location": {
-        "name": "Topeka, Kansas"
-      },
-      "metadata": [
-        {
-          "id": 4122753002,
-          "name": "Title",
-          "value": "Optometrist",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4122752002,
-          "name": "Brand",
-          "value": "The EyeDoctors",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4233969002,
-          "name": "State",
-          "value": "Kansas",
-          "value_type": "single_select"
-        },
-        {
-          "id": 10823239002,
-          "name": "Bucket Title",
-          "value": "Optometrist",
-          "value_type": "single_select"
-        },
-        {
-          "id": 23413657002,
-          "name": "Recruiter Email",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8885205002,
-      "updated_at": "2026-12-04T14:45:40-05:00",
-      "requisition_id": "21966",
-      "title": "Full-Time Optometrist ",
-      "company_name": "The Eye Doctors",
-      "first_published": "2026-10-13T09:28:13-04:00",
+      "first_published": "2026-12-14T12:22:47-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -517,11 +401,69 @@
         }
       ],
       "id": 8885211002,
-      "updated_at": "2026-12-04T14:45:40-05:00",
+      "updated_at": "2026-12-14T19:16:48-05:00",
       "requisition_id": "22728",
       "title": "Full-Time Optometrist ",
       "company_name": "The Eye Doctors",
       "first_published": "2026-10-13T09:34:48-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://www.theeyedoctors.net/careers/?gh_jid=8885205002",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_optional",
+      "internal_job_id": 6449395002,
+      "location": {
+        "name": "Topeka, Kansas"
+      },
+      "metadata": [
+        {
+          "id": 4122753002,
+          "name": "Title",
+          "value": "Optometrist",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4122752002,
+          "name": "Brand",
+          "value": "The EyeDoctors",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4233969002,
+          "name": "State",
+          "value": "Kansas",
+          "value_type": "single_select"
+        },
+        {
+          "id": 10823239002,
+          "name": "Bucket Title",
+          "value": "Optometrist",
+          "value_type": "single_select"
+        },
+        {
+          "id": 23413657002,
+          "name": "Recruiter Email",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8885205002,
+      "updated_at": "2026-12-14T19:16:48-05:00",
+      "requisition_id": "21966",
+      "title": "Full-Time Optometrist ",
+      "company_name": "The Eye Doctors",
+      "first_published": "2026-10-13T09:28:13-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -575,7 +517,7 @@
         }
       ],
       "id": 8730140002,
-      "updated_at": "2026-12-04T14:45:40-05:00",
+      "updated_at": "2026-12-14T19:16:48-05:00",
       "requisition_id": "22290",
       "title": "Office Manager",
       "company_name": "The Eye Doctors",
@@ -633,7 +575,7 @@
         }
       ],
       "id": 8888231002,
-      "updated_at": "2026-12-04T14:45:40-05:00",
+      "updated_at": "2026-12-14T19:16:48-05:00",
       "requisition_id": "22343",
       "title": "Optical Sales Associate / Optician - Training Provided!",
       "company_name": "The Eye Doctors",
@@ -691,69 +633,11 @@
         }
       ],
       "id": 8908757002,
-      "updated_at": "2026-12-04T14:45:40-05:00",
+      "updated_at": "2026-12-14T19:16:48-05:00",
       "requisition_id": "22805",
       "title": "Optometric Technician - Training Provided!",
       "company_name": "The Eye Doctors",
       "first_published": "2026-10-22T10:06:02-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://www.theeyedoctors.net/careers/?gh_jid=8965415002",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_optional",
-      "internal_job_id": 6593501002,
-      "location": {
-        "name": "Hiawatha, KS"
-      },
-      "metadata": [
-        {
-          "id": 4122753002,
-          "name": "Title",
-          "value": "Optical Technician",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4122752002,
-          "name": "Brand",
-          "value": "The EyeDoctors",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4233969002,
-          "name": "State",
-          "value": "Kansas",
-          "value_type": "single_select"
-        },
-        {
-          "id": 10823239002,
-          "name": "Bucket Title",
-          "value": "Optical Technician (OPT)",
-          "value_type": "single_select"
-        },
-        {
-          "id": 23413657002,
-          "name": "Recruiter Email",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8965415002,
-      "updated_at": "2026-12-04T14:45:40-05:00",
-      "requisition_id": "23071",
-      "title": "Sales Associate / Optician - Training Provided!",
-      "company_name": "The Eye Doctors",
-      "first_published": "2026-11-30T11:54:23-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -807,7 +691,7 @@
         }
       ],
       "id": 8965431002,
-      "updated_at": "2026-12-04T14:45:40-05:00",
+      "updated_at": "2026-12-14T19:16:48-05:00",
       "requisition_id": "23073",
       "title": "Sales Associate / Optician - Training Provided!",
       "company_name": "The Eye Doctors",
@@ -816,7 +700,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://www.theeyedoctors.net/careers/?gh_jid=8917348002",
+      "absolute_url": "https://www.theeyedoctors.net/careers/?gh_jid=8985273002",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -828,9 +712,9 @@
         }
       ],
       "education": "education_optional",
-      "internal_job_id": 6450427002,
+      "internal_job_id": 6602039002,
       "location": {
-        "name": "Olathe, KS"
+        "name": "Junction City, KS"
       },
       "metadata": [
         {
@@ -864,12 +748,70 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8917348002,
-      "updated_at": "2026-12-04T14:45:40-05:00",
-      "requisition_id": "21991",
+      "id": 8985273002,
+      "updated_at": "2026-12-14T19:16:48-05:00",
+      "requisition_id": "23151",
       "title": "Sales Associate / Optician - Training Provided!",
       "company_name": "The Eye Doctors",
-      "first_published": "2026-10-26T12:43:51-04:00",
+      "first_published": "2026-12-14T09:24:39-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://www.theeyedoctors.net/careers/?gh_jid=8965415002",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_optional",
+      "internal_job_id": 6593501002,
+      "location": {
+        "name": "Hiawatha, KS"
+      },
+      "metadata": [
+        {
+          "id": 4122753002,
+          "name": "Title",
+          "value": "Optical Technician",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4122752002,
+          "name": "Brand",
+          "value": "The EyeDoctors",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4233969002,
+          "name": "State",
+          "value": "Kansas",
+          "value_type": "single_select"
+        },
+        {
+          "id": 10823239002,
+          "name": "Bucket Title",
+          "value": "Optical Technician (OPT)",
+          "value_type": "single_select"
+        },
+        {
+          "id": 23413657002,
+          "name": "Recruiter Email",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8965415002,
+      "updated_at": "2026-12-14T19:16:48-05:00",
+      "requisition_id": "23071",
+      "title": "Sales Associate / Optician - Training Provided!",
+      "company_name": "The Eye Doctors",
+      "first_published": "2026-11-30T11:54:23-05:00",
       "language": "en",
       "application_deadline": null
     }
