@@ -1,6 +1,6 @@
 {
   "company": "sollishealth",
-  "fetched_at": "2026-12-14T18:36:09.004108",
+  "fetched_at": "2026-12-17T09:26:33.476596",
   "job_count": 44,
   "jobs": [
     {
@@ -599,7 +599,7 @@
         {
           "id": 6318399003,
           "name": "Shift",
-          "value": "Day",
+          "value": "Variable",
           "value_type": "single_select"
         },
         {
@@ -628,7 +628,7 @@
         }
       ],
       "id": 8075546003,
-      "updated_at": "2026-11-17T11:04:58-05:00",
+      "updated_at": "2026-12-15T09:28:14-05:00",
       "requisition_id": "2147",
       "title": "Emergency Medicine Physician - Clinic",
       "company_name": "Sollis Health",
@@ -1812,6 +1812,97 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/sollishealth/jobs/8234460003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 6067133003,
+      "location": {
+        "name": "945 5th Ave, Suite 2, New York, NY 10021"
+      },
+      "metadata": [
+        {
+          "id": 6985359003,
+          "name": "Division",
+          "value": "Clinic",
+          "value_type": "single_select"
+        },
+        {
+          "id": 6319083003,
+          "name": "Job Location Address",
+          "value": "945 5th Ave, Suite 2, New York, NY 10021",
+          "value_type": "short_text"
+        },
+        {
+          "id": 8190409003,
+          "name": "Job Family",
+          "value": "Medical Assistant",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4260663003,
+          "name": "Employment Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 13819484003,
+          "name": "Job Posting Range",
+          "value": {
+            "unit": "USD",
+            "max_value": "30.0",
+            "min_value": "20.0"
+          },
+          "value_type": "currency_range"
+        },
+        {
+          "id": 6318399003,
+          "name": "Shift",
+          "value": "Day",
+          "value_type": "single_select"
+        },
+        {
+          "id": 6318465003,
+          "name": "Shift Time",
+          "value": "7a-7p, Sundays Mondays and Thursdays",
+          "value_type": "short_text"
+        },
+        {
+          "id": 6471226003,
+          "name": "Hours Per Week",
+          "value": "36.0",
+          "value_type": "number"
+        },
+        {
+          "id": 6318466003,
+          "name": "Ability to Work Remote",
+          "value": "On-Location",
+          "value_type": "single_select"
+        },
+        {
+          "id": 14674066003,
+          "name": "PTO",
+          "value": "Accrued",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8234460003,
+      "updated_at": "2026-12-16T09:37:55-05:00",
+      "requisition_id": "2176",
+      "title": "Medical Assistant - Full Time",
+      "company_name": "Sollis Health",
+      "first_published": "2026-12-16T09:37:55-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/sollishealth/jobs/7773838003",
       "data_compliance": [
         {
@@ -1994,188 +2085,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/sollishealth/jobs/8222699003",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 6063271003,
-      "location": {
-        "name": "155 N San Vicente Blvd, Beverly Hills, CA 90211"
-      },
-      "metadata": [
-        {
-          "id": 6985359003,
-          "name": "Division",
-          "value": "Clinic",
-          "value_type": "single_select"
-        },
-        {
-          "id": 6319083003,
-          "name": "Job Location Address",
-          "value": "155 N San Vicente Blvd, Beverly Hills, CA 90211",
-          "value_type": "short_text"
-        },
-        {
-          "id": 8190409003,
-          "name": "Job Family",
-          "value": "Advanced Practice",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4260663003,
-          "name": "Employment Type",
-          "value": "Part Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 13819484003,
-          "name": "Job Posting Range",
-          "value": {
-            "unit": "USD",
-            "max_value": "100.0",
-            "min_value": "88.0"
-          },
-          "value_type": "currency_range"
-        },
-        {
-          "id": 6318399003,
-          "name": "Shift",
-          "value": "Day",
-          "value_type": "single_select"
-        },
-        {
-          "id": 6318465003,
-          "name": "Shift Time",
-          "value": "7a - 3p, 3p - 11p + weekends",
-          "value_type": "short_text"
-        },
-        {
-          "id": 6471226003,
-          "name": "Hours Per Week",
-          "value": "16.0",
-          "value_type": "number"
-        },
-        {
-          "id": 6318466003,
-          "name": "Ability to Work Remote",
-          "value": "On-Location",
-          "value_type": "single_select"
-        },
-        {
-          "id": 14674066003,
-          "name": "PTO",
-          "value": "No PTO",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8222699003,
-      "updated_at": "2026-12-02T16:01:48-05:00",
-      "requisition_id": "2172",
-      "title": "Nurse Practitioner/Physician Assistant - Emergency Medicine - Part Time",
-      "company_name": "Sollis Health",
-      "first_published": "2026-12-02T16:01:48-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/sollishealth/jobs/7645085003",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 5723720003,
-      "location": {
-        "name": "324 Royal Palm Way #100, Palm Beach, FL 33480"
-      },
-      "metadata": [
-        {
-          "id": 6985359003,
-          "name": "Division",
-          "value": "Clinic",
-          "value_type": "single_select"
-        },
-        {
-          "id": 6319083003,
-          "name": "Job Location Address",
-          "value": "324 Royal Palm Way Suite 229, Palm Beach, FL 33480",
-          "value_type": "short_text"
-        },
-        {
-          "id": 8190409003,
-          "name": "Job Family",
-          "value": "Advanced Practice",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4260663003,
-          "name": "Employment Type",
-          "value": "Part Time",
-          "value_type": "single_select"
-        },
-        {
-          "id": 13819484003,
-          "name": "Job Posting Range",
-          "value": {
-            "unit": null,
-            "max_value": "0.0",
-            "min_value": "0.0"
-          },
-          "value_type": "currency_range"
-        },
-        {
-          "id": 6318399003,
-          "name": "Shift",
-          "value": "Overnight",
-          "value_type": "single_select"
-        },
-        {
-          "id": 6318465003,
-          "name": "Shift Time",
-          "value": "11p-7a",
-          "value_type": "short_text"
-        },
-        {
-          "id": 6471226003,
-          "name": "Hours Per Week",
-          "value": "16.0",
-          "value_type": "number"
-        },
-        {
-          "id": 6318466003,
-          "name": "Ability to Work Remote",
-          "value": "On-Location",
-          "value_type": "single_select"
-        },
-        {
-          "id": 14674066003,
-          "name": "PTO",
-          "value": "No PTO",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 7645085003,
-      "updated_at": "2026-09-28T14:51:16-04:00",
-      "requisition_id": "1959",
-      "title": "Physician Assistant or Nurse Practitioner - Emergency Medicine",
-      "company_name": "Sollis Health",
-      "first_published": "2026-03-10T20:31:58-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/sollishealth/jobs/8217076003",
       "data_compliance": [
         {
@@ -2267,7 +2176,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/sollishealth/jobs/7975846003",
+      "absolute_url": "https://job-boards.greenhouse.io/sollishealth/jobs/7645085003",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -2278,9 +2187,9 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 5877614003,
+      "internal_job_id": 5723720003,
       "location": {
-        "name": "155 N San Vicente Blvd, Beverly Hills, CA 90211"
+        "name": "324 Royal Palm Way #100, Palm Beach, FL 33480"
       },
       "metadata": [
         {
@@ -2292,47 +2201,43 @@
         {
           "id": 6319083003,
           "name": "Job Location Address",
-          "value": "155 N San Vicente Blvd, Beverly Hills, CA 90211",
+          "value": "324 Royal Palm Way Suite 229, Palm Beach, FL 33480",
           "value_type": "short_text"
         },
         {
           "id": 8190409003,
           "name": "Job Family",
-          "value": "Radiology",
+          "value": "Advanced Practice",
           "value_type": "single_select"
         },
         {
           "id": 4260663003,
           "name": "Employment Type",
-          "value": "Full Time",
+          "value": "Part Time",
           "value_type": "single_select"
         },
         {
           "id": 13819484003,
           "name": "Job Posting Range",
-          "value": {
-            "unit": "USD",
-            "max_value": "63.0",
-            "min_value": "55.0"
-          },
+          "value": null,
           "value_type": "currency_range"
         },
         {
           "id": 6318399003,
           "name": "Shift",
-          "value": "Night",
+          "value": "Overnight",
           "value_type": "single_select"
         },
         {
           "id": 6318465003,
           "name": "Shift Time",
-          "value": "11p - 7a",
+          "value": "11p-7a",
           "value_type": "short_text"
         },
         {
           "id": 6471226003,
           "name": "Hours Per Week",
-          "value": "32.0",
+          "value": "16.0",
           "value_type": "number"
         },
         {
@@ -2344,16 +2249,16 @@
         {
           "id": 14674066003,
           "name": "PTO",
-          "value": "Accrued",
+          "value": "No PTO",
           "value_type": "single_select"
         }
       ],
-      "id": 7975846003,
-      "updated_at": "2026-11-04T10:08:58-05:00",
-      "requisition_id": "2100",
-      "title": "Radiology Technologist II (CT Technologist & X Ray)",
+      "id": 7645085003,
+      "updated_at": "2026-12-15T14:59:46-05:00",
+      "requisition_id": "1959",
+      "title": "Physician Assistant or Nurse Practitioner - Part Time Nights",
       "company_name": "Sollis Health",
-      "first_published": "2026-08-26T13:31:58-04:00",
+      "first_published": "2026-03-10T20:31:58-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2445,6 +2350,97 @@
       "title": "Radiology Technologist II (CT Technologist & X Ray)",
       "company_name": "Sollis Health",
       "first_published": "2026-09-24T14:09:58-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/sollishealth/jobs/7975846003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 5877614003,
+      "location": {
+        "name": "155 N San Vicente Blvd, Beverly Hills, CA 90211"
+      },
+      "metadata": [
+        {
+          "id": 6985359003,
+          "name": "Division",
+          "value": "Clinic",
+          "value_type": "single_select"
+        },
+        {
+          "id": 6319083003,
+          "name": "Job Location Address",
+          "value": "155 N San Vicente Blvd, Beverly Hills, CA 90211",
+          "value_type": "short_text"
+        },
+        {
+          "id": 8190409003,
+          "name": "Job Family",
+          "value": "Radiology",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4260663003,
+          "name": "Employment Type",
+          "value": "Full Time",
+          "value_type": "single_select"
+        },
+        {
+          "id": 13819484003,
+          "name": "Job Posting Range",
+          "value": {
+            "unit": "USD",
+            "max_value": "63.0",
+            "min_value": "55.0"
+          },
+          "value_type": "currency_range"
+        },
+        {
+          "id": 6318399003,
+          "name": "Shift",
+          "value": "Night",
+          "value_type": "single_select"
+        },
+        {
+          "id": 6318465003,
+          "name": "Shift Time",
+          "value": "11p - 7a",
+          "value_type": "short_text"
+        },
+        {
+          "id": 6471226003,
+          "name": "Hours Per Week",
+          "value": "32.0",
+          "value_type": "number"
+        },
+        {
+          "id": 6318466003,
+          "name": "Ability to Work Remote",
+          "value": "On-Location",
+          "value_type": "single_select"
+        },
+        {
+          "id": 14674066003,
+          "name": "PTO",
+          "value": "Accrued",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 7975846003,
+      "updated_at": "2026-11-04T10:08:58-05:00",
+      "requisition_id": "2100",
+      "title": "Radiology Technologist II (CT Technologist & X Ray)",
+      "company_name": "Sollis Health",
+      "first_published": "2026-08-26T13:31:58-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -2627,93 +2623,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/sollishealth/jobs/7799650003",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 5792998003,
-      "location": {
-        "name": "324 Royal Palm Way #100, Palm Beach, FL 33480"
-      },
-      "metadata": [
-        {
-          "id": 6985359003,
-          "name": "Division",
-          "value": "Clinic",
-          "value_type": "single_select"
-        },
-        {
-          "id": 6319083003,
-          "name": "Job Location Address",
-          "value": "324 Royal Palm Way #100, Palm Beach, FL 33480",
-          "value_type": "short_text"
-        },
-        {
-          "id": 8190409003,
-          "name": "Job Family",
-          "value": "Radiology",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4260663003,
-          "name": "Employment Type",
-          "value": "Per Diem W2",
-          "value_type": "single_select"
-        },
-        {
-          "id": 13819484003,
-          "name": "Job Posting Range",
-          "value": null,
-          "value_type": "currency_range"
-        },
-        {
-          "id": 6318399003,
-          "name": "Shift",
-          "value": "Overnight",
-          "value_type": "single_select"
-        },
-        {
-          "id": 6318465003,
-          "name": "Shift Time",
-          "value": "7p - 7a",
-          "value_type": "short_text"
-        },
-        {
-          "id": 6471226003,
-          "name": "Hours Per Week",
-          "value": "12.0",
-          "value_type": "number"
-        },
-        {
-          "id": 6318466003,
-          "name": "Ability to Work Remote",
-          "value": "On-Location",
-          "value_type": "single_select"
-        },
-        {
-          "id": 14674066003,
-          "name": "PTO",
-          "value": "No PTO",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 7799650003,
-      "updated_at": "2026-10-07T12:02:07-04:00",
-      "requisition_id": "2048",
-      "title": "Radiology Technologist II ( CT Technologist & X Ray) - Per Diem",
-      "company_name": "Sollis Health",
-      "first_published": "2026-07-16T16:58:25-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/sollishealth/jobs/8048153003",
       "data_compliance": [
         {
@@ -2797,6 +2706,93 @@
       "title": "Radiology Technologist II ( CT Technologist & X Ray) - Per Diem",
       "company_name": "Sollis Health",
       "first_published": "2026-10-28T13:36:22-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/sollishealth/jobs/7799650003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 5792998003,
+      "location": {
+        "name": "324 Royal Palm Way #100, Palm Beach, FL 33480"
+      },
+      "metadata": [
+        {
+          "id": 6985359003,
+          "name": "Division",
+          "value": "Clinic",
+          "value_type": "single_select"
+        },
+        {
+          "id": 6319083003,
+          "name": "Job Location Address",
+          "value": "324 Royal Palm Way #100, Palm Beach, FL 33480",
+          "value_type": "short_text"
+        },
+        {
+          "id": 8190409003,
+          "name": "Job Family",
+          "value": "Radiology",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4260663003,
+          "name": "Employment Type",
+          "value": "Per Diem W2",
+          "value_type": "single_select"
+        },
+        {
+          "id": 13819484003,
+          "name": "Job Posting Range",
+          "value": null,
+          "value_type": "currency_range"
+        },
+        {
+          "id": 6318399003,
+          "name": "Shift",
+          "value": "Overnight",
+          "value_type": "single_select"
+        },
+        {
+          "id": 6318465003,
+          "name": "Shift Time",
+          "value": "7p - 7a",
+          "value_type": "short_text"
+        },
+        {
+          "id": 6471226003,
+          "name": "Hours Per Week",
+          "value": "12.0",
+          "value_type": "number"
+        },
+        {
+          "id": 6318466003,
+          "name": "Ability to Work Remote",
+          "value": "On-Location",
+          "value_type": "single_select"
+        },
+        {
+          "id": 14674066003,
+          "name": "PTO",
+          "value": "No PTO",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 7799650003,
+      "updated_at": "2026-10-07T12:02:07-04:00",
+      "requisition_id": "2048",
+      "title": "Radiology Technologist II ( CT Technologist & X Ray) - Per Diem",
+      "company_name": "Sollis Health",
+      "first_published": "2026-07-16T16:58:25-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3074,6 +3070,93 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/sollishealth/jobs/8001236003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 5888384003,
+      "location": {
+        "name": "555 Middlefield Rd, Palo Alto, CA 94301"
+      },
+      "metadata": [
+        {
+          "id": 6985359003,
+          "name": "Division",
+          "value": "Clinic",
+          "value_type": "single_select"
+        },
+        {
+          "id": 6319083003,
+          "name": "Job Location Address",
+          "value": "555 Middlefield Rd #102, Palo Alto, CA 94301",
+          "value_type": "short_text"
+        },
+        {
+          "id": 8190409003,
+          "name": "Job Family",
+          "value": "Radiology",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4260663003,
+          "name": "Employment Type",
+          "value": "Per Diem W2",
+          "value_type": "single_select"
+        },
+        {
+          "id": 13819484003,
+          "name": "Job Posting Range",
+          "value": null,
+          "value_type": "currency_range"
+        },
+        {
+          "id": 6318399003,
+          "name": "Shift",
+          "value": "Day",
+          "value_type": "single_select"
+        },
+        {
+          "id": 6318465003,
+          "name": "Shift Time",
+          "value": "9a - 5p",
+          "value_type": "short_text"
+        },
+        {
+          "id": 6471226003,
+          "name": "Hours Per Week",
+          "value": "8.0",
+          "value_type": "number"
+        },
+        {
+          "id": 6318466003,
+          "name": "Ability to Work Remote",
+          "value": "On-Location",
+          "value_type": "single_select"
+        },
+        {
+          "id": 14674066003,
+          "name": "PTO",
+          "value": "No PTO",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8001236003,
+      "updated_at": "2026-09-29T15:45:42-04:00",
+      "requisition_id": "2118",
+      "title": "Radiology Technologist I (Xray Technologist) ",
+      "company_name": "Sollis Health",
+      "first_published": "2026-09-29T11:26:19-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/sollishealth/jobs/8214028003",
       "data_compliance": [
         {
@@ -3161,93 +3244,6 @@
       "title": "Radiology Technologist I (Xray Technologist) ",
       "company_name": "Sollis Health",
       "first_published": "2026-11-24T09:20:54-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/sollishealth/jobs/8001236003",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 5888384003,
-      "location": {
-        "name": "555 Middlefield Rd, Palo Alto, CA 94301"
-      },
-      "metadata": [
-        {
-          "id": 6985359003,
-          "name": "Division",
-          "value": "Clinic",
-          "value_type": "single_select"
-        },
-        {
-          "id": 6319083003,
-          "name": "Job Location Address",
-          "value": "555 Middlefield Rd #102, Palo Alto, CA 94301",
-          "value_type": "short_text"
-        },
-        {
-          "id": 8190409003,
-          "name": "Job Family",
-          "value": "Radiology",
-          "value_type": "single_select"
-        },
-        {
-          "id": 4260663003,
-          "name": "Employment Type",
-          "value": "Per Diem W2",
-          "value_type": "single_select"
-        },
-        {
-          "id": 13819484003,
-          "name": "Job Posting Range",
-          "value": null,
-          "value_type": "currency_range"
-        },
-        {
-          "id": 6318399003,
-          "name": "Shift",
-          "value": "Day",
-          "value_type": "single_select"
-        },
-        {
-          "id": 6318465003,
-          "name": "Shift Time",
-          "value": "9a - 5p",
-          "value_type": "short_text"
-        },
-        {
-          "id": 6471226003,
-          "name": "Hours Per Week",
-          "value": "8.0",
-          "value_type": "number"
-        },
-        {
-          "id": 6318466003,
-          "name": "Ability to Work Remote",
-          "value": "On-Location",
-          "value_type": "single_select"
-        },
-        {
-          "id": 14674066003,
-          "name": "PTO",
-          "value": "No PTO",
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8001236003,
-      "updated_at": "2026-09-29T15:45:42-04:00",
-      "requisition_id": "2118",
-      "title": "Radiology Technologist I (Xray Technologist) ",
-      "company_name": "Sollis Health",
-      "first_published": "2026-09-29T11:26:19-04:00",
       "language": "en",
       "application_deadline": null
     },
