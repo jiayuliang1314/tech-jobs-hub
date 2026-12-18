@@ -1,8 +1,41 @@
 {
   "company": "testlio",
-  "fetched_at": "2026-12-15T22:42:43.845671",
-  "job_count": 7,
+  "fetched_at": "2026-12-18T09:18:14.947897",
+  "job_count": 10,
   "jobs": [
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/testlio/jobs/8471257",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 3672220,
+      "location": {
+        "name": "Remote in AMER"
+      },
+      "metadata": [
+        {
+          "id": 59986608,
+          "name": "Division",
+          "value": "Delivery",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8471257,
+      "updated_at": "2026-12-17T13:22:12-05:00",
+      "requisition_id": "308",
+      "title": "Data Quality Analyst, Measurement Operations",
+      "company_name": "Testlio",
+      "first_published": "2026-12-17T13:14:10-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
     {
       "absolute_url": "https://job-boards.greenhouse.io/testlio/jobs/8403462",
       "data_compliance": [
@@ -99,6 +132,72 @@
       "title": "Paid Testing | Mobile App Money Transfers & Card Payments",
       "company_name": "Testlio",
       "first_published": "2026-12-10T09:39:59-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/testlio/jobs/8024146",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3477976,
+      "location": {
+        "name": "Remote in EMEA"
+      },
+      "metadata": [
+        {
+          "id": 59986608,
+          "name": "Division",
+          "value": "Product",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8024146,
+      "updated_at": "2026-12-17T12:03:41-05:00",
+      "requisition_id": "255",
+      "title": "Principal Software Architect",
+      "company_name": "Testlio",
+      "first_published": "2026-06-23T14:15:46-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/testlio/jobs/8024079",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3477976,
+      "location": {
+        "name": "Remote in AMER"
+      },
+      "metadata": [
+        {
+          "id": 59986608,
+          "name": "Division",
+          "value": "Product",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8024079,
+      "updated_at": "2026-12-17T13:34:12-05:00",
+      "requisition_id": "255",
+      "title": "Principal Software Architect",
+      "company_name": "Testlio",
+      "first_published": "2026-06-23T14:15:45-04:00",
       "language": "en",
       "application_deadline": null
     },
