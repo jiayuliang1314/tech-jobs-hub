@@ -1,7 +1,7 @@
 {
   "company": "oneacrefund",
-  "fetched_at": "2026-12-20T09:03:28.254166",
-  "job_count": 52,
+  "fetched_at": "2026-12-23T09:32:57.102527",
+  "job_count": 54,
   "jobs": [
     {
       "absolute_url": "https://oneacrefund.org/vacancies/?gh_jid=8267044",
@@ -886,6 +886,104 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://oneacrefund.org/vacancies/?gh_jid=8506865",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3684537,
+      "location": {
+        "name": "Chicago, Illinois"
+      },
+      "metadata": [
+        {
+          "id": 159975,
+          "name": "Budget ID",
+          "value": "0.0",
+          "value_type": "number"
+        },
+        {
+          "id": 159982,
+          "name": "New or Replacement?",
+          "value": "Replacement",
+          "value_type": "single_select"
+        },
+        {
+          "id": 23426,
+          "name": "Employment Type",
+          "value": "Permanent",
+          "value_type": "single_select"
+        },
+        {
+          "id": 159978,
+          "name": "Division",
+          "value": "Global - Business Development",
+          "value_type": "single_select"
+        },
+        {
+          "id": 159974,
+          "name": "Internal and/or External?",
+          "value": "Internal and External",
+          "value_type": "single_select"
+        },
+        {
+          "id": 159979,
+          "name": "Expected Hire Date",
+          "value": "2027-03-01",
+          "value_type": "date"
+        },
+        {
+          "id": 159980,
+          "name": "Expected Manager (you can leave this blank)",
+          "value": {
+            "name": "Anna Hainze",
+            "email": "anna.hainze@oneacrefund.org",
+            "user_id": 4030859,
+            "employee_id": null
+          },
+          "value_type": "user"
+        },
+        {
+          "id": 159986,
+          "name": "Replacement For?",
+          "value": null,
+          "value_type": "short_text"
+        },
+        {
+          "id": 67894,
+          "name": "Nationality Criteria",
+          "value": "Country Nationals Only",
+          "value_type": "single_select"
+        },
+        {
+          "id": 167173,
+          "name": "Plum?",
+          "value": "No",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2445961,
+          "name": "Referral Cheat Sheet",
+          "value": "Here is what to consider when thinking about who to refer:",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8506865,
+      "updated_at": "2026-12-21T16:17:37-05:00",
+      "requisition_id": "351",
+      "title": "Development and Events Manager",
+      "company_name": "One Acre Fund",
+      "first_published": "2026-12-21T13:16:36-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://oneacrefund.org/vacancies/?gh_jid=8476156",
       "data_compliance": [
         {
@@ -1759,7 +1857,7 @@
         }
       ],
       "id": 7760602,
-      "updated_at": "2026-12-18T04:16:41-05:00",
+      "updated_at": "2026-12-21T04:21:34-05:00",
       "requisition_id": "02393",
       "title": "Financial Planning & Analysis Manager",
       "company_name": "One Acre Fund",
@@ -2347,7 +2445,7 @@
         }
       ],
       "id": 8484858,
-      "updated_at": "2026-12-19T09:27:31-05:00",
+      "updated_at": "2026-12-21T10:38:41-05:00",
       "requisition_id": "02764",
       "title": "Integrated Pest Management  & Post-harvest Research Specialist[Fixed-Term]",
       "company_name": "One Acre Fund",
@@ -3140,7 +3238,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://oneacrefund.org/vacancies/?gh_jid=7735358",
+      "absolute_url": "https://oneacrefund.org/vacancies/?gh_jid=8510989",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -3151,9 +3249,9 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3393849,
+      "internal_job_id": 3686007,
       "location": {
-        "name": "Kigali, Rwanda"
+        "name": "Kigali, Rwanda "
       },
       "metadata": [
         {
@@ -3196,10 +3294,10 @@
           "id": 159980,
           "name": "Expected Manager (you can leave this blank)",
           "value": {
-            "name": null,
-            "email": null,
-            "user_id": null,
-            "employee_id": null
+            "name": "Esther Wanjiru",
+            "email": "esther.wanjiru@oneacrefund.org",
+            "user_id": 3388956,
+            "employee_id": "112241"
           },
           "value_type": "user"
         },
@@ -3218,7 +3316,7 @@
         {
           "id": 167173,
           "name": "Plum?",
-          "value": "Yes",
+          "value": "No",
           "value_type": "single_select"
         },
         {
@@ -3228,12 +3326,12 @@
           "value_type": "long_text"
         }
       ],
-      "id": 7735358,
-      "updated_at": "2026-11-05T02:53:49-05:00",
-      "requisition_id": "02390",
-      "title": "Rwanda Financial Advisory Associate",
+      "id": 8510989,
+      "updated_at": "2026-12-23T01:41:36-05:00",
+      "requisition_id": "356",
+      "title": "Rwanda Financial Analyst",
       "company_name": "One Acre Fund",
-      "first_published": "2026-03-19T10:26:26-04:00",
+      "first_published": "2026-12-23T01:29:18-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -3626,6 +3724,104 @@
       "title": "Rwanda Procurement Specialist",
       "company_name": "One Acre Fund",
       "first_published": "2026-11-17T23:02:19-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://oneacrefund.org/vacancies/?gh_jid=8506185",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3684349,
+      "location": {
+        "name": "United States; partially remote, with preference for NYC or Bay Area"
+      },
+      "metadata": [
+        {
+          "id": 159975,
+          "name": "Budget ID",
+          "value": "0.0",
+          "value_type": "number"
+        },
+        {
+          "id": 159982,
+          "name": "New or Replacement?",
+          "value": "New",
+          "value_type": "single_select"
+        },
+        {
+          "id": 23426,
+          "name": "Employment Type",
+          "value": "Permanent",
+          "value_type": "single_select"
+        },
+        {
+          "id": 159978,
+          "name": "Division",
+          "value": "Global - Business Development",
+          "value_type": "single_select"
+        },
+        {
+          "id": 159974,
+          "name": "Internal and/or External?",
+          "value": "Internal and External",
+          "value_type": "single_select"
+        },
+        {
+          "id": 159979,
+          "name": "Expected Hire Date",
+          "value": "2027-03-01",
+          "value_type": "date"
+        },
+        {
+          "id": 159980,
+          "name": "Expected Manager (you can leave this blank)",
+          "value": {
+            "name": "Claire McGuinness",
+            "email": "claire.mcguinness@oneacrefund.org",
+            "user_id": 2283356,
+            "employee_id": null
+          },
+          "value_type": "user"
+        },
+        {
+          "id": 159986,
+          "name": "Replacement For?",
+          "value": null,
+          "value_type": "short_text"
+        },
+        {
+          "id": 67894,
+          "name": "Nationality Criteria",
+          "value": "Country Nationals Only",
+          "value_type": "single_select"
+        },
+        {
+          "id": 167173,
+          "name": "Plum?",
+          "value": "No",
+          "value_type": "single_select"
+        },
+        {
+          "id": 2445961,
+          "name": "Referral Cheat Sheet",
+          "value": "Here is what to consider when thinking about who to refer:\n\n\"Challenges: BizDev requires a high level of programmatic fluency--there is significant upfront investment required here. Also, we are standing up a new part of the BizDev team--this person will need to be able to build out new project and data management systems from scratch.\n\nOpportunities: this is a great way for an early career leader to involve themselves in strategy development; to gain exposure to high-value funding partner relationship management; and to bring their creativity to bear to help build something new in a particularly dynamic time for our sector. \"",
+          "value_type": "long_text"
+        }
+      ],
+      "id": 8506185,
+      "updated_at": "2026-12-21T19:37:30-05:00",
+      "requisition_id": "350",
+      "title": "Senior Analyst, Strategic Partnerships",
+      "company_name": "One Acre Fund",
+      "first_published": "2026-12-21T09:39:12-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4218,7 +4414,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://oneacrefund.org/vacancies/?gh_jid=8222538",
+      "absolute_url": "https://oneacrefund.org/vacancies/?gh_jid=8508682",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -4229,9 +4425,9 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3558634,
+      "internal_job_id": 3685104,
       "location": {
-        "name": "Nairobi, Kenya"
+        "name": "Nairobi, Kenya "
       },
       "metadata": [
         {
@@ -4243,7 +4439,7 @@
         {
           "id": 159982,
           "name": "New or Replacement?",
-          "value": "N/A",
+          "value": "Replacement",
           "value_type": "single_select"
         },
         {
@@ -4274,9 +4470,9 @@
           "id": 159980,
           "name": "Expected Manager (you can leave this blank)",
           "value": {
-            "name": null,
-            "email": null,
-            "user_id": null,
+            "name": "Jeniffer Maigua",
+            "email": "jeniffer.maigua@oneacrefund.org",
+            "user_id": 2078279,
             "employee_id": null
           },
           "value_type": "user"
@@ -4284,34 +4480,34 @@
         {
           "id": 159986,
           "name": "Replacement For?",
-          "value": null,
+          "value": "Chrisantus Wepundi, Facility Services Management Specialist (JL7).",
           "value_type": "short_text"
         },
         {
           "id": 67894,
           "name": "Nationality Criteria",
-          "value": "All Applicants",
+          "value": "Country Nationals Only",
           "value_type": "single_select"
         },
         {
           "id": 167173,
           "name": "Plum?",
-          "value": "Yes",
+          "value": "No",
           "value_type": "single_select"
         },
         {
           "id": 2445961,
           "name": "Referral Cheat Sheet",
-          "value": "Here is what to consider when thinking about who to refer:\nRefer to JD",
+          "value": "Here is what to consider when thinking about who to refer:\nThe FSM Specialist owns the experience every staff member and visitor has at Tupande's offices, residences and guesthouses. That includes how they are hosted and onboarded, and how they are fed and accommodated across our sites in Nairobi, Kakamega, Sagana and the regions. You will lead a team of coordinators, supervisors and Facility Service Officers. You will set the service standards, run vendors and the FSM budget, and help deliver CRO's cost-saving and service reliability goals. The role comes with real ownership: you will shape how facility services are standardized and automated as Tupande's operations scale.\n\nChallenges:\n-Multi-site load: managing several sites at once, each with different needs, while keeping one consistent standard of service.\n-Demanding stakeholders: balancing urgent requests from business leads and visitors against tight budgets and a strict processes.\n-Moving off ad-hoc work: shifting the team toward consistent tracking, SLAs and documented processes.\n\nOpportunities:\n-Leading through others: leading a multi-level team of more than [15] people, and developing coordinators and supervisors.\n-Visible results: delivering measurable improvements in service quality and cost savings that leadership will see.\n-Designing how the work runs: helping design the systems, dashboards and automation that FSM runs on.\n-Visibility and growth: working across functions with senior stakeholders.",
           "value_type": "long_text"
         }
       ],
-      "id": 8222538,
-      "updated_at": "2026-11-12T03:05:20-05:00",
-      "requisition_id": "316",
-      "title": "Tupande Research and Evaluations Lead",
+      "id": 8508682,
+      "updated_at": "2026-12-22T05:16:04-05:00",
+      "requisition_id": "352",
+      "title": "Tupande Facility Services Management Specialist",
       "company_name": "One Acre Fund",
-      "first_published": "2026-10-07T08:00:45-04:00",
+      "first_published": "2026-12-22T05:16:04-05:00",
       "language": "en",
       "application_deadline": null
     },
