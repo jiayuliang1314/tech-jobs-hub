@@ -1,7 +1,7 @@
 {
   "company": "capco",
-  "fetched_at": "2026-12-30T10:18:05.118936",
-  "job_count": 657,
+  "fetched_at": "2027-01-01T10:40:10.529700",
+  "job_count": 659,
   "jobs": [
     {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8401798",
@@ -39,6 +39,45 @@
       "title": "Accounting Analyst",
       "company_name": "Capco",
       "first_published": "2026-11-30T04:58:21-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8207151",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3552102,
+      "location": {
+        "name": "Slovakia - Kosice"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8207151,
+      "updated_at": "2026-12-03T09:44:14-05:00",
+      "requisition_id": "25271",
+      "title": "AI Architect",
+      "company_name": "Capco",
+      "first_published": "2026-09-16T01:58:26-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -156,45 +195,6 @@
       "title": "AI Architect",
       "company_name": "Capco",
       "first_published": "2026-09-16T01:58:28-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8207151",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3552102,
-      "location": {
-        "name": "Slovakia - Kosice"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8207151,
-      "updated_at": "2026-12-03T09:44:14-05:00",
-      "requisition_id": "25271",
-      "title": "AI Architect",
-      "company_name": "Capco",
-      "first_published": "2026-09-16T01:58:26-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -667,46 +667,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8353951",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "education": "education_required",
-      "internal_job_id": 3610651,
-      "location": {
-        "name": "US - New York"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8353951,
-      "updated_at": "2026-12-07T11:45:31-05:00",
-      "requisition_id": "26021",
-      "title": "AI Product Engineer",
-      "company_name": "Capco",
-      "first_published": "2026-11-05T08:32:49-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8355385",
       "data_compliance": [
         {
@@ -743,6 +703,46 @@
       "title": "AI Product Engineer",
       "company_name": "Capco",
       "first_published": "2026-11-05T08:35:55-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8353951",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "education": "education_required",
+      "internal_job_id": 3610651,
+      "location": {
+        "name": "US - New York"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8353951,
+      "updated_at": "2026-12-07T11:45:31-05:00",
+      "requisition_id": "26021",
+      "title": "AI Product Engineer",
+      "company_name": "Capco",
+      "first_published": "2026-11-05T08:32:49-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -903,46 +903,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8334701",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "education": "education_required",
-      "internal_job_id": 3602681,
-      "location": {
-        "name": "US - Orlando"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8334701,
-      "updated_at": "2026-12-03T09:44:15-05:00",
-      "requisition_id": "25886",
-      "title": "AI Technical Architect",
-      "company_name": "Capco",
-      "first_published": "2026-10-29T16:29:34-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8334700",
       "data_compliance": [
         {
@@ -979,6 +939,46 @@
       "title": "AI Technical Architect",
       "company_name": "Capco",
       "first_published": "2026-10-29T16:29:01-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8334701",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "education": "education_required",
+      "internal_job_id": 3602681,
+      "location": {
+        "name": "US - Orlando"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8334701,
+      "updated_at": "2026-12-03T09:44:15-05:00",
+      "requisition_id": "25886",
+      "title": "AI Technical Architect",
+      "company_name": "Capco",
+      "first_published": "2026-10-29T16:29:34-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -1958,7 +1958,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8487663",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8496380",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -1969,7 +1969,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3679255,
+      "internal_job_id": 3680997,
       "location": {
         "name": "Brazil"
       },
@@ -1987,12 +1987,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8487663,
-      "updated_at": "2026-12-15T12:28:16-05:00",
-      "requisition_id": "26635",
+      "id": 8496380,
+      "updated_at": "2026-12-16T14:54:33-05:00",
+      "requisition_id": "26674",
       "title": "Analista de SMS com foco em Saúde e Segurança (Engenheiro Segurança do Trabalho)",
       "company_name": "Capco",
-      "first_published": "2026-12-15T12:28:16-05:00",
+      "first_published": "2026-12-16T14:54:33-05:00",
       "language": "pt",
       "application_deadline": null
     },
@@ -2036,7 +2036,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8496380",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8487663",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -2047,7 +2047,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3680997,
+      "internal_job_id": 3679255,
       "location": {
         "name": "Brazil"
       },
@@ -2065,12 +2065,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8496380,
-      "updated_at": "2026-12-16T14:54:33-05:00",
-      "requisition_id": "26674",
+      "id": 8487663,
+      "updated_at": "2026-12-15T12:28:16-05:00",
+      "requisition_id": "26635",
       "title": "Analista de SMS com foco em Saúde e Segurança (Engenheiro Segurança do Trabalho)",
       "company_name": "Capco",
-      "first_published": "2026-12-16T14:54:33-05:00",
+      "first_published": "2026-12-15T12:28:16-05:00",
       "language": "pt",
       "application_deadline": null
     },
@@ -3441,7 +3441,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8355144",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8355182",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -3454,7 +3454,7 @@
       ],
       "internal_job_id": 3611162,
       "location": {
-        "name": "Germany - Frankfurt am Main"
+        "name": "Germany - Dusseldorf"
       },
       "metadata": [
         {
@@ -3470,12 +3470,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8355144,
-      "updated_at": "2026-12-21T03:47:53-05:00",
+      "id": 8355182,
+      "updated_at": "2026-12-21T03:48:35-05:00",
       "requisition_id": "26042",
       "title": "Business Analyst* – Capital Markets (Middle & Back Office Operations)",
       "company_name": "Capco",
-      "first_published": "2026-11-05T05:57:14-05:00",
+      "first_published": "2026-11-05T05:57:18-05:00",
       "language": "de",
       "application_deadline": null
     },
@@ -3519,7 +3519,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8355182",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8355144",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -3532,7 +3532,7 @@
       ],
       "internal_job_id": 3611162,
       "location": {
-        "name": "Germany - Dusseldorf"
+        "name": "Germany - Frankfurt am Main"
       },
       "metadata": [
         {
@@ -3548,12 +3548,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8355182,
-      "updated_at": "2026-12-21T03:48:35-05:00",
+      "id": 8355144,
+      "updated_at": "2026-12-21T03:47:53-05:00",
       "requisition_id": "26042",
       "title": "Business Analyst* – Capital Markets (Middle & Back Office Operations)",
       "company_name": "Capco",
-      "first_published": "2026-11-05T05:57:18-05:00",
+      "first_published": "2026-11-05T05:57:14-05:00",
       "language": "de",
       "application_deadline": null
     },
@@ -4144,46 +4144,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8198045",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "education": "education_required",
-      "internal_job_id": 3547923,
-      "location": {
-        "name": "US - Dallas"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8198045,
-      "updated_at": "2026-12-03T09:44:14-05:00",
-      "requisition_id": "25231",
-      "title": "Business Analyst - Retail Energy",
-      "company_name": "Capco",
-      "first_published": "2026-09-11T18:02:28-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8185815",
       "data_compliance": [
         {
@@ -4220,6 +4180,46 @@
       "title": "Business Analyst - Retail Energy",
       "company_name": "Capco",
       "first_published": "2026-10-05T10:14:44-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8198045",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "education": "education_required",
+      "internal_job_id": 3547923,
+      "location": {
+        "name": "US - Dallas"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8198045,
+      "updated_at": "2026-12-03T09:44:14-05:00",
+      "requisition_id": "25231",
+      "title": "Business Analyst - Retail Energy",
+      "company_name": "Capco",
+      "first_published": "2026-09-11T18:02:28-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -4966,7 +4966,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8476093",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8476051",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -4979,7 +4979,7 @@
       ],
       "internal_job_id": 3674768,
       "location": {
-        "name": "Slovakia"
+        "name": "Czech Republic"
       },
       "metadata": [
         {
@@ -4995,12 +4995,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8476093,
-      "updated_at": "2026-12-11T05:00:15-05:00",
+      "id": 8476051,
+      "updated_at": "2026-12-11T05:00:09-05:00",
       "requisition_id": "26583",
       "title": "Client Engagement Support / Migration Manager",
       "company_name": "Capco",
-      "first_published": "2026-12-11T05:00:15-05:00",
+      "first_published": "2026-12-11T05:00:09-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5044,45 +5044,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8476051",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3674768,
-      "location": {
-        "name": "Czech Republic"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8476051,
-      "updated_at": "2026-12-11T05:00:09-05:00",
-      "requisition_id": "26583",
-      "title": "Client Engagement Support / Migration Manager",
-      "company_name": "Capco",
-      "first_published": "2026-12-11T05:00:09-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8476054",
       "data_compliance": [
         {
@@ -5118,6 +5079,45 @@
       "title": "Client Engagement Support / Migration Manager",
       "company_name": "Capco",
       "first_published": "2026-12-11T05:00:10-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8476093",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3674768,
+      "location": {
+        "name": "Slovakia"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8476093,
+      "updated_at": "2026-12-11T05:00:15-05:00",
+      "requisition_id": "26583",
+      "title": "Client Engagement Support / Migration Manager",
+      "company_name": "Capco",
+      "first_published": "2026-12-11T05:00:15-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -5591,6 +5591,45 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8522111",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3689883,
+      "location": {
+        "name": "Brazil"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8522111,
+      "updated_at": "2026-12-30T08:28:13-05:00",
+      "requisition_id": "26761",
+      "title": "Consultor Especialista em Gestão e Liderança - Híbrido/Rio de Janeiro",
+      "company_name": "Capco",
+      "first_published": "2026-12-30T08:28:13-05:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8476533",
       "data_compliance": [
         {
@@ -5626,6 +5665,45 @@
       "title": "Consultor Especialista em Gestão e Liderança - Híbrido/Rio de Janeiro",
       "company_name": "Capco",
       "first_published": "2026-12-11T13:12:10-05:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8522118",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3689886,
+      "location": {
+        "name": "Brazil - Rio de Janeiro"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8522118,
+      "updated_at": "2026-12-30T08:27:43-05:00",
+      "requisition_id": "26762",
+      "title": "Consultor Especialista em Planejamento e Controle da Produção III / Hibrído - Rio de Janeiro",
+      "company_name": "Capco",
+      "first_published": "2026-12-30T08:27:43-05:00",
       "language": "pt",
       "application_deadline": null
     },
@@ -6371,45 +6449,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/4646358",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 2393938,
-      "location": {
-        "name": "Slovakia - Kosice"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 4646358,
-      "updated_at": "2026-12-10T03:04:51-05:00",
-      "requisition_id": "7325",
-      "title": "Data Analyst with German language",
-      "company_name": "Capco",
-      "first_published": "2022-10-20T09:05:53-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/6299628",
       "data_compliance": [
         {
@@ -6484,6 +6523,45 @@
       "title": "Data Analyst with German language",
       "company_name": "Capco",
       "first_published": "2022-10-20T09:05:52-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/4646358",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 2393938,
+      "location": {
+        "name": "Slovakia - Kosice"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 4646358,
+      "updated_at": "2026-12-10T03:04:51-05:00",
+      "requisition_id": "7325",
+      "title": "Data Analyst with German language",
+      "company_name": "Capco",
+      "first_published": "2022-10-20T09:05:53-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -6879,45 +6957,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8500432",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3682390,
-      "location": {
-        "name": "Slovakia - Bratislava"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8500432,
-      "updated_at": "2026-12-18T06:35:54-05:00",
-      "requisition_id": "26699",
-      "title": "Databricks Data Engineer",
-      "company_name": "Capco",
-      "first_published": "2026-12-18T06:35:54-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8500435",
       "data_compliance": [
         {
@@ -6953,6 +6992,45 @@
       "title": "Databricks Data Engineer",
       "company_name": "Capco",
       "first_published": "2026-12-18T06:35:58-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8500432",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3682390,
+      "location": {
+        "name": "Slovakia - Bratislava"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8500432,
+      "updated_at": "2026-12-18T06:35:54-05:00",
+      "requisition_id": "26699",
+      "title": "Databricks Data Engineer",
+      "company_name": "Capco",
+      "first_published": "2026-12-18T06:35:54-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7426,45 +7504,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8184813",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3541866,
-      "location": {
-        "name": "Czech Republic - Brno"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8184813,
-      "updated_at": "2026-12-03T09:44:14-05:00",
-      "requisition_id": "25147",
-      "title": "Data Modelling Consultant (Insurance)",
-      "company_name": "Capco",
-      "first_published": "2026-09-07T06:33:06-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8166811",
       "data_compliance": [
         {
@@ -7504,7 +7543,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8184810",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8184813",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -7517,7 +7556,7 @@
       ],
       "internal_job_id": 3541866,
       "location": {
-        "name": "Slovakia - Bratislava"
+        "name": "Czech Republic - Brno"
       },
       "metadata": [
         {
@@ -7533,12 +7572,51 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8184810,
+      "id": 8184813,
       "updated_at": "2026-12-03T09:44:14-05:00",
       "requisition_id": "25147",
       "title": "Data Modelling Consultant (Insurance)",
       "company_name": "Capco",
-      "first_published": "2026-09-07T06:33:01-04:00",
+      "first_published": "2026-09-07T06:33:06-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8184812",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3541866,
+      "location": {
+        "name": "Czech Republic - Prague"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8184812,
+      "updated_at": "2026-12-03T09:44:14-05:00",
+      "requisition_id": "25147",
+      "title": "Data Modelling Consultant (Insurance)",
+      "company_name": "Capco",
+      "first_published": "2026-09-07T06:33:04-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -7582,7 +7660,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8184812",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8184810",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -7595,7 +7673,7 @@
       ],
       "internal_job_id": 3541866,
       "location": {
-        "name": "Czech Republic - Prague"
+        "name": "Slovakia - Bratislava"
       },
       "metadata": [
         {
@@ -7611,12 +7689,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8184812,
+      "id": 8184810,
       "updated_at": "2026-12-03T09:44:14-05:00",
       "requisition_id": "25147",
       "title": "Data Modelling Consultant (Insurance)",
       "company_name": "Capco",
-      "first_published": "2026-09-07T06:33:04-04:00",
+      "first_published": "2026-09-07T06:33:01-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -8947,45 +9025,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8415102",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3631592,
-      "location": {
-        "name": "Brazil - Sao Paulo"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8415102,
-      "updated_at": "2026-12-03T09:44:15-05:00",
-      "requisition_id": "26333",
-      "title": "Engenheiro de Planejamento - Híbrido - Santos/SP",
-      "company_name": "Capco",
-      "first_published": "2026-11-25T13:05:48-05:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8415079",
       "data_compliance": [
         {
@@ -9021,6 +9060,45 @@
       "title": "Engenheiro de Planejamento - Híbrido - Santos/SP",
       "company_name": "Capco",
       "first_published": "2026-11-25T13:11:31-05:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8415102",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3631592,
+      "location": {
+        "name": "Brazil - Sao Paulo"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8415102,
+      "updated_at": "2026-12-03T09:44:15-05:00",
+      "requisition_id": "26333",
+      "title": "Engenheiro de Planejamento - Híbrido - Santos/SP",
+      "company_name": "Capco",
+      "first_published": "2026-11-25T13:05:48-05:00",
       "language": "pt",
       "application_deadline": null
     },
@@ -9220,45 +9298,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8518455",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3689247,
-      "location": {
-        "name": "Brazil - Rio de Janeiro"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8518455,
-      "updated_at": "2026-12-29T07:51:26-05:00",
-      "requisition_id": "26757",
-      "title": "Engenheiro de Qualidade - Presencial - Rio de Janeiro - RJ",
-      "company_name": "Capco",
-      "first_published": "2026-12-29T07:51:26-05:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8477208",
       "data_compliance": [
         {
@@ -9294,6 +9333,45 @@
       "title": "Engenheiro de Qualidade - Presencial - Rio de Janeiro - RJ",
       "company_name": "Capco",
       "first_published": "2026-12-11T14:30:07-05:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8518455",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3689247,
+      "location": {
+        "name": "Brazil - Rio de Janeiro"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8518455,
+      "updated_at": "2026-12-29T07:51:26-05:00",
+      "requisition_id": "26757",
+      "title": "Engenheiro de Qualidade - Presencial - Rio de Janeiro - RJ",
+      "company_name": "Capco",
+      "first_published": "2026-12-29T07:51:26-05:00",
       "language": "pt",
       "application_deadline": null
     },
@@ -9415,45 +9493,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8496410",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3681006,
-      "location": {
-        "name": "Brazil"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8496410,
-      "updated_at": "2026-12-16T14:54:17-05:00",
-      "requisition_id": "26675",
-      "title": "Engenheiro de Segurança do Trabalho - Presencial ",
-      "company_name": "Capco",
-      "first_published": "2026-12-16T14:54:17-05:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8419232",
       "data_compliance": [
         {
@@ -9489,6 +9528,45 @@
       "title": "Engenheiro de Segurança do Trabalho - Presencial ",
       "company_name": "Capco",
       "first_published": "2026-11-26T09:34:08-05:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8496410",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3681006,
+      "location": {
+        "name": "Brazil"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8496410,
+      "updated_at": "2026-12-16T14:54:17-05:00",
+      "requisition_id": "26675",
+      "title": "Engenheiro de Segurança do Trabalho - Presencial ",
+      "company_name": "Capco",
+      "first_published": "2026-12-16T14:54:17-05:00",
       "language": "pt",
       "application_deadline": null
     },
@@ -10859,45 +10937,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/6896887",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3150845,
-      "location": {
-        "name": "Czech Republic - Brno"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 6896887,
-      "updated_at": "2026-12-14T07:59:01-05:00",
-      "requisition_id": "17988",
-      "title": "GenAI Engineer",
-      "company_name": "Capco",
-      "first_published": "2025-05-19T07:15:43-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/6896884",
       "data_compliance": [
         {
@@ -10972,6 +11011,45 @@
       "title": "GenAI Engineer",
       "company_name": "Capco",
       "first_published": "2025-05-19T07:15:42-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/6896887",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3150845,
+      "location": {
+        "name": "Czech Republic - Brno"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 6896887,
+      "updated_at": "2026-12-14T07:59:01-05:00",
+      "requisition_id": "17988",
+      "title": "GenAI Engineer",
+      "company_name": "Capco",
+      "first_published": "2025-05-19T07:15:43-04:00",
       "language": "en",
       "application_deadline": null
     },
@@ -11405,7 +11483,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8395616",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8405374",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -11418,7 +11496,7 @@
       ],
       "internal_job_id": 3623598,
       "location": {
-        "name": "Germany"
+        "name": "Germany - Munich"
       },
       "metadata": [
         {
@@ -11434,12 +11512,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8395616,
+      "id": 8405374,
       "updated_at": "2026-12-03T09:44:15-05:00",
       "requisition_id": "26189",
       "title": "Infrastructure Manager (m/w/d) for AI Ops Implementation",
       "company_name": "Capco",
-      "first_published": "2026-11-17T10:06:09-05:00",
+      "first_published": "2026-11-20T04:28:14-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -11483,7 +11561,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8405374",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8395616",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -11496,7 +11574,7 @@
       ],
       "internal_job_id": 3623598,
       "location": {
-        "name": "Germany - Munich"
+        "name": "Germany"
       },
       "metadata": [
         {
@@ -11512,12 +11590,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8405374,
+      "id": 8395616,
       "updated_at": "2026-12-03T09:44:15-05:00",
       "requisition_id": "26189",
       "title": "Infrastructure Manager (m/w/d) for AI Ops Implementation",
       "company_name": "Capco",
-      "first_published": "2026-11-20T04:28:14-05:00",
+      "first_published": "2026-11-17T10:06:09-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -12576,45 +12654,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416582",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3632345,
-      "location": {
-        "name": "UK - Edinburgh"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8416582,
-      "updated_at": "2026-12-03T09:44:15-05:00",
-      "requisition_id": "26340",
-      "title": "Management Consultant - AML Investigations, Sanctions & Fraud",
-      "company_name": "Capco",
-      "first_published": "2026-11-25T05:13:30-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416581",
       "data_compliance": [
         {
@@ -12650,6 +12689,45 @@
       "title": "Management Consultant - AML Investigations, Sanctions & Fraud",
       "company_name": "Capco",
       "first_published": "2026-11-25T05:11:11-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416582",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3632345,
+      "location": {
+        "name": "UK - Edinburgh"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8416582,
+      "updated_at": "2026-12-03T09:44:15-05:00",
+      "requisition_id": "26340",
+      "title": "Management Consultant - AML Investigations, Sanctions & Fraud",
+      "company_name": "Capco",
+      "first_published": "2026-11-25T05:13:30-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -12771,45 +12849,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416623",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3632371,
-      "location": {
-        "name": "UK - London"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8416623,
-      "updated_at": "2026-12-03T09:44:15-05:00",
-      "requisition_id": "26342",
-      "title": "Management Consultant - Non-Financial / Operational Risk ",
-      "company_name": "Capco",
-      "first_published": "2026-11-25T05:25:14-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416624",
       "data_compliance": [
         {
@@ -12849,7 +12888,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416635",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416623",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -12860,7 +12899,7 @@
           "demographic_data_consent_applies": true
         }
       ],
-      "internal_job_id": 3632376,
+      "internal_job_id": 3632371,
       "location": {
         "name": "UK - London"
       },
@@ -12878,12 +12917,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8416635,
+      "id": 8416623,
       "updated_at": "2026-12-03T09:44:15-05:00",
-      "requisition_id": "26343",
-      "title": "Management Consultant - Operational Resilience & Cyber ",
+      "requisition_id": "26342",
+      "title": "Management Consultant - Non-Financial / Operational Risk ",
       "company_name": "Capco",
-      "first_published": "2026-11-25T05:35:07-05:00",
+      "first_published": "2026-11-25T05:25:14-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -12923,6 +12962,45 @@
       "title": "Management Consultant - Operational Resilience & Cyber ",
       "company_name": "Capco",
       "first_published": "2026-11-25T05:35:20-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416635",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 3632376,
+      "location": {
+        "name": "UK - London"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8416635,
+      "updated_at": "2026-12-03T09:44:15-05:00",
+      "requisition_id": "26343",
+      "title": "Management Consultant - Operational Resilience & Cyber ",
+      "company_name": "Capco",
+      "first_published": "2026-11-25T05:35:07-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -13517,45 +13595,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416683",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3632417,
-      "location": {
-        "name": "UK - Edinburgh"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8416683,
-      "updated_at": "2026-12-03T09:44:15-05:00",
-      "requisition_id": "26348",
-      "title": "Managing Principal (Director) - Trade & Transaction Reporting ",
-      "company_name": "Capco",
-      "first_published": "2026-11-25T06:22:16-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416682",
       "data_compliance": [
         {
@@ -13595,7 +13634,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8433398",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416683",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -13606,9 +13645,9 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3643574,
+      "internal_job_id": 3632417,
       "location": {
-        "name": "Germany - Frankfurt am Main"
+        "name": "UK - Edinburgh"
       },
       "metadata": [
         {
@@ -13624,13 +13663,13 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8433398,
+      "id": 8416683,
       "updated_at": "2026-12-03T09:44:15-05:00",
-      "requisition_id": "26439",
-      "title": "Managing Principal* – Insurance (m/w/d)",
+      "requisition_id": "26348",
+      "title": "Managing Principal (Director) - Trade & Transaction Reporting ",
       "company_name": "Capco",
-      "first_published": "2026-12-01T09:40:26-05:00",
-      "language": "de",
+      "first_published": "2026-11-25T06:22:16-05:00",
+      "language": "en",
       "application_deadline": null
     },
     {
@@ -13669,6 +13708,45 @@
       "title": "Managing Principal* – Insurance (m/w/d)",
       "company_name": "Capco",
       "first_published": "2026-12-01T09:40:27-05:00",
+      "language": "de",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8433398",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3643574,
+      "location": {
+        "name": "Germany - Frankfurt am Main"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8433398,
+      "updated_at": "2026-12-03T09:44:15-05:00",
+      "requisition_id": "26439",
+      "title": "Managing Principal* – Insurance (m/w/d)",
+      "company_name": "Capco",
+      "first_published": "2026-12-01T09:40:26-05:00",
       "language": "de",
       "application_deadline": null
     },
@@ -14259,45 +14337,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8355861",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3611461,
-      "location": {
-        "name": "Brazil - Rio de Janeiro"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8355861,
-      "updated_at": "2026-12-03T09:44:15-05:00",
-      "requisition_id": "26057",
-      "title": "Oceanógrafo - Remoto ",
-      "company_name": "Capco",
-      "first_published": "2026-11-05T12:35:23-05:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8286577",
       "data_compliance": [
         {
@@ -14333,6 +14372,45 @@
       "title": "Oceanógrafo - Remoto ",
       "company_name": "Capco",
       "first_published": "2026-10-15T15:07:20-04:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8355861",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3611461,
+      "location": {
+        "name": "Brazil - Rio de Janeiro"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8355861,
+      "updated_at": "2026-12-03T09:44:15-05:00",
+      "requisition_id": "26057",
+      "title": "Oceanógrafo - Remoto ",
+      "company_name": "Capco",
+      "first_published": "2026-11-05T12:35:23-05:00",
       "language": "pt",
       "application_deadline": null
     },
@@ -14688,45 +14766,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8432598",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3642890,
-      "location": {
-        "name": "India"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8432598,
-      "updated_at": "2026-12-05T06:02:04-05:00",
-      "requisition_id": "113044",
-      "title": "PM - Conversation Banking",
-      "company_name": "Capco",
-      "first_published": "2026-12-05T06:02:04-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/7904023",
       "data_compliance": [
         {
@@ -14762,6 +14801,45 @@
       "title": "PM - Conversation Banking",
       "company_name": "Capco",
       "first_published": "2026-05-26T08:59:20-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8432598",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3642890,
+      "location": {
+        "name": "India"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8432598,
+      "updated_at": "2026-12-05T06:02:04-05:00",
+      "requisition_id": "113044",
+      "title": "PM - Conversation Banking",
+      "company_name": "Capco",
+      "first_published": "2026-12-05T06:02:04-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -15351,45 +15429,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416699",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3632433,
-      "location": {
-        "name": "UK - London"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8416699,
-      "updated_at": "2026-12-03T09:44:15-05:00",
-      "requisition_id": "26349",
-      "title": "Principal Consultant (Senior Manager) - Finance Transformation ",
-      "company_name": "Capco",
-      "first_published": "2026-11-25T06:25:02-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416700",
       "data_compliance": [
         {
@@ -15425,6 +15464,45 @@
       "title": "Principal Consultant (Senior Manager) - Finance Transformation ",
       "company_name": "Capco",
       "first_published": "2026-11-25T06:26:22-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416699",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 3632433,
+      "location": {
+        "name": "UK - London"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8416699,
+      "updated_at": "2026-12-03T09:44:15-05:00",
+      "requisition_id": "26349",
+      "title": "Principal Consultant (Senior Manager) - Finance Transformation ",
+      "company_name": "Capco",
+      "first_published": "2026-11-25T06:25:02-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -15468,45 +15546,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416705",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3632435,
-      "location": {
-        "name": "UK - Edinburgh"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8416705,
-      "updated_at": "2026-12-03T09:44:15-05:00",
-      "requisition_id": "26350",
-      "title": "Principal Consultant (Senior Manager) - Operational Resilience & Cyber ",
-      "company_name": "Capco",
-      "first_published": "2026-11-25T06:30:46-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416704",
       "data_compliance": [
         {
@@ -15546,7 +15585,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416710",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416705",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -15557,7 +15596,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3632438,
+      "internal_job_id": 3632435,
       "location": {
         "name": "UK - Edinburgh"
       },
@@ -15575,12 +15614,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8416710,
+      "id": 8416705,
       "updated_at": "2026-12-03T09:44:15-05:00",
-      "requisition_id": "26351",
-      "title": "Principal Consultant (Senior Manager) - Trade & Transaction Reporting ",
+      "requisition_id": "26350",
+      "title": "Principal Consultant (Senior Manager) - Operational Resilience & Cyber ",
       "company_name": "Capco",
-      "first_published": "2026-11-25T06:33:42-05:00",
+      "first_published": "2026-11-25T06:30:46-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -15620,6 +15659,45 @@
       "title": "Principal Consultant (Senior Manager) - Trade & Transaction Reporting ",
       "company_name": "Capco",
       "first_published": "2026-11-25T06:33:44-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8416710",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3632438,
+      "location": {
+        "name": "UK - Edinburgh"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8416710,
+      "updated_at": "2026-12-03T09:44:15-05:00",
+      "requisition_id": "26351",
+      "title": "Principal Consultant (Senior Manager) - Trade & Transaction Reporting ",
+      "company_name": "Capco",
+      "first_published": "2026-11-25T06:33:42-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -15975,45 +16053,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8333441",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3602138,
-      "location": {
-        "name": "Germany - Dusseldorf"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8333441,
-      "updated_at": "2026-12-03T09:44:15-05:00",
-      "requisition_id": "25878",
-      "title": "Product Manager* – Artificial Intelligence",
-      "company_name": "Capco",
-      "first_published": "2026-10-29T05:52:27-04:00",
-      "language": "de",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8333417",
       "data_compliance": [
         {
@@ -16131,6 +16170,45 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8333441",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 3602138,
+      "location": {
+        "name": "Germany - Dusseldorf"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8333441,
+      "updated_at": "2026-12-03T09:44:15-05:00",
+      "requisition_id": "25878",
+      "title": "Product Manager* – Artificial Intelligence",
+      "company_name": "Capco",
+      "first_published": "2026-10-29T05:52:27-04:00",
+      "language": "de",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8355645",
       "data_compliance": [
         {
@@ -16170,45 +16248,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8473937",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3673912,
-      "location": {
-        "name": "India - Bengaluru; India - Chennai "
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8473937,
-      "updated_at": "2026-12-18T06:07:18-05:00",
-      "requisition_id": "113659",
-      "title": "Product Owner - Data Science/AI",
-      "company_name": "Capco",
-      "first_published": "2026-12-18T06:07:18-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8473938",
       "data_compliance": [
         {
@@ -16244,6 +16283,45 @@
       "title": "Product Owner - Data Science/AI",
       "company_name": "Capco",
       "first_published": "2026-12-18T06:07:23-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8473937",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3673912,
+      "location": {
+        "name": "India - Bengaluru; India - Chennai "
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8473937,
+      "updated_at": "2026-12-18T06:07:18-05:00",
+      "requisition_id": "113659",
+      "title": "Product Owner - Data Science/AI",
+      "company_name": "Capco",
+      "first_published": "2026-12-18T06:07:18-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -17255,7 +17333,7 @@
         }
       ],
       "id": 8441999,
-      "updated_at": "2026-12-03T09:44:15-05:00",
+      "updated_at": "2026-12-31T05:16:07-05:00",
       "requisition_id": "26473",
       "title": "Risk & Internal Control Analyst ",
       "company_name": "Capco",
@@ -17693,6 +17771,45 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/7588658",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 3354614,
+      "location": {
+        "name": "UK - London"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 7588658,
+      "updated_at": "2026-12-03T09:44:13-05:00",
+      "requisition_id": "21765",
+      "title": "Senior Azure Data Engineer (Databricks)",
+      "company_name": "Capco",
+      "first_published": "2026-02-04T10:20:09-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8371900",
       "data_compliance": [
         {
@@ -17771,45 +17888,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/7588658",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3354614,
-      "location": {
-        "name": "UK - London"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 7588658,
-      "updated_at": "2026-12-03T09:44:13-05:00",
-      "requisition_id": "21765",
-      "title": "Senior Azure Data Engineer (Databricks)",
-      "company_name": "Capco",
-      "first_published": "2026-02-04T10:20:09-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8418208",
       "data_compliance": [
         {
@@ -17845,6 +17923,45 @@
       "title": "Senior Backend Developer - Java/Spring Boot",
       "company_name": "Capco",
       "first_published": "2026-11-26T13:55:50-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/7675218",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 3376849,
+      "location": {
+        "name": "UK - Edinburgh"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 7675218,
+      "updated_at": "2026-12-03T09:44:13-05:00",
+      "requisition_id": "22263",
+      "title": "Senior Backend Engineer - Java",
+      "company_name": "Capco",
+      "first_published": "2026-03-03T16:55:49-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -17923,45 +18040,6 @@
       "title": "Senior Backend Engineer - Java",
       "company_name": "Capco",
       "first_published": "2026-03-20T04:56:04-04:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/7675218",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3376849,
-      "location": {
-        "name": "UK - Edinburgh"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 7675218,
-      "updated_at": "2026-12-03T09:44:13-05:00",
-      "requisition_id": "22263",
-      "title": "Senior Backend Engineer - Java",
-      "company_name": "Capco",
-      "first_published": "2026-03-03T16:55:49-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -18200,6 +18278,45 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8052983",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3490221,
+      "location": {
+        "name": "Germany - Munich"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8052983,
+      "updated_at": "2026-12-03T09:44:13-05:00",
+      "requisition_id": "24260",
+      "title": "Senior Business Analyst* – Wealth Management & Advisory Platforms",
+      "company_name": "Capco",
+      "first_published": "2026-07-09T05:51:04-04:00",
+      "language": "de",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8053080",
       "data_compliance": [
         {
@@ -18314,45 +18431,6 @@
       "company_name": "Capco",
       "first_published": "2026-07-23T05:22:50-04:00",
       "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8052983",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3490221,
-      "location": {
-        "name": "Germany - Munich"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8052983,
-      "updated_at": "2026-12-03T09:44:13-05:00",
-      "requisition_id": "24260",
-      "title": "Senior Business Analyst* – Wealth Management & Advisory Platforms",
-      "company_name": "Capco",
-      "first_published": "2026-07-09T05:51:04-04:00",
-      "language": "de",
       "application_deadline": null
     },
     {
@@ -18788,45 +18866,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8281139",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3391835,
-      "location": {
-        "name": "Germany - Dusseldorf"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8281139,
-      "updated_at": "2026-12-03T09:44:14-05:00",
-      "requisition_id": "22475",
-      "title": "Senior Consultant*/ Manager* - Insurance (m/w/d) ",
-      "company_name": "Capco",
-      "first_published": "2026-10-14T08:38:06-04:00",
-      "language": "de",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/7731497",
       "data_compliance": [
         {
@@ -18862,6 +18901,45 @@
       "title": "Senior Consultant*/ Manager* - Insurance (m/w/d) ",
       "company_name": "Capco",
       "first_published": "2026-03-18T07:13:46-04:00",
+      "language": "de",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8281139",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3391835,
+      "location": {
+        "name": "Germany - Dusseldorf"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8281139,
+      "updated_at": "2026-12-03T09:44:14-05:00",
+      "requisition_id": "22475",
+      "title": "Senior Consultant*/ Manager* - Insurance (m/w/d) ",
+      "company_name": "Capco",
+      "first_published": "2026-10-14T08:38:06-04:00",
       "language": "de",
       "application_deadline": null
     },
@@ -18902,45 +18980,6 @@
       "company_name": "Capco",
       "first_published": "2026-02-06T09:13:46-05:00",
       "language": "fr",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8053089",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3490270,
-      "location": {
-        "name": "Germany - Munich"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8053089,
-      "updated_at": "2026-12-03T09:44:13-05:00",
-      "requisition_id": "24263",
-      "title": "(Senior) Consultant* - Meldewesen / Regulatory Reporting",
-      "company_name": "Capco",
-      "first_published": "2026-07-09T06:18:44-04:00",
-      "language": "de",
       "application_deadline": null
     },
     {
@@ -19018,6 +19057,45 @@
       "title": "(Senior) Consultant* - Meldewesen / Regulatory Reporting",
       "company_name": "Capco",
       "first_published": "2026-07-09T06:18:42-04:00",
+      "language": "de",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8053089",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3490270,
+      "location": {
+        "name": "Germany - Munich"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8053089,
+      "updated_at": "2026-12-03T09:44:13-05:00",
+      "requisition_id": "24263",
+      "title": "(Senior) Consultant* - Meldewesen / Regulatory Reporting",
+      "company_name": "Capco",
+      "first_published": "2026-07-09T06:18:44-04:00",
       "language": "de",
       "application_deadline": null
     },
@@ -19256,7 +19334,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8406047",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8406043",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -19269,7 +19347,7 @@
       ],
       "internal_job_id": 3627358,
       "location": {
-        "name": "Germany - Dusseldorf"
+        "name": "Germany"
       },
       "metadata": [
         {
@@ -19285,12 +19363,51 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8406047,
+      "id": 8406043,
       "updated_at": "2026-12-03T09:44:15-05:00",
       "requisition_id": "26266",
       "title": "(Senior) Consultant* - Murex/Capital Markets (m/w/d)",
       "company_name": "Capco",
-      "first_published": "2026-11-20T09:52:53-05:00",
+      "first_published": "2026-11-20T09:52:49-05:00",
+      "language": "de",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8406045",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3627358,
+      "location": {
+        "name": "Germany - Berlin"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8406045,
+      "updated_at": "2026-12-03T09:44:15-05:00",
+      "requisition_id": "26266",
+      "title": "(Senior) Consultant* - Murex/Capital Markets (m/w/d)",
+      "company_name": "Capco",
+      "first_published": "2026-11-20T09:52:51-05:00",
       "language": "de",
       "application_deadline": null
     },
@@ -19373,7 +19490,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8406043",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8406047",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -19386,7 +19503,7 @@
       ],
       "internal_job_id": 3627358,
       "location": {
-        "name": "Germany"
+        "name": "Germany - Dusseldorf"
       },
       "metadata": [
         {
@@ -19402,17 +19519,17 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8406043,
+      "id": 8406047,
       "updated_at": "2026-12-03T09:44:15-05:00",
       "requisition_id": "26266",
       "title": "(Senior) Consultant* - Murex/Capital Markets (m/w/d)",
       "company_name": "Capco",
-      "first_published": "2026-11-20T09:52:49-05:00",
+      "first_published": "2026-11-20T09:52:53-05:00",
       "language": "de",
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8406045",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8242368",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -19420,10 +19537,10 @@
           "requires_processing_consent": false,
           "requires_retention_consent": false,
           "retention_period": null,
-          "demographic_data_consent_applies": false
+          "demographic_data_consent_applies": true
         }
       ],
-      "internal_job_id": 3627358,
+      "internal_job_id": 3566371,
       "location": {
         "name": "Germany - Berlin"
       },
@@ -19441,12 +19558,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8406045,
-      "updated_at": "2026-12-03T09:44:15-05:00",
-      "requisition_id": "26266",
-      "title": "(Senior) Consultant* - Murex/Capital Markets (m/w/d)",
+      "id": 8242368,
+      "updated_at": "2026-12-03T09:44:14-05:00",
+      "requisition_id": "25492",
+      "title": "(Senior) Consultant* – Operational & Cyber Resilience",
       "company_name": "Capco",
-      "first_published": "2026-11-20T09:52:51-05:00",
+      "first_published": "2026-09-30T03:44:02-04:00",
       "language": "de",
       "application_deadline": null
     },
@@ -19525,45 +19642,6 @@
       "title": "(Senior) Consultant* – Operational & Cyber Resilience",
       "company_name": "Capco",
       "first_published": "2026-09-30T03:44:03-04:00",
-      "language": "de",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8242368",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "internal_job_id": 3566371,
-      "location": {
-        "name": "Germany - Berlin"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8242368,
-      "updated_at": "2026-12-03T09:44:14-05:00",
-      "requisition_id": "25492",
-      "title": "(Senior) Consultant* – Operational & Cyber Resilience",
-      "company_name": "Capco",
-      "first_published": "2026-09-30T03:44:02-04:00",
       "language": "de",
       "application_deadline": null
     },
@@ -19763,46 +19841,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8220514",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "education": "education_optional",
-      "internal_job_id": 3557799,
-      "location": {
-        "name": "Germany - Munich"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8220514,
-      "updated_at": "2026-12-03T09:44:14-05:00",
-      "requisition_id": "25348",
-      "title": "(Senior) Consultant* – Securities & Custody Operations",
-      "company_name": "Capco",
-      "first_published": "2026-09-21T10:40:42-04:00",
-      "language": "de",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8220511",
       "data_compliance": [
         {
@@ -19839,6 +19877,46 @@
       "title": "(Senior) Consultant* – Securities & Custody Operations",
       "company_name": "Capco",
       "first_published": "2026-09-21T10:40:40-04:00",
+      "language": "de",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8220514",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_optional",
+      "internal_job_id": 3557799,
+      "location": {
+        "name": "Germany - Munich"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8220514,
+      "updated_at": "2026-12-03T09:44:14-05:00",
+      "requisition_id": "25348",
+      "title": "(Senior) Consultant* – Securities & Custody Operations",
+      "company_name": "Capco",
+      "first_published": "2026-09-21T10:40:42-04:00",
       "language": "de",
       "application_deadline": null
     },
@@ -19882,45 +19960,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8245553",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3461749,
-      "location": {
-        "name": "Germany - Munich"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8245553,
-      "updated_at": "2026-12-03T09:44:14-05:00",
-      "requisition_id": "23715",
-      "title": "(Senior) Consultant* - SEPA-Payments",
-      "company_name": "Capco",
-      "first_published": "2026-10-01T08:12:01-04:00",
-      "language": "de",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/7976005",
       "data_compliance": [
         {
@@ -19956,6 +19995,45 @@
       "title": "(Senior) Consultant* - SEPA-Payments",
       "company_name": "Capco",
       "first_published": "2026-06-02T05:12:10-04:00",
+      "language": "de",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8245553",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3461749,
+      "location": {
+        "name": "Germany - Munich"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8245553,
+      "updated_at": "2026-12-03T09:44:14-05:00",
+      "requisition_id": "23715",
+      "title": "(Senior) Consultant* - SEPA-Payments",
+      "company_name": "Capco",
+      "first_published": "2026-10-01T08:12:01-04:00",
       "language": "de",
       "application_deadline": null
     },
@@ -21208,7 +21286,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8506198",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8506202",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -21221,7 +21299,7 @@
       ],
       "internal_job_id": 3684351,
       "location": {
-        "name": "Germany"
+        "name": "Germany - Dusseldorf"
       },
       "metadata": [
         {
@@ -21237,12 +21315,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8506198,
-      "updated_at": "2026-12-21T09:46:08-05:00",
+      "id": 8506202,
+      "updated_at": "2026-12-21T09:46:15-05:00",
       "requisition_id": "26723",
       "title": "Senior Microsoft Dynamics Architect (m/f/d)",
       "company_name": "Capco",
-      "first_published": "2026-12-21T09:46:08-05:00",
+      "first_published": "2026-12-21T09:46:15-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -21286,7 +21364,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8506202",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8506201",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -21299,7 +21377,7 @@
       ],
       "internal_job_id": 3684351,
       "location": {
-        "name": "Germany - Dusseldorf"
+        "name": "Germany - Berlin"
       },
       "metadata": [
         {
@@ -21315,12 +21393,51 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8506202,
-      "updated_at": "2026-12-21T09:46:15-05:00",
+      "id": 8506201,
+      "updated_at": "2026-12-21T09:46:14-05:00",
       "requisition_id": "26723",
       "title": "Senior Microsoft Dynamics Architect (m/f/d)",
       "company_name": "Capco",
-      "first_published": "2026-12-21T09:46:15-05:00",
+      "first_published": "2026-12-21T09:46:14-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8506198",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3684351,
+      "location": {
+        "name": "Germany"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8506198,
+      "updated_at": "2026-12-21T09:46:08-05:00",
+      "requisition_id": "26723",
+      "title": "Senior Microsoft Dynamics Architect (m/f/d)",
+      "company_name": "Capco",
+      "first_published": "2026-12-21T09:46:08-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -21360,45 +21477,6 @@
       "title": "Senior Microsoft Dynamics Architect (m/f/d)",
       "company_name": "Capco",
       "first_published": "2026-12-21T09:46:11-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8506201",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3684351,
-      "location": {
-        "name": "Germany - Berlin"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8506201,
-      "updated_at": "2026-12-21T09:46:14-05:00",
-      "requisition_id": "26723",
-      "title": "Senior Microsoft Dynamics Architect (m/f/d)",
-      "company_name": "Capco",
-      "first_published": "2026-12-21T09:46:14-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -23044,46 +23122,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8323576",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": true
-        }
-      ],
-      "education": "education_required",
-      "internal_job_id": 3598207,
-      "location": {
-        "name": "US - Dallas"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8323576,
-      "updated_at": "2026-12-03T09:44:14-05:00",
-      "requisition_id": "25832",
-      "title": "Techno-Functional ETRM Consultant – OATI WebTrader",
-      "company_name": "Capco",
-      "first_published": "2026-11-16T08:04:33-05:00",
-      "language": "en",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8392688",
       "data_compliance": [
         {
@@ -23120,6 +23158,46 @@
       "title": "Techno-Functional ETRM Consultant – OATI WebTrader",
       "company_name": "Capco",
       "first_published": "2026-11-16T08:06:47-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8323576",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "education": "education_required",
+      "internal_job_id": 3598207,
+      "location": {
+        "name": "US - Dallas"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8323576,
+      "updated_at": "2026-12-03T09:44:14-05:00",
+      "requisition_id": "25832",
+      "title": "Techno-Functional ETRM Consultant – OATI WebTrader",
+      "company_name": "Capco",
+      "first_published": "2026-11-16T08:04:33-05:00",
       "language": "en",
       "application_deadline": null
     },
@@ -23280,45 +23358,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8456896",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3661842,
-      "location": {
-        "name": "Brazil - Rio de Janeiro"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8456896,
-      "updated_at": "2026-12-07T10:07:42-05:00",
-      "requisition_id": "26502",
-      "title": "Técnico de Gestão Contratual - Híbrido - Rio de Janeiro/RJ",
-      "company_name": "Capco",
-      "first_published": "2026-12-07T10:07:42-05:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8457102",
       "data_compliance": [
         {
@@ -23354,6 +23393,45 @@
       "title": "Técnico de Gestão Contratual - Híbrido - Rio de Janeiro/RJ",
       "company_name": "Capco",
       "first_published": "2026-12-07T12:07:30-05:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8456896",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3661842,
+      "location": {
+        "name": "Brazil - Rio de Janeiro"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8456896,
+      "updated_at": "2026-12-07T10:07:42-05:00",
+      "requisition_id": "26502",
+      "title": "Técnico de Gestão Contratual - Híbrido - Rio de Janeiro/RJ",
+      "company_name": "Capco",
+      "first_published": "2026-12-07T10:07:42-05:00",
       "language": "pt",
       "application_deadline": null
     },
@@ -23670,45 +23748,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8477255",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3675190,
-      "location": {
-        "name": "Brazil"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8477255,
-      "updated_at": "2026-12-11T14:43:42-05:00",
-      "requisition_id": "26594",
-      "title": "Técnico de Segurança do Trabalho",
-      "company_name": "Capco",
-      "first_published": "2026-12-11T14:43:42-05:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8417224",
       "data_compliance": [
         {
@@ -23783,6 +23822,45 @@
       "title": "Técnico de Segurança do Trabalho",
       "company_name": "Capco",
       "first_published": "2026-11-18T12:15:11-05:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8477255",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3675190,
+      "location": {
+        "name": "Brazil"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8477255,
+      "updated_at": "2026-12-11T14:43:42-05:00",
+      "requisition_id": "26594",
+      "title": "Técnico de Segurança do Trabalho",
+      "company_name": "Capco",
+      "first_published": "2026-12-11T14:43:42-05:00",
       "language": "pt",
       "application_deadline": null
     },
@@ -24060,45 +24138,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8385343",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3619164,
-      "location": {
-        "name": "Brazil"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8385343,
-      "updated_at": "2026-12-03T09:44:15-05:00",
-      "requisition_id": "26160",
-      "title": "Técnico de Segurança do Trabalho | Remoto",
-      "company_name": "Capco",
-      "first_published": "2026-11-13T08:39:48-05:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8414216",
       "data_compliance": [
         {
@@ -24134,6 +24173,45 @@
       "title": "Técnico de Segurança do Trabalho | Remoto",
       "company_name": "Capco",
       "first_published": "2026-11-24T12:22:25-05:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8385343",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3619164,
+      "location": {
+        "name": "Brazil"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8385343,
+      "updated_at": "2026-12-03T09:44:15-05:00",
+      "requisition_id": "26160",
+      "title": "Técnico de Segurança do Trabalho | Remoto",
+      "company_name": "Capco",
+      "first_published": "2026-11-13T08:39:48-05:00",
       "language": "pt",
       "application_deadline": null
     },
@@ -24177,45 +24255,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8243733",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3566938,
-      "location": {
-        "name": "Brazil - Rio de Janeiro"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8243733,
-      "updated_at": "2026-12-03T09:44:14-05:00",
-      "requisition_id": "25505",
-      "title": "Técnico de Segurança do Trabalho - Turno - Macaé",
-      "company_name": "Capco",
-      "first_published": "2026-09-30T13:51:00-04:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8517476",
       "data_compliance": [
         {
@@ -24251,6 +24290,45 @@
       "title": "Técnico de Segurança do Trabalho - Turno - Macaé",
       "company_name": "Capco",
       "first_published": "2026-12-28T10:56:22-05:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8243733",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3566938,
+      "location": {
+        "name": "Brazil - Rio de Janeiro"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8243733,
+      "updated_at": "2026-12-03T09:44:14-05:00",
+      "requisition_id": "25505",
+      "title": "Técnico de Segurança do Trabalho - Turno - Macaé",
+      "company_name": "Capco",
+      "first_published": "2026-09-30T13:51:00-04:00",
       "language": "pt",
       "application_deadline": null
     },
@@ -24372,6 +24450,240 @@
       "application_deadline": null
     },
     {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8106986",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3512014,
+      "location": {
+        "name": "Brazil"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8106986,
+      "updated_at": "2026-12-03T09:44:13-05:00",
+      "requisition_id": "24666",
+      "title": "Técnico em segurança do trabalho - Presencial ",
+      "company_name": "Capco",
+      "first_published": "2026-08-05T11:41:02-04:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8106996",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3512019,
+      "location": {
+        "name": "Brazil"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8106996,
+      "updated_at": "2026-12-03T09:44:13-05:00",
+      "requisition_id": "24668",
+      "title": "Técnico em segurança do trabalho - Presencial ",
+      "company_name": "Capco",
+      "first_published": "2026-08-05T11:41:06-04:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8106990",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3512017,
+      "location": {
+        "name": "Brazil"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8106990,
+      "updated_at": "2026-12-03T09:44:13-05:00",
+      "requisition_id": "24667",
+      "title": "Técnico em segurança do trabalho - Presencial ",
+      "company_name": "Capco",
+      "first_published": "2026-08-05T11:41:04-04:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8107014",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3512028,
+      "location": {
+        "name": "Brazil"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8107014,
+      "updated_at": "2026-12-03T09:44:13-05:00",
+      "requisition_id": "24669",
+      "title": "Técnico em segurança do trabalho - Presencial ",
+      "company_name": "Capco",
+      "first_published": "2026-08-05T11:41:09-04:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8107020",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3512031,
+      "location": {
+        "name": "Brazil"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8107020,
+      "updated_at": "2026-12-03T09:44:13-05:00",
+      "requisition_id": "24670",
+      "title": "Técnico em segurança do trabalho - Presencial ",
+      "company_name": "Capco",
+      "first_published": "2026-08-05T11:41:12-04:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8107029",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3512033,
+      "location": {
+        "name": "Brazil"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8107029,
+      "updated_at": "2026-12-03T09:44:13-05:00",
+      "requisition_id": "24671",
+      "title": "Técnico em segurança do trabalho - Presencial ",
+      "company_name": "Capco",
+      "first_published": "2026-08-05T11:41:15-04:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8468966",
       "data_compliance": [
         {
@@ -24446,240 +24758,6 @@
       "title": "Técnico em segurança do trabalho - Presencial ",
       "company_name": "Capco",
       "first_published": "2026-12-09T12:31:50-05:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8107029",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3512033,
-      "location": {
-        "name": "Brazil"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8107029,
-      "updated_at": "2026-12-03T09:44:13-05:00",
-      "requisition_id": "24671",
-      "title": "Técnico em segurança do trabalho - Presencial ",
-      "company_name": "Capco",
-      "first_published": "2026-08-05T11:41:15-04:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8107020",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3512031,
-      "location": {
-        "name": "Brazil"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8107020,
-      "updated_at": "2026-12-03T09:44:13-05:00",
-      "requisition_id": "24670",
-      "title": "Técnico em segurança do trabalho - Presencial ",
-      "company_name": "Capco",
-      "first_published": "2026-08-05T11:41:12-04:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8107014",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3512028,
-      "location": {
-        "name": "Brazil"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8107014,
-      "updated_at": "2026-12-03T09:44:13-05:00",
-      "requisition_id": "24669",
-      "title": "Técnico em segurança do trabalho - Presencial ",
-      "company_name": "Capco",
-      "first_published": "2026-08-05T11:41:09-04:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8106990",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3512017,
-      "location": {
-        "name": "Brazil"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8106990,
-      "updated_at": "2026-12-03T09:44:13-05:00",
-      "requisition_id": "24667",
-      "title": "Técnico em segurança do trabalho - Presencial ",
-      "company_name": "Capco",
-      "first_published": "2026-08-05T11:41:04-04:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8106996",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3512019,
-      "location": {
-        "name": "Brazil"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8106996,
-      "updated_at": "2026-12-03T09:44:13-05:00",
-      "requisition_id": "24668",
-      "title": "Técnico em segurança do trabalho - Presencial ",
-      "company_name": "Capco",
-      "first_published": "2026-08-05T11:41:06-04:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8378245",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3617045,
-      "location": {
-        "name": "Brazil"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8378245,
-      "updated_at": "2026-12-03T09:44:15-05:00",
-      "requisition_id": "26112",
-      "title": "Técnico em segurança do trabalho - Presencial ",
-      "company_name": "Capco",
-      "first_published": "2026-11-11T07:06:39-05:00",
       "language": "pt",
       "application_deadline": null
     },
@@ -24801,7 +24879,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8106986",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8378245",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -24812,7 +24890,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3512014,
+      "internal_job_id": 3617045,
       "location": {
         "name": "Brazil"
       },
@@ -24830,12 +24908,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8106986,
-      "updated_at": "2026-12-03T09:44:13-05:00",
-      "requisition_id": "24666",
+      "id": 8378245,
+      "updated_at": "2026-12-03T09:44:15-05:00",
+      "requisition_id": "26112",
       "title": "Técnico em segurança do trabalho - Presencial ",
       "company_name": "Capco",
-      "first_published": "2026-08-05T11:41:02-04:00",
+      "first_published": "2026-11-11T07:06:39-05:00",
       "language": "pt",
       "application_deadline": null
     },
@@ -24918,84 +24996,6 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8318453",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3596167,
-      "location": {
-        "name": "Brazil"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8318453,
-      "updated_at": "2026-12-03T09:44:14-05:00",
-      "requisition_id": "25824",
-      "title": "Técnico em Segurança do Trabalho | São José dos Campos/SP - Presencial ",
-      "company_name": "Capco",
-      "first_published": "2026-10-23T14:58:23-04:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8318387",
-      "data_compliance": [
-        {
-          "type": "gdpr",
-          "requires_consent": false,
-          "requires_processing_consent": false,
-          "requires_retention_consent": false,
-          "retention_period": null,
-          "demographic_data_consent_applies": false
-        }
-      ],
-      "internal_job_id": 3596141,
-      "location": {
-        "name": "Brazil"
-      },
-      "metadata": [
-        {
-          "id": 950685,
-          "name": "FADV_Account",
-          "value": null,
-          "value_type": "single_select"
-        },
-        {
-          "id": 950687,
-          "name": "FADV_Package",
-          "value": null,
-          "value_type": "single_select"
-        }
-      ],
-      "id": 8318387,
-      "updated_at": "2026-12-03T09:44:14-05:00",
-      "requisition_id": "25821",
-      "title": "Técnico em Segurança do Trabalho | São José dos Campos/SP - Presencial ",
-      "company_name": "Capco",
-      "first_published": "2026-10-23T14:57:14-04:00",
-      "language": "pt",
-      "application_deadline": null
-    },
-    {
       "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8318394",
       "data_compliance": [
         {
@@ -25035,7 +25035,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8318408",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8318542",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -25046,7 +25046,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3596149,
+      "internal_job_id": 3596206,
       "location": {
         "name": "Brazil"
       },
@@ -25064,12 +25064,12 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8318408,
+      "id": 8318542,
       "updated_at": "2026-12-03T09:44:14-05:00",
-      "requisition_id": "25823",
+      "requisition_id": "25826",
       "title": "Técnico em Segurança do Trabalho | São José dos Campos/SP - Presencial ",
       "company_name": "Capco",
-      "first_published": "2026-10-23T14:58:06-04:00",
+      "first_published": "2026-10-23T14:58:54-04:00",
       "language": "pt",
       "application_deadline": null
     },
@@ -25113,7 +25113,7 @@
       "application_deadline": null
     },
     {
-      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8318542",
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8318453",
       "data_compliance": [
         {
           "type": "gdpr",
@@ -25124,7 +25124,7 @@
           "demographic_data_consent_applies": false
         }
       ],
-      "internal_job_id": 3596206,
+      "internal_job_id": 3596167,
       "location": {
         "name": "Brazil"
       },
@@ -25142,12 +25142,90 @@
           "value_type": "single_select"
         }
       ],
-      "id": 8318542,
+      "id": 8318453,
       "updated_at": "2026-12-03T09:44:14-05:00",
-      "requisition_id": "25826",
+      "requisition_id": "25824",
       "title": "Técnico em Segurança do Trabalho | São José dos Campos/SP - Presencial ",
       "company_name": "Capco",
-      "first_published": "2026-10-23T14:58:54-04:00",
+      "first_published": "2026-10-23T14:58:23-04:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8318408",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3596149,
+      "location": {
+        "name": "Brazil"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8318408,
+      "updated_at": "2026-12-03T09:44:14-05:00",
+      "requisition_id": "25823",
+      "title": "Técnico em Segurança do Trabalho | São José dos Campos/SP - Presencial ",
+      "company_name": "Capco",
+      "first_published": "2026-10-23T14:58:06-04:00",
+      "language": "pt",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/capco/jobs/8318387",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3596141,
+      "location": {
+        "name": "Brazil"
+      },
+      "metadata": [
+        {
+          "id": 950685,
+          "name": "FADV_Account",
+          "value": null,
+          "value_type": "single_select"
+        },
+        {
+          "id": 950687,
+          "name": "FADV_Package",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8318387,
+      "updated_at": "2026-12-03T09:44:14-05:00",
+      "requisition_id": "25821",
+      "title": "Técnico em Segurança do Trabalho | São José dos Campos/SP - Presencial ",
+      "company_name": "Capco",
+      "first_published": "2026-10-23T14:57:14-04:00",
       "language": "pt",
       "application_deadline": null
     },
